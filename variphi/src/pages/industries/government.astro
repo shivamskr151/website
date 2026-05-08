@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/government";
+---
+
+<Layout title="Government · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Government"
+		eyebrowBg="#E0E7FF"
+		eyebrowColor="#4338CA"
+		title="Public Safety & Government Operations Intelligence"
+		lead="Enhance public safety, optimize municipal operations, and improve citizen services with AI-powered monitoring for government facilities and public spaces."
+		bullets={bullets}
+		bulletColor="#6366F1"
+		stats={stats}
+		heroButtonLabel="See Government Solutions →"
+		heroGraphicLabel="[Government Operations Dashboard]"
+		useCasesHeading="Government Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#6366F1"
+		caseTitle="Metropolitan City Success Story"
+		caseChallenge="Limited surveillance coverage across 250 km² city area. Manual monitoring of 800+ cameras. Slow incident response times averaging 18 minutes."
+		caseSolution="Deployed Variphi Vision Intelligence for automated monitoring, threat detection, and integrated command center operations."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Enhance Public Safety?"
+		ctaSub="See how Variphi supports government operations."
+		ctaButtonClass="bg-indigo-500 hover:bg-indigo-700"
+	/>
+</Layout>

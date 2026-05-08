@@ -1,0 +1,33 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/oilGas";
+---
+
+<Layout title="Oil & Gas · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Oil & Gas"
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#D97706"
+		title="Oil & Gas Operations Intelligence"
+		lead="Monitor refinery yard movements, automate safety compliance checks, predict equipment failures across upstream and downstream operations, and reduce turnaround time at loading bays."
+		bullets={bullets}
+		bulletColor="#2563EB"
+		stats={stats}
+		heroButtonLabel="See Oil & Gas Solutions →"
+		heroGraphicLabel="[Oil & Gas Operations Dashboard]"
+		useCasesHeading="Oil & Gas Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#2563EB"
+		caseTitle="Leading Indian Refinery Success Story"
+		caseChallenge="Manual yard operations causing 6-hour average tanker TAT. Paper-based safety audits taking days. No visibility into equipment health across 200+ critical assets."
+		caseSolution="Deployed Variphi Vision Intelligence for yard automation, Asset Inspections for predictive maintenance, with full integration to SAP and existing VMS."
+		caseMetrics={caseMetrics}
+		caseQuote="Variphi gave us visibility we never knew we were missing. Our safety incidents dropped to near-zero in three months."
+		caseQuoteName="Rajesh Kumar"
+		caseQuoteRole="VP Operations"
+		ctaHeading="Ready to Transform Your Operations?"
+		ctaSub="See how Variphi works for oil & gas operations."
+		ctaButtonClass="bg-blue-600 hover:bg-blue-700"
+	/>
+</Layout>

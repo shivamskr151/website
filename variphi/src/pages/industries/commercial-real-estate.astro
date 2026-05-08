@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/commercialRealEstate";
+---
+
+<Layout title="Commercial Real Estate · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Commercial Real Estate"
+		eyebrowBg="#E0E7FF"
+		eyebrowColor="#4338CA"
+		title="Smart Building & Property Management Intelligence"
+		lead="Optimize building operations, enhance tenant experience, and reduce operational costs with AI-powered management for office buildings, shopping malls, and mixed-use developments."
+		bullets={bullets}
+		bulletColor="#6366F1"
+		stats={stats}
+		heroButtonLabel="See Real Estate Solutions →"
+		heroGraphicLabel="[Commercial Real Estate Dashboard]"
+		useCasesHeading="Commercial Real Estate Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#6366F1"
+		caseTitle="Grade-A Office Tower Success Story"
+		caseChallenge="High energy costs for 25-floor building. Manual visitor management causing lobby congestion. Underutilized parking spaces. Limited space analytics for tenants."
+		caseSolution="Deployed Variphi integrated platform for access control, parking management, energy optimization, and space utilization analytics."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Build Smarter Properties?"
+		ctaSub="See how Variphi optimizes commercial real estate operations."
+		ctaButtonClass="bg-indigo-500 hover:bg-indigo-700"
+	/>
+</Layout>

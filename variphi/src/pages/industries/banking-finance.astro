@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/bankingFinance";
+---
+
+<Layout title="Banking & Finance · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Banking & Finance"
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#92400E"
+		title="Financial Institution Security & Compliance"
+		lead="Enhance branch security, ATM monitoring, and regulatory compliance with AI-powered surveillance for banks, financial institutions, and payment networks."
+		bullets={bullets}
+		bulletColor="#D97706"
+		stats={stats}
+		heroButtonLabel="See Banking Solutions →"
+		heroGraphicLabel="[Banking Operations Dashboard]"
+		useCasesHeading="Banking & Finance Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#D97706"
+		caseTitle="National Bank Success Story"
+		caseChallenge="15+ ATM theft incidents per year. Manual monitoring of 450 branches. Slow fraud detection averaging 48 hours. Compliance documentation gaps."
+		caseSolution="Deployed Variphi Vision Intelligence for branch security, ATM monitoring, fraud detection, and automated compliance documentation."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Secure Your Financial Institution?"
+		ctaSub="See how Variphi protects banks and financial services."
+		ctaButtonClass="bg-amber-600 hover:bg-amber-700"
+	/>
+</Layout>

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.slow-spin {
+  animation: rotation 5s linear infinite;
+}
+
+
+input[type="radio"] {
+  box-shadow: 0px 0px 0px 0px #D4D1D1; 
+}
+
+.swiper-pagination-bullet {
+  background: #fff !important;
+}

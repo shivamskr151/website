@@ -1,0 +1,1387 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const heroStats = [
+	{ value: "40%", label: "TAT Reduction", icon: "⚡" },
+	{ value: "85%", label: "Fewer Breakdowns", icon: "🛡️" },
+	{ value: "22min", label: "Incident Resolution", icon: "⏱️" },
+	{ value: "₹2.4Cr", label: "Annual Savings", icon: "💰" },
+];
+
+const heroDashboardStats = [
+	{ label: "Active Vehicles", value: "143", trend: "+12%", trendColor: "#22C55E" },
+	{ label: "Avg TAT", value: "42min", trend: "-18%", trendColor: "#22C55E" },
+	{ label: "Alerts", value: "23", trend: "+5", trendColor: "#EF4444" },
+];
+
+const heroFeedItems = [
+	{ type: "success" as const, text: "Vehicle TN-01-AB-1234 cleared Gate 2", time: "2s ago", icon: "✓" },
+	{ type: "warning" as const, text: "PPE violation detected in Zone A", time: "15s ago", icon: "⚠" },
+	{ type: "info" as const, text: "Equipment inspection scheduled", time: "1m ago", icon: "ℹ" },
+	{ type: "success" as const, text: "Bay 12 allocation optimized", time: "2m ago", icon: "✓" },
+];
+
+const clientLogos = [
+	"Reliance Industries",
+	"Adani Ports",
+	"Tata Steel",
+	"Maersk",
+	"L&T",
+	"DP World",
+	"JSW Group",
+	"Vedanta",
+];
+
+const platformNav = [
+	{ name: "Dashboard", active: false },
+	{ name: "Live Operations", active: true },
+	{ name: "TAT Command", active: false },
+	{ name: "Investigations", active: false },
+	{ name: "Safety & Compliance", active: false },
+	{ name: "Asset Health", active: false },
+	{ name: "Analytics", active: false },
+	{ name: "Reports", active: false },
+];
+
+const platformMetrics = [
+	{ number: "143", label: "Vehicles", change: "+12", icon: "🚛" },
+	{ number: "42min", label: "Avg TAT", change: "-18%", icon: "⏱️" },
+	{ number: "23", label: "Alerts", change: "+5", icon: "🔔" },
+	{ number: "847", label: "Today", change: "+156", icon: "📊" },
+];
+
+const platformActivities = [
+	{ text: "TN-01-AB-1234 Entry", time: "2m", status: "success" as const },
+	{ text: "PPE Violation Zone A", time: "5m", status: "warning" as const },
+	{ text: "Bay optimized", time: "12m", status: "info" as const },
+	{ text: "MH-02-CD-5678 Exit", time: "18m", status: "success" as const },
+];
+
+const capabilities = [
+	{
+		icon: "🔍",
+		title: "Natural Language Video Search",
+		description:
+			"Find any event across thousands of hours of footage in seconds using plain English queries",
+		features: ["Cross-camera tracking", "Semantic search", "Instant playback"],
+		color: "#2563EB",
+	},
+	{
+		icon: "⚡",
+		title: "Real-Time Anomaly Detection",
+		description:
+			"AI continuously monitors for safety violations, security threats, and operational anomalies",
+		features: ["PPE compliance", "Intrusion detection", "Automated alerts"],
+		color: "#16A34A",
+	},
+	{
+		icon: "🎯",
+		title: "Predictive Failure Analytics",
+		description:
+			"Machine learning predicts equipment failures weeks in advance, preventing costly breakdowns",
+		features: ["4-6 weeks early warning", "RUL calculation", "Maintenance optimization"],
+		color: "#7C3AED",
+	},
+];
+
+const perfStats = [
+	{ number: "0.3s", label: "Average Detection Speed", icon: "⚡" },
+	{ number: "97.4%", label: "Alert Accuracy Rate", icon: "🎯" },
+	{ number: "14M+", label: "Events Analyzed/Month", icon: "📊" },
+];
+
+const pillars = [
+	{
+		accent: "#2563EB",
+		icon: "👁️",
+		title: "Vision Intelligence",
+		tagline: "See Everything. Miss Nothing.",
+		description:
+			"Real-time operational awareness with AI-powered video analytics across your entire facility ecosystem.",
+		capabilities: [
+			"Live Operations & TAT Command",
+			"AI-Powered Investigations",
+			"Safety & Compliance Automation",
+			"ANPR & Vehicle Tracking",
+		],
+		metric: "40% TAT Reduction",
+		link: "/products/vision-intelligence",
+	},
+	{
+		accent: "#16A34A",
+		icon: "🛡️",
+		title: "Asset Inspections",
+		tagline: "Predict. Prevent. Protect.",
+		description:
+			"Predictive maintenance and automated inspections that prevent failures before they happen.",
+		capabilities: [
+			"Equipment Health Monitoring",
+			"Predictive Failure Analytics",
+			"Automated Inspection Workflows",
+			"Digital Compliance Management",
+		],
+		metric: "85% Fewer Breakdowns",
+		link: "/products/asset-inspections",
+	},
+	{
+		accent: "#7C3AED",
+		icon: "☁️",
+		title: "Cloud & AI Services",
+		tagline: "Transform. Modernize. Scale.",
+		description:
+			"Expert consulting in GenAI, cloud architecture, DevOps, and enterprise digital transformation.",
+		capabilities: [
+			"Custom GenAI Applications",
+			"Cloud Migration & FinOps",
+			"DevOps & Platform Engineering",
+			"IoT & Data Analytics",
+		],
+		metric: "45% Cost Reduction",
+		link: "/products/cloud-ai-services",
+	},
+];
+
+const whyRows = [
+	{ before: "Manual gate logs", after: "Automated ANPR with AI" },
+	{ before: "Reactive maintenance", after: "Predictive failure prevention" },
+	{ before: "Post-incident CCTV review", after: "Real-time AI video search" },
+	{ before: "Days for compliance audits", after: "One-click audit reports" },
+];
+
+const testimonials = [
+	{
+		accent: "#2563EB",
+		industry: "OIL & GAS",
+		industryBg: "#EFF6FF",
+		icon: "⚡",
+		metric: "67%",
+		metricLabel: "Faster TAT",
+		quote:
+			"Variphi transformed our yard operations. What used to take hours now happens automatically with unprecedented accuracy. The ROI was visible within the first month.",
+		name: "Rajesh Kumar",
+		role: "VP Operations",
+		company: "Leading Refinery",
+	},
+	{
+		accent: "#16A34A",
+		industry: "LOGISTICS & PORTS",
+		industryBg: "#F0FDF4",
+		icon: "🔍",
+		metric: "22min",
+		metricLabel: "Incident Resolution",
+		quote:
+			"Investigation speed improved dramatically. AI-powered search finds incidents across hundreds of cameras in seconds, not hours. Game-changing capability for security teams.",
+		name: "Priya Sharma",
+		role: "Head of Security",
+		company: "Major Port Operator",
+	},
+	{
+		accent: "#7C3AED",
+		industry: "MANUFACTURING",
+		industryBg: "#F5F3FF",
+		icon: "🛡️",
+		metric: "85%",
+		metricLabel: "Fewer Breakdowns",
+		quote:
+			"Predictive maintenance ROI exceeded projections. We catch equipment issues weeks before they become costly failures. The system paid for itself in saved downtime.",
+		name: "Amit Desai",
+		role: "Plant Head",
+		company: "Cement Manufacturing",
+	},
+];
+
+const ctaTrust = [
+	{ icon: "✓", text: "Free Pilot Program" },
+	{ icon: "⚡", text: "Go Live in 4 Weeks" },
+	{ icon: "🛡️", text: "SOC 2 Certified" },
+	{ icon: "📞", text: "24/7 Enterprise Support" },
+];
+
+function feedBorder(type: string) {
+	if (type === "success") return "#22C55E";
+	if (type === "warning") return "#FBBF24";
+	return "#2563EB";
+}
+
+function feedIconBg(type: string) {
+	if (type === "success") return "#DCFCE7";
+	if (type === "warning") return "#FEF3C7";
+	return "#DBEAFE";
+}
+
+function feedIconColor(type: string) {
+	if (type === "success") return "#22C55E";
+	if (type === "warning") return "#D97706";
+	return "#2563EB";
+}
+
+function activityBorder(s: string) {
+	if (s === "success") return "#22C55E";
+	if (s === "warning") return "#FBBF24";
+	return "#2563EB";
+}
+
+function activityDotBg(s: string) {
+	if (s === "success") return "rgba(34, 197, 94, 0.1)";
+	if (s === "warning") return "rgba(251, 191, 36, 0.1)";
+	return "rgba(37, 99, 235, 0.1)";
+}
+
+function activityDot(s: string) {
+	if (s === "success") return "#22C55E";
+	if (s === "warning") return "#FBBF24";
+	return "#2563EB";
+}
+
+function initials(name: string) {
+	return name
+		.split(" ")
+		.map((n) => n[0])
+		.join("");
+}
+---
+
+<Layout>
+	<div class="home-root min-h-full w-full bg-white">
+		<!-- SECTION 1 - HERO -->
+		<section
+			class="relative flex justify-center overflow-hidden"
+			style="background-color: #FAFBFC; padding-top: 100px; padding-bottom: 80px"
+		>
+			<div
+				class="pointer-events-none absolute inset-0"
+				style="background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.02) 1px, transparent 1px); background-size: 60px 60px; opacity: 0.4"
+			>
+			</div>
+
+			<div class="relative z-10 flex items-center gap-16" style="width: 1280px">
+				<div style="width: 52%">
+					<div
+						class="mb-6 flex items-center gap-2"
+						style="width: fit-content; background-color: #FFFFFF; padding: 6px 16px; border-radius: 20px; border: 1px solid #E5E7EB; box-shadow: 0 2px 8px rgba(0,0,0,0.04)"
+					>
+						<div
+							style="width: 8px; height: 8px; background-color: #22C55E; border-radius: 50%; box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2)"
+						>
+						</div>
+						<span
+							style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #374151"
+							>AI-Powered Enterprise Operations Platform</span>
+					</div>
+
+					<h1
+						class="mb-6"
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; color: #0F172A; line-height: 1.1; letter-spacing: -1.5px"
+					>
+						Operations Intelligence
+						<br />
+						<span
+							class="home-gradient-text"
+							style="background: linear-gradient(135deg, #2563EB 0%, #0EA5E9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"
+							>That Never Sleeps</span>
+					</h1>
+
+					<p
+						class="mb-10"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #64748B; line-height: 1.8; max-width: 560px"
+					>
+						Transform your industrial operations with AI that sees, predicts, and acts in real-time.
+						From yard management to predictive maintenance, Variphi delivers enterprise-grade
+						intelligence across your entire facility.
+					</p>
+
+					<div class="mb-10 grid grid-cols-2 gap-4">
+						{
+							heroStats.map((stat) => (
+								<div
+									style="background-color: #FFFFFF; padding: 20px; border-radius: 12px; border: 1px solid #E5E7EB; box-shadow: 0 1px 3px rgba(0,0,0,0.04)"
+								>
+									<div class="mb-2 flex items-center gap-2">
+										<span style="font-size: 20px">{stat.icon}</span>
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; color: #0F172A"
+											>{stat.value}</span>
+									</div>
+									<div
+										style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B"
+									>
+										{stat.label}
+									</div>
+								</div>
+							))
+						}
+					</div>
+
+					<div class="mb-10 flex items-center gap-4">
+						<a href="/company/contact">
+							<button
+								type="button"
+								class="home-hero-cta-primary"
+								style="height: 56px; padding: 0 36px; border-radius: 12px; background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%); color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer; box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3); transition: all 0.3s ease"
+							>
+								Request Demo
+							</button>
+						</a>
+						<a href="/roi-calculator">
+							<button
+								type="button"
+								class="home-hero-cta-secondary"
+								style="height: 56px; padding: 0 36px; border-radius: 12px; border: 1.5px solid #D1D5DB; background-color: #FFFFFF; color: #374151; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; transition: all 0.3s ease"
+							>
+								Calculate ROI
+							</button>
+						</a>
+					</div>
+
+					<div class="flex items-center gap-6">
+						<div class="flex items-center gap-2">
+							<div style="color: #FBBF24; font-size: 16px">★★★★★</div>
+							<span
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B"
+								>4.9/5 Customer Rating</span>
+						</div>
+						<div style="width: 1px; height: 16px; background-color: #E5E7EB"></div>
+						<div class="flex items-center gap-2">
+							<span
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B"
+								>SOC 2 Certified</span>
+						</div>
+						<div style="width: 1px; height: 16px; background-color: #E5E7EB"></div>
+						<div class="flex items-center gap-2">
+							<span
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B"
+								>99.9% Uptime SLA</span>
+						</div>
+					</div>
+				</div>
+
+				<div style="width: 48%; position: relative">
+					<div
+						style="width: 100%; height: 580px; background-color: #FFFFFF; border-radius: 16px; border: 1px solid #E5E7EB; box-shadow: 0 24px 64px rgba(0,0,0,0.12); overflow: hidden; position: relative"
+					>
+						<div
+							style="height: 48px; background-color: #0F172A; border-bottom: 1px solid #1E293B; display: flex; align-items: center; padding: 0 20px; justify-content: space-between"
+						>
+							<div class="flex items-center gap-3">
+								<div
+									style="width: 10px; height: 10px; border-radius: 50%; background-color: #EF4444"
+								>
+								</div>
+								<div
+									style="width: 10px; height: 10px; border-radius: 50%; background-color: #FBBF24"
+								>
+								</div>
+								<div
+									style="width: 10px; height: 10px; border-radius: 50%; background-color: #22C55E"
+								>
+								</div>
+							</div>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #94A3B8"
+							>
+								Variphi Operations Command Center
+							</div>
+							<div class="flex items-center gap-2">
+								<div
+									style="width: 6px; height: 6px; background-color: #22C55E; border-radius: 50%; box-shadow: 0 0 8px rgba(34, 197, 94, 0.6)"
+								>
+								</div>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 500; font-size: 11px; color: #22C55E"
+									>LIVE</span>
+							</div>
+						</div>
+
+						<div style="padding: 20px; background-color: #F8FAFC">
+							<div class="mb-4 grid grid-cols-3 gap-3">
+								{
+									heroDashboardStats.map((stat) => (
+										<div
+											style="background-color: #FFFFFF; padding: 14px; border-radius: 8px; border: 1px solid #E5E7EB"
+										>
+											<div
+												style="font-family: Inter, sans-serif; font-weight: 500; font-size: 10px; color: #64748B; margin-bottom: 6px"
+											>
+												{stat.label}
+											</div>
+											<div class="flex items-end justify-between">
+												<div
+													style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #0F172A"
+												>
+													{stat.value}
+												</div>
+												<div
+													style={`font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; color: ${stat.trendColor}`}
+												>
+													{stat.trend}
+												</div>
+											</div>
+										</div>
+									))
+								}
+							</div>
+
+							<div
+								style="background-color: #FFFFFF; border-radius: 8px; border: 1px solid #E5E7EB; padding: 16px; margin-bottom: 4px"
+							>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; color: #0F172A; margin-bottom: 12px"
+								>
+									Live Activity Feed
+								</div>
+								<div class="flex flex-col gap-2">
+									{
+										heroFeedItems.map((item) => (
+											<div
+												class="flex items-center gap-3"
+												style={`padding: 10px; background-color: #F8FAFC; border-radius: 6px; border-left: 3px solid ${feedBorder(item.type)}`}
+											>
+												<div
+													style={`width: 24px; height: 24px; border-radius: 50%; background-color: ${feedIconBg(item.type)}; color: ${feedIconColor(item.type)}; display: flex; align-items: center; justify-content: center; font-size: 12px`}
+												>
+													{item.icon}
+												</div>
+												<div class="flex-1">
+													<div
+														style="font-family: Inter, sans-serif; font-weight: 500; font-size: 11px; color: #334155"
+													>
+														{item.text}
+													</div>
+												</div>
+												<div
+													style="font-family: Inter, sans-serif; font-weight: 400; font-size: 10px; color: #94A3B8"
+												>
+													{item.time}
+												</div>
+											</div>
+										))
+									}
+								</div>
+							</div>
+
+							<div
+								style="background-color: #1E293B; border-radius: 8px; padding: 16px; height: 200px; position: relative; overflow: hidden"
+							>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; color: #E2E8F0; margin-bottom: 12px"
+								>
+									Facility Overview
+								</div>
+								<div class="grid grid-cols-4 gap-2">
+									{
+										Array.from({ length: 12 }).map((_, i) => (
+											<div
+												style={`height: 32px; background-color: ${i % 3 === 0 ? "rgba(34, 197, 94, 0.2)" : "rgba(100, 116, 139, 0.2)"}; border-radius: 4px; border: 1px solid ${i % 3 === 0 ? "rgba(34, 197, 94, 0.3)" : "rgba(100, 116, 139, 0.3)"}; display: flex; align-items: center; justify-content: center`}
+											>
+												<span
+													style={`font-family: Inter, sans-serif; font-weight: 500; font-size: 9px; color: ${i % 3 === 0 ? "#86EFAC" : "#94A3B8"}`}
+												>
+													{i % 3 === 0 ? "ACTIVE" : "FREE"}
+												</span>
+											</div>
+										))
+									}
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div
+						class="pointer-events-none absolute"
+						style="top: -20px; right: -20px; width: 180px; height: 180px; background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%); border-radius: 50%"
+					>
+					</div>
+					<div
+						class="pointer-events-none absolute"
+						style="bottom: -40px; left: -40px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(14, 165, 233, 0.1) 0%, transparent 70%); border-radius: 50%"
+					>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CLIENT LOGOS -->
+		<section
+			class="flex justify-center"
+			style="background-color: #FFFFFF; padding: 80px 0; border-bottom: 1px solid #F0F0F0"
+		>
+			<div class="flex flex-col items-center" style="width: 1280px">
+				<div
+					style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B; letter-spacing: 1.5px; margin-bottom: 32px; text-align: center"
+				>
+					TRUSTED BY INDUSTRY LEADERS
+				</div>
+				<div class="flex flex-wrap items-center justify-center gap-16">
+					{
+						clientLogos.map((company, i) => (
+							<div
+								class="home-client-logo-card"
+								style={`padding: 16px 28px; background-color: #F8FAFC; border-radius: 12px; border: 1px solid #E5E7EB; transition: all 0.3s ease; cursor: pointer; opacity: 0; animation: homeFadeInUp 0.6s ease-out ${i * 0.1}s forwards`}
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #475569"
+									>{company}</span>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<!-- PLATFORM OVERVIEW -->
+		<section class="flex justify-center" style="background-color: #FFFFFF; padding: 120px 0">
+			<div class="flex flex-col" style="width: 1280px">
+				<div class="mb-16 flex items-end justify-between">
+					<div style="max-width: 640px">
+						<div
+							style="display: inline-block; background-color: #EFF6FF; color: #2563EB; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; margin-bottom: 16px; letter-spacing: 0.5px"
+						>
+							UNIFIED PLATFORM
+						</div>
+						<h2
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #0F172A; line-height: 1.1; margin-bottom: 16px; letter-spacing: -0.5px"
+						>
+							One Platform. Complete Operational Command.
+						</h2>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #64748B; line-height: 1.7"
+						>
+							Centralized intelligence hub that connects every camera, sensor, and data point across
+							your entire enterprise facility ecosystem.
+						</p>
+					</div>
+					<div class="flex items-center gap-3">
+						<div
+							style="padding: 12px 24px; background-color: #F8FAFC; border-radius: 10px; border: 1px solid #E5E7EB"
+						>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 24px; color: #0F172A"
+							>
+								500+
+							</div>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #64748B"
+							>
+								Sites Deployed
+							</div>
+						</div>
+						<div
+							style="padding: 12px 24px; background-color: #F8FAFC; border-radius: 10px; border: 1px solid #E5E7EB"
+						>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 24px; color: #0F172A"
+							>
+								50M+
+							</div>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #64748B"
+							>
+								Events/Month
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="relative overflow-hidden"
+					style="width: 100%; height: 680px; background-color: #0F172A; border-radius: 16px; box-shadow: 0 32px 80px rgba(0,0,0,0.16); border: 1px solid #1E293B"
+				>
+					<div class="flex h-full">
+						<div
+							class="flex flex-col"
+							style="width: 240px; background-color: #0A0F1E; border-top-left-radius: 15px; border-bottom-left-radius: 15px; padding: 20px; border-right: 1px solid #1E293B"
+						>
+							<div
+								class="mb-6 flex items-center gap-3"
+								style="padding: 12px; background-color: #1E293B; border-radius: 10px"
+							>
+								<div
+									style="width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%)"
+								>
+								</div>
+								<div>
+									<div
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; color: #F8FAFC"
+									>
+										Operations
+									</div>
+									<div
+										style="font-family: Inter, sans-serif; font-weight: 400; font-size: 10px; color: #64748B"
+									>
+										Command Center
+									</div>
+								</div>
+							</div>
+							<div class="flex flex-col gap-1">
+								{
+									platformNav.map((item) => (
+										<div
+											class="flex cursor-pointer items-center gap-3 transition-all duration-200"
+											style={`height: 38px; padding: 0 12px; border-radius: 8px; background-color: ${item.active ? "#1E293B" : "transparent"}; border-left: 3px solid ${item.active ? "#2563EB" : "transparent"}`}
+										>
+											<div
+												style={`width: 6px; height: 6px; border-radius: 50%; background-color: ${item.active ? "#22C55E" : "#475569"}`}
+											>
+											</div>
+											<span
+												style={`font-family: Inter, sans-serif; font-weight: ${item.active ? 600 : 500}; font-size: 13px; color: ${item.active ? "#F8FAFC" : "#94A3B8"}`}
+											>
+												{item.name}
+											</span>
+										</div>
+									))
+								}
+							</div>
+						</div>
+
+						<div class="flex flex-1 flex-col" style="background-color: #0F172A">
+							<div
+								class="flex items-center justify-between"
+								style="height: 60px; padding: 0 24px; border-bottom: 1px solid #1E293B"
+							>
+								<div>
+									<h3
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #F8FAFC; margin-bottom: 2px"
+									>
+										Live Operations
+									</h3>
+									<p
+										style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #64748B"
+									>
+										Real-time facility monitoring
+									</p>
+								</div>
+								<div class="flex items-center gap-3">
+									<div
+										style="width: 200px; height: 36px; background-color: #1E293B; border-radius: 8px; display: flex; align-items: center; padding: 0 14px; border: 1px solid #334155"
+									>
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #64748B"
+											>Search...</span>
+									</div>
+									<div
+										class="flex items-center gap-2"
+										style="padding: 8px 14px; background-color: #1E293B; border-radius: 8px; border: 1px solid #334155"
+									>
+										<div
+											style="width: 6px; height: 6px; background-color: #22C55E; border-radius: 50%; box-shadow: 0 0 8px rgba(34, 197, 94, 0.6)"
+										>
+										</div>
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #F8FAFC"
+											>LIVE</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="grid grid-cols-4 gap-3" style="padding: 20px">
+								{
+									platformMetrics.map((stat) => (
+										<div
+											style="background-color: #1E293B; border-radius: 10px; padding: 14px; border: 1px solid #334155"
+										>
+											<div class="mb-2 flex items-center justify-between">
+												<span style="font-size: 20px">{stat.icon}</span>
+												<span
+													style="font-family: Inter, sans-serif; font-weight: 600; font-size: 10px; color: #22C55E"
+													>{stat.change}</span>
+											</div>
+											<div
+												style="font-family: Inter, sans-serif; font-weight: 700; font-size: 24px; color: #F8FAFC; margin-bottom: 2px"
+											>
+												{stat.number}
+											</div>
+											<div
+												style="font-family: Inter, sans-serif; font-weight: 500; font-size: 11px; color: #94A3B8"
+											>
+												{stat.label}
+											</div>
+										</div>
+									))
+								}
+							</div>
+
+							<div class="grid grid-cols-2 gap-3" style="padding: 0 20px 20px 20px">
+								<div
+									style="background-color: #1E293B; border-radius: 10px; padding: 16px; border: 1px solid #334155"
+								>
+									<h4
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #F8FAFC; margin-bottom: 12px"
+									>
+										Recent Activity
+									</h4>
+									<div class="flex flex-col gap-2">
+										{
+											platformActivities.map((activity) => (
+												<div
+													class="flex items-center gap-2"
+													style={`padding: 10px; background-color: #0F172A; border-radius: 6px; border-left: 3px solid ${activityBorder(activity.status)}`}
+												>
+													<div
+														style={`width: 24px; height: 24px; border-radius: 6px; background-color: ${activityDotBg(activity.status)}; display: flex; align-items: center; justify-content: center`}
+													>
+														<div
+															style={`width: 6px; height: 6px; border-radius: 50%; background-color: ${activityDot(activity.status)}`}
+														>
+														</div>
+													</div>
+													<div class="flex-1">
+														<div
+															style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #E2E8F0"
+														>
+															{activity.text}
+														</div>
+													</div>
+													<div
+														style="font-family: Inter, sans-serif; font-weight: 400; font-size: 10px; color: #64748B"
+													>
+														{activity.time}
+													</div>
+												</div>
+											))
+										}
+									</div>
+								</div>
+
+								<div
+									style="background-color: #1E293B; border-radius: 10px; padding: 16px; border: 1px solid #334155"
+								>
+									<h4
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #F8FAFC; margin-bottom: 12px"
+									>
+										Zone Status
+									</h4>
+									<div class="grid grid-cols-4 gap-2">
+										{
+											Array.from({ length: 12 }).map((_, i) => (
+												<div
+													style={`height: 48px; background-color: #0F172A; border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px solid ${i % 4 === 0 ? "#22C55E" : i % 4 === 1 ? "#FBBF24" : "#334155"}`}
+												>
+													<span
+														style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #F8FAFC; margin-bottom: 2px"
+													>
+														{String.fromCharCode(65 + i)}
+													</span>
+													<span
+														style={`font-family: Inter, sans-serif; font-weight: 500; font-size: 8px; color: ${i % 4 === 0 ? "#22C55E" : i % 4 === 1 ? "#FBBF24" : "#64748B"}`}
+													>
+														{i % 4 === 0 ? "LIVE" : i % 4 === 1 ? "ALERT" : "FREE"}
+													</span>
+												</div>
+											))
+										}
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- AI CAPABILITIES -->
+		<section class="flex justify-center" style="background-color: #F8FAFC; padding: 120px 0">
+			<div class="flex flex-col" style="width: 1280px">
+				<div class="mb-16 text-center">
+					<div
+						style="display: inline-block; background-color: #F0FDF4; color: #16A34A; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; margin-bottom: 16px; letter-spacing: 0.5px"
+					>
+						AI-POWERED INTELLIGENCE
+					</div>
+					<h2
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #0F172A; line-height: 1.1; margin-bottom: 16px; letter-spacing: -0.5px"
+					>
+						Operations Intelligence That Never Sleeps
+					</h2>
+					<p
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #64748B; line-height: 1.7; max-width: 700px; margin: 0 auto"
+					>
+						Advanced computer vision and predictive analytics working 24/7 to optimize your
+						operations, predict failures, and automate decision-making.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-3 gap-6">
+					{
+						capabilities.map((capability) => (
+							<div
+								class="home-capability-card"
+								style="background-color: #FFFFFF; border-radius: 16px; padding: 32px; border: 1px solid #E5E7EB; box-shadow: 0 4px 16px rgba(0,0,0,0.04); transition: all 0.3s ease"
+							>
+								<div
+									style={`width: 56px; height: 56px; border-radius: 12px; background: linear-gradient(135deg, ${capability.color}15 0%, ${capability.color}25 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 28px`}
+								>
+									{capability.icon}
+								</div>
+								<h3
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; color: #0F172A; margin-bottom: 12px; line-height: 1.3"
+								>
+									{capability.title}
+								</h3>
+								<p
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 20px"
+								>
+									{capability.description}
+								</p>
+								<div class="flex flex-col gap-2">
+									{
+										capability.features.map((feature) => (
+											<div class="flex items-center gap-2">
+												<div
+													style={`width: 6px; height: 6px; border-radius: 50%; background-color: ${capability.color}`}
+												>
+												</div>
+												<span
+													style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #475569"
+													>{feature}</span>
+											</div>
+										))
+									}
+								</div>
+							</div>
+						))
+					}
+				</div>
+
+				<div class="mt-12 grid grid-cols-3 gap-6">
+					{
+						perfStats.map((stat) => (
+							<div
+								style="background-color: #FFFFFF; border-radius: 12px; padding: 24px; border: 1px solid #E5E7EB; text-align: center"
+							>
+								<div style="font-size: 32px; margin-bottom: 8px">{stat.icon}</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #0F172A; margin-bottom: 6px"
+								>
+									{stat.number}
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #64748B"
+								>
+									{stat.label}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<!-- THREE PILLARS -->
+		<section class="flex justify-center" style="background-color: #FFFFFF; padding: 120px 0">
+			<div class="flex flex-col" style="width: 1280px">
+				<div class="mb-16 text-center">
+					<div
+						style="display: inline-block; background-color: #EDE9FE; color: #7C3AED; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; margin-bottom: 16px; letter-spacing: 0.5px"
+					>
+						PRODUCT PORTFOLIO
+					</div>
+					<h2
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #0F172A; line-height: 1.1; margin-bottom: 16px; letter-spacing: -0.5px"
+					>
+						Three Pillars of Operational Excellence
+					</h2>
+					<p
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #64748B; line-height: 1.7; max-width: 700px; margin: 0 auto"
+					>
+						Complete solutions for vision intelligence, asset integrity, and cloud transformation.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-3 gap-8">
+					{
+						pillars.map((card) => (
+							<a
+								href={card.link}
+								class="home-pillar-link block"
+								style={`text-decoration: none; color: inherit; --pillar-accent: ${card.accent}; --pillar-glow: 0 20px 48px ${card.accent}33`}
+							>
+								<div class="home-pillar-card">
+									<div
+										class="pointer-events-none absolute right-0 top-0 h-[160px] w-[160px]"
+										style={`background: radial-gradient(circle, color-mix(in srgb, ${card.accent} 8%, transparent) 0%, transparent 70%)`}
+									>
+									</div>
+
+									<div
+										class="relative z-[1] mb-6 flex h-16 w-16 items-center justify-center rounded-2xl text-[32px]"
+										style={`background: linear-gradient(135deg, ${card.accent}15 0%, ${card.accent}25 100%)`}
+									>
+										{card.icon}
+									</div>
+
+									<h3
+										class="relative z-[1] mb-1.5"
+										style="font-family: Inter, sans-serif; font-weight: 700; font-size: 24px; color: #0F172A"
+									>
+										{card.title}
+									</h3>
+
+									<div
+										class="relative z-[1] mb-4"
+										style={`font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: ${card.accent}`}
+									>
+										{card.tagline}
+									</div>
+
+									<p
+										class="relative z-[1] mb-6"
+										style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #64748B; line-height: 1.7"
+									>
+										{card.description}
+									</p>
+
+									<div class="relative z-[1] mb-6 flex flex-col gap-3">
+										{
+											card.capabilities.map((capability) => (
+												<div class="flex items-center gap-2">
+													<div
+														class="flex h-5 w-5 items-center justify-center rounded-md"
+														style={`background-color: ${card.accent}15`}
+													>
+														<div
+															class="h-1.5 w-1.5 rounded-full"
+															style={`background-color: ${card.accent}`}
+														>
+														</div>
+													</div>
+													<span
+														style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #475569"
+														>{capability}</span>
+												</div>
+											))
+										}
+									</div>
+
+									<div
+										class="relative z-[1] mb-5 rounded-xl border p-4"
+										style={`background-color: ${card.accent}08; border-color: color-mix(in srgb, ${card.accent} 20%, transparent)`}
+									>
+										<div
+											class="mb-0.5"
+											style={`font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: ${card.accent}`}
+										>
+											{card.metric}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #64748B"
+										>
+											Average customer result
+										</div>
+									</div>
+
+									<div
+										class="home-pillar-cta relative z-[1] flex items-center gap-2"
+										style={`font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: ${card.accent}`}
+									>
+										Learn More
+										<span class="home-pillar-arrow inline-block transition-transform duration-300"
+											>→</span>
+									</div>
+								</div>
+							</a>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<!-- WHY VARIPHI -->
+		<section
+			class="relative flex justify-center overflow-hidden"
+			style="background-color: #FFFFFF; padding: 100px 0"
+		>
+			<div
+				class="pointer-events-none absolute"
+				style="top: 20%; right: 5%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(34, 197, 94, 0.08) 0%, transparent 70%); border-radius: 50%"
+			>
+			</div>
+
+			<div class="relative z-10 flex gap-12" style="width: 1200px">
+				<div style="width: 45%">
+					<div
+						style="display: inline-block; background-color: #F0FDF4; color: #16A34A; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; margin-bottom: 16px; letter-spacing: 0.5px"
+					>
+						WHY CHOOSE VARIPHI
+					</div>
+					<h2
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #111111; margin-bottom: 16px"
+					>
+						The Variphi Difference
+					</h2>
+					<p
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 32px"
+					>
+						Legacy tools react. We predict.
+					</p>
+
+					<div class="flex flex-col gap-4">
+						{
+							whyRows.map((row) => (
+								<div class="flex items-center gap-3">
+									<div style="width: 16px; height: 16px">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+											<path
+												d="M4 4L12 12M12 4L4 12"
+												stroke="#EF4444"
+												stroke-width="2"
+												stroke-linecap="round"></path>
+										</svg>
+									</div>
+									<span
+										style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #9CA3AF; text-decoration: line-through"
+										>{row.before}</span>
+									<div style="width: 16px; height: 2px; background-color: #E5E7EB"></div>
+									<div style="width: 16px; height: 16px">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+											<path
+												d="M3 8L6 11L13 4"
+												stroke="#22C55E"
+												stroke-width="2"
+												stroke-linecap="round"
+												stroke-linejoin="round"></path>
+										</svg>
+									</div>
+									<span
+										style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #111111"
+										>{row.after}</span>
+								</div>
+							))
+						}
+					</div>
+				</div>
+
+				<div
+					style="width: 55%; display: flex; align-items: center; justify-content: center"
+				>
+					<div
+						class="relative overflow-hidden"
+						style="width: 600px; height: 320px; background: linear-gradient(135deg, #EFF6FF 0%, #F0F9FF 100%); border-radius: 20px; border: 2px solid #BFDBFE; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px; box-shadow: 0 8px 32px rgba(37, 99, 235, 0.12)"
+					>
+						<div
+							class="absolute"
+							style="top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%); border-radius: 50%"
+						>
+						</div>
+						<div
+							class="absolute"
+							style="bottom: -30px; left: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(14, 165, 233, 0.1) 0%, transparent 70%); border-radius: 50%"
+						>
+						</div>
+
+						<div
+							class="home-shimmer-stat relative z-[1] mb-2"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 80px; background: linear-gradient(135deg, #2563EB 0%, #0EA5E9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"
+						>
+							67%
+						</div>
+						<div
+							class="relative z-[1] mb-1.5"
+							style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #1E40AF"
+						>
+							Average TAT Reduction
+						</div>
+						<div
+							class="relative z-[1] mb-7 text-center"
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>
+							across all deployed facilities in the first 90 days
+						</div>
+
+						<div
+							class="relative z-[1] h-3 w-full overflow-hidden rounded-[24px]"
+							style="background-color: rgba(37, 99, 235, 0.1)"
+						>
+							<div
+								class="relative h-3 w-[67%] rounded-[24px]"
+								style="background: linear-gradient(90deg, #2563EB 0%, #0EA5E9 100%); box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4)"
+							>
+								<div class="home-shimmer-bar absolute inset-0 rounded-[24px]"></div>
+							</div>
+						</div>
+
+						<div
+							class="relative z-[1] mt-4"
+							style="font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: #64748B"
+						>
+							📊 Based on 50+ enterprise deployments
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CUSTOMER PROOF -->
+		<section class="flex justify-center" style="background-color: #F8FAFC; padding: 120px 0">
+			<div class="flex flex-col" style="width: 1280px">
+				<div class="mb-16 text-center">
+					<div
+						style="display: inline-block; background-color: #FEF3C7; color: #D97706; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; margin-bottom: 16px; letter-spacing: 0.5px"
+					>
+						CUSTOMER SUCCESS
+					</div>
+					<h2
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #0F172A; line-height: 1.1; margin-bottom: 16px; letter-spacing: -0.5px"
+					>
+						Trusted by Leading Enterprises
+					</h2>
+					<p
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #64748B; line-height: 1.7; max-width: 700px; margin: 0 auto"
+					>
+						See how industry leaders achieve operational excellence with Variphi.
+					</p>
+				</div>
+
+				<div class="flex w-full gap-6">
+					{
+						testimonials.map((card) => (
+							<div
+								class="home-testimonial-card flex-1 cursor-pointer"
+								style={`--t-accent: ${card.accent}; border: 2px solid #E5E7EB`}
+							>
+								<div
+									class="pointer-events-none absolute -right-10 -top-10 h-[140px] w-[140px]"
+									style={`background: radial-gradient(circle, color-mix(in srgb, ${card.accent} 8%, transparent) 0%, transparent 70%)`}
+								>
+								</div>
+
+								<div class="relative z-[1] mb-5 flex items-center justify-between">
+									<div
+										style={`background-color: ${card.industryBg}; color: ${card.accent}; padding: 6px 14px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; letter-spacing: 0.5px`}
+									>
+										{card.industry}
+									</div>
+									<div style="font-size: 32px">{card.icon}</div>
+								</div>
+
+								<div
+									class="relative z-[1] mb-6 rounded-2xl p-6 text-center"
+									style={`background-color: ${card.accent}08`}
+								>
+									<div
+										class="mb-1 leading-none"
+										style={`font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: ${card.accent}`}
+									>
+										{card.metric}
+									</div>
+									<div
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #475569"
+									>
+										{card.metricLabel}
+									</div>
+								</div>
+
+								<div
+									class="relative z-[1] mb-7"
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #475569; line-height: 1.7"
+								>
+									&ldquo;{card.quote}&rdquo;
+								</div>
+
+								<div class="relative z-[1] flex items-center gap-3">
+									<div
+										class="flex h-12 w-12 items-center justify-center rounded-xl text-lg font-bold"
+										style={`background: linear-gradient(135deg, ${card.accent}20 0%, ${card.accent}30 100%); font-family: Inter, sans-serif; color: ${card.accent}`}
+									>
+										{initials(card.name)}
+									</div>
+									<div>
+										<div
+											class="mb-0.5"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #0F172A"
+										>
+											{card.name}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #64748B"
+										>
+											{card.role}, {card.company}
+										</div>
+									</div>
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA -->
+		<section
+			class="relative flex items-center justify-center overflow-hidden"
+			style="padding: 120px 0; background-color: #0F172A"
+		>
+			<div
+				class="pointer-events-none absolute inset-0"
+				style="background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px); background-size: 60px 60px; opacity: 0.6"
+			>
+			</div>
+			<div
+				class="pointer-events-none absolute"
+				style="top: 20%; left: 10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%); border-radius: 50%; filter: blur(60px)"
+			>
+			</div>
+			<div
+				class="pointer-events-none absolute"
+				style="bottom: 20%; right: 10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(14, 165, 233, 0.12) 0%, transparent 70%); border-radius: 50%; filter: blur(60px)"
+			>
+			</div>
+
+			<div class="relative z-10 flex flex-col items-center" style="width: 1280px">
+				<div
+					style="display: inline-block; background-color: rgba(37, 99, 235, 0.15); color: #60A5FA; padding: 8px 18px; border-radius: 20px; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; margin-bottom: 24px; letter-spacing: 0.5px; border: 1px solid rgba(37, 99, 235, 0.3)"
+				>
+					READY TO TRANSFORM YOUR OPERATIONS?
+				</div>
+				<h2
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 56px; color: #F8FAFC; margin-bottom: 16px; text-align: center; letter-spacing: -0.5px"
+				>
+					See the Platform in Action
+				</h2>
+				<p
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 20px; color: #94A3B8; max-width: 680px; text-align: center; margin-bottom: 40px; line-height: 1.6"
+				>
+					Get a personalized demo tailored to your facility's unique challenges. See how leading
+					enterprises achieve 40% TAT reduction and 85% fewer breakdowns.
+				</p>
+
+				<div class="mb-12 flex gap-4">
+					<a href="/company/contact">
+						<button
+							type="button"
+							class="home-final-cta-primary"
+							style="height: 60px; padding: 0 40px; border-radius: 12px; background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%); color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; border: none; cursor: pointer; box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4); transition: all 0.3s ease"
+						>
+							Schedule Demo
+						</button>
+					</a>
+					<a href="/roi-calculator">
+						<button
+							type="button"
+							class="home-final-cta-secondary"
+							style="height: 60px; padding: 0 40px; border-radius: 12px; border: 2px solid #334155; background-color: rgba(255, 255, 255, 0.05); color: #F8FAFC; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; cursor: pointer; transition: all 0.3s ease; backdrop-filter: blur(10px)"
+						>
+							Calculate ROI
+						</button>
+					</a>
+				</div>
+
+				<div class="flex items-center gap-8">
+					{
+						ctaTrust.map((item) => (
+							<div class="flex items-center gap-2">
+								<div
+									style="width: 28px; height: 28px; border-radius: 8px; background-color: rgba(34, 197, 94, 0.15); border: 1px solid rgba(34, 197, 94, 0.3); display: flex; align-items: center; justify-content: center; font-size: 14px"
+								>
+									{item.icon}
+								</div>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #94A3B8"
+									>{item.text}</span>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+	</div>
+</Layout>
+
+<style is:global>
+	@keyframes homeFadeInUp {
+		from {
+			opacity: 0;
+			transform: translateY(20px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+
+	.home-hero-cta-primary:hover {
+		box-shadow: 0 8px 24px rgba(37, 99, 235, 0.5) !important;
+		transform: translateY(-2px);
+	}
+	.home-hero-cta-secondary:hover {
+		border-color: #2563eb !important;
+		color: #2563eb !important;
+		background-color: #f0f9ff !important;
+		transform: translateY(-2px);
+	}
+
+	.home-client-logo-card:hover {
+		background-color: #ffffff !important;
+		border-color: #2563eb !important;
+		box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15) !important;
+		transform: translateY(-2px);
+	}
+
+	.home-capability-card:hover {
+		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08) !important;
+		transform: translateY(-4px);
+	}
+
+	.home-pillar-card {
+		position: relative;
+		overflow: hidden;
+		height: 100%;
+		border: 2px solid #e5e7eb;
+		border-radius: 20px;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+		padding: 36px;
+		cursor: pointer;
+		transition: all 0.3s ease;
+	}
+	.home-pillar-link:hover .home-pillar-card {
+		border-color: var(--pillar-accent, #2563eb);
+		box-shadow: var(--pillar-glow, 0 20px 48px rgba(37, 99, 235, 0.12));
+		transform: translateY(-8px);
+	}
+	.home-pillar-link:hover .home-pillar-arrow {
+		transform: translateX(4px);
+	}
+
+	@keyframes homeShimmer {
+		0% {
+			transform: translateX(-100%);
+		}
+		100% {
+			transform: translateX(100%);
+		}
+	}
+	.home-shimmer-bar {
+		background: linear-gradient(
+			90deg,
+			transparent 0%,
+			rgba(255, 255, 255, 0.3) 50%,
+			transparent 100%
+		);
+		animation: homeShimmer 2s infinite;
+	}
+
+	.home-testimonial-card {
+		position: relative;
+		overflow: hidden;
+		border-radius: 20px;
+		padding: 36px;
+		background-color: #ffffff;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+		transition: all 0.3s ease;
+	}
+	.home-testimonial-card:hover {
+		border-color: var(--t-accent, #2563eb) !important;
+		transform: translateY(-8px);
+		box-shadow: 0 20px 48px color-mix(in srgb, var(--t-accent, #2563eb) 25%, transparent);
+	}
+
+	.home-final-cta-primary:hover {
+		box-shadow: 0 12px 32px rgba(37, 99, 235, 0.6) !important;
+		transform: translateY(-2px);
+	}
+	.home-final-cta-secondary:hover {
+		border-color: #2563eb !important;
+		background-color: rgba(37, 99, 235, 0.1) !important;
+		transform: translateY(-2px);
+	}
+</style>

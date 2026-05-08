@@ -1,0 +1,41 @@
+---
+interface Standard {
+	title: string;
+	desc: string;
+}
+
+interface Props {
+	standards: Standard[];
+}
+
+const { standards } = Astro.props;
+---
+
+<section class="bg-white px-4 py-20 md:py-[100px]">
+	<div class="mx-auto w-full max-w-[1200px]">
+		<div class="mb-4 text-center text-xs font-bold uppercase tracking-[0.12em] text-pink-500" style="font-family: Inter, sans-serif">
+			Regulatory Compliance
+		</div>
+		<h2 class="mb-4 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900" style="font-family: Inter, sans-serif">
+			Built for Regulatory Excellence
+		</h2>
+		<p class="mb-12 text-center text-[17px] text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">
+			Compliant with global pharmaceutical and chemical industry standards.
+		</p>
+		<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+			{
+				standards.map((standard) => (
+					<div class="rounded-xl border border-gray-200 bg-gray-50 p-6">
+						<div class="mb-3 flex items-center gap-2">
+							<div class="flex h-6 w-6 items-center justify-center rounded-full bg-pink-100">
+								<span class="text-xs text-pink-500">✓</span>
+							</div>
+							<div class="text-base font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{standard.title}</div>
+						</div>
+						<div class="text-sm leading-relaxed text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">{standard.desc}</div>
+					</div>
+				))
+			}
+		</div>
+	</div>
+</section>

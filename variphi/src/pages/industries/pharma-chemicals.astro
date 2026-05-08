@@ -1,0 +1,38 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import PharmaCompliance from "../../components/industries/PharmaCompliance.astro";
+import { bullets, caseMetrics, standards, stats, useCases } from "../../data/industries/pharmaChemicals";
+---
+
+<Layout title="Pharma & Chemicals · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Pharma & Chemicals"
+		eyebrowBg="#FCE7F3"
+		eyebrowColor="#BE185D"
+		title="Pharmaceutical Compliance & Safety Intelligence"
+		lead="Ensure GMP compliance, monitor cleanroom environments, and maintain regulatory audit readiness with AI-powered pharmaceutical and chemical plant operations intelligence."
+		bullets={bullets}
+		bulletColor="#EC4899"
+		stats={stats}
+		heroButtonLabel="See Pharma Solutions →"
+		heroGraphicLabel="[Pharma Operations Dashboard]"
+		useCasesHeading="Pharma & Chemical Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#EC4899"
+		caseTitle="Leading Pharma Manufacturer Success Story"
+		caseChallenge="Manual GMP documentation taking 40+ hours per week. Cleanroom violations discovered only during quarterly audits. No real-time visibility across 12 production lines and 8 cleanrooms."
+		caseSolution="Deployed Variphi Vision Intelligence for automated compliance monitoring, cleanroom surveillance, and real-time audit trail generation integrated with existing QMS and MES."
+		caseMetrics={caseMetrics}
+		caseQuote="We passed our FDA inspection with zero 483 observations. Variphi's automated audit trails gave us complete confidence and saved our QA team 35 hours every week."
+		caseQuoteName="Dr. Anita Desai"
+		caseQuoteRole="VP Quality Assurance & Regulatory Affairs"
+		ctaHeading="Ready to Achieve Regulatory Excellence?"
+		ctaSub="See how Variphi ensures pharma and chemical compliance."
+		ctaButtonClass="bg-pink-500 hover:bg-pink-700"
+	>
+		<div slot="between">
+			<PharmaCompliance standards={standards} />
+		</div>
+	</IndustryPageTemplate>
+</Layout>

@@ -1,0 +1,175 @@
+---
+import type { UseCaseActivity, UseCaseIndustry, UseCaseStat } from "../../types/useCase";
+
+interface Props {
+	eyebrowBg: string;
+	eyebrowColor: string;
+	eyebrow: string;
+	title: string;
+	lead: string;
+	stats: UseCaseStat[];
+	dashboardLabel: string;
+	activitiesHeading: string;
+	activities: UseCaseActivity[];
+	industriesHeading: string;
+	industries: UseCaseIndustry[];
+	ctaHeading: string;
+	ctaSub: string;
+	/** Full Tailwind classes for CTA, e.g. bg-red-600 hover:bg-red-700 */
+	ctaButtonClass: string;
+	/** Full Tailwind for industry cards, e.g. hover:border-red-500 */
+	industryCardHoverClass: string;
+}
+
+const {
+	eyebrowBg,
+	eyebrowColor,
+	eyebrow,
+	title,
+	lead,
+	stats,
+	dashboardLabel,
+	activitiesHeading,
+	activities,
+	industriesHeading,
+	industries,
+	ctaHeading,
+	ctaSub,
+	ctaButtonClass,
+	industryCardHoverClass,
+} = Astro.props;
+---
+
+<div class="w-full bg-white">
+	<section class="flex justify-center bg-white px-4 py-20 md:py-[100px]">
+		<div class="flex w-full max-w-[1200px] flex-col gap-12 lg:flex-row lg:gap-12">
+			<div class="flex w-full flex-col  lg:max-w-[55%]">
+				<div
+					class="w-1/2 mb-5 inline-flex items-center justify-center rounded-full px-2.5 py-1"
+					style={`background-color: ${eyebrowBg}`}
+				>
+					<span
+						class="text-[11px] font-bold uppercase"
+						style={`font-family: Inter, sans-serif; color: ${eyebrowColor}`}>{eyebrow}</span>
+				</div>
+
+				<h1
+					class="mb-5 text-[clamp(2rem,4vw,3rem)] font-bold leading-[1.12] text-neutral-900"
+					style="font-family: Inter, sans-serif"
+				>
+					{title}
+				</h1>
+
+				<p class="mb-8 max-w-[540px] text-[17px] leading-[1.7] text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">
+					{lead}
+				</p>
+
+				<div class="mb-6 flex flex-wrap gap-6">
+					{
+						stats.map((stat) => (
+							<div>
+								<div class="text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">{stat.number}</div>
+								<div class="text-xs text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">{stat.label}</div>
+							</div>
+						))
+					}
+				</div>
+
+				<a
+					href="/company/contact"
+					class="inline-flex h-[46px] w-fit items-center justify-center rounded-[20px] bg-neutral-900 px-7 text-[15px] font-semibold text-white transition-colors hover:bg-gray-800"
+					style="font-family: Inter, sans-serif"
+				>
+					Request Demo →
+				</a>
+			</div>
+
+			<div class="flex w-full flex-1 items-center justify-center lg:w-[45%]">
+				<div
+					class="flex h-[min(360px,50vh)] w-full max-w-[460px] flex-col overflow-hidden rounded-xl border border-dashed border-gray-300 bg-white"
+				>
+					<div class="h-8 shrink-0 border-b border-gray-200 bg-gray-50"></div>
+					<div class="flex flex-1 items-center justify-center bg-[#FAFAFA] p-8">
+						<span class="text-center text-sm text-gray-400" style="font-family: Inter, sans-serif; font-weight: 400">
+							{dashboardLabel}
+						</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-20 md:py-[100px]" style="background-color: #F9FAFB">
+		<div class="w-full max-w-[1200px]">
+			<h2
+				class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900"
+				style="font-family: Inter, sans-serif"
+			>
+				{activitiesHeading}
+			</h2>
+
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+				{
+					activities.map((activity) => (
+						<div class="rounded-xl border border-gray-200 bg-white p-6">
+							<div class="mb-3 text-lg font-semibold text-neutral-900" style="font-family: Inter, sans-serif">
+								{activity.title}
+							</div>
+							<div class="text-sm leading-relaxed text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">
+								{activity.desc}
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<slot name="between" />
+
+	<section class="flex flex-col items-center bg-white px-4 py-20 md:py-[100px]">
+		<div class="w-full max-w-[1200px]">
+			<h2
+				class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900"
+				style="font-family: Inter, sans-serif"
+			>
+				{industriesHeading}
+			</h2>
+
+			<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+				{
+					industries.map((industry) => (
+						<a
+							href={industry.link}
+							class:list={[
+								"block rounded-xl border border-gray-200 bg-gray-50 p-5 text-center transition-colors",
+								industryCardHoverClass,
+							]}
+						>
+							<span class="text-[15px] font-semibold text-gray-700" style="font-family: Inter, sans-serif">{industry.name}</span>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section
+		class="flex min-h-[280px] flex-col items-center justify-center px-4 py-16"
+		style="background-color: #111111"
+	>
+		<h2 class="mb-3 max-w-[720px] text-center text-4xl font-bold text-white" style="font-family: Inter, sans-serif">
+			{ctaHeading}
+		</h2>
+		<p class="mb-8 max-w-[560px] text-center text-base text-zinc-400" style="font-family: Inter, sans-serif; font-weight: 400">
+			{ctaSub}
+		</p>
+		<a
+			href="/company/contact"
+			class:list={["inline-flex h-12 items-center justify-center rounded-full px-8 text-base font-semibold text-white", ctaButtonClass]}
+			style="font-family: Inter, sans-serif"
+		>
+			Schedule Demo
+		</a>
+	</section>
+</div>

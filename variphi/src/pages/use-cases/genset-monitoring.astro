@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import GensetBetween from "../../components/use-cases/GensetBetween.astro";
+import { activities, industries, stats } from "../../data/use-cases/gensetMonitoring";
+---
+
+<Layout title="Genset Monitoring · Variphi">
+	<UseCaseStd
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#92400E"
+		eyebrow="Genset Monitoring"
+		title="24/7 Generator Health Monitoring & Predictive Maintenance"
+		lead="Monitor diesel generators and gensets in real-time with AI-powered analytics. Predict failures, optimize fuel consumption, and ensure backup power reliability."
+		stats={stats}
+		dashboardLabel="[Genset Health Dashboard]"
+		activitiesHeading="Comprehensive Generator Monitoring"
+		activities={activities}
+		industriesHeading="Industries Using Genset Monitoring"
+		industries={industries}
+		ctaHeading="Ready to Optimize Generator Performance?"
+		ctaSub="See how Variphi provides 24/7 genset monitoring and predictive maintenance."
+		ctaButtonClass="bg-amber-600 hover:bg-amber-700"
+		industryCardHoverClass="hover:border-amber-500"
+	>
+		<div slot="between">
+			<GensetBetween />
+		</div>
+	</UseCaseStd>
+</Layout>

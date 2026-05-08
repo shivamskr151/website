@@ -1,0 +1,311 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const plans = [
+	{
+		name: "Starter",
+		price: "₹4.5L",
+		period: "/month",
+		desc: "Perfect for single-facility operations",
+		features: [
+			"Up to 50 cameras",
+			"Vision Intelligence core modules",
+			"1 facility location",
+			"Email support (24hr SLA)",
+			"Monthly reports",
+			"Basic integrations",
+		],
+		cta: "Start Free Trial",
+		popular: false,
+	},
+	{
+		name: "Professional",
+		price: "₹12L",
+		period: "/month",
+		desc: "For multi-facility enterprises",
+		features: [
+			"Unlimited cameras",
+			"All Vision Intelligence modules",
+			"Asset Inspections included",
+			"Priority support (4hr SLA)",
+			"Real-time analytics",
+			"Advanced integrations",
+			"Custom workflows",
+			"Dedicated account manager",
+		],
+		cta: "Schedule Demo",
+		popular: true,
+	},
+	{
+		name: "Enterprise",
+		price: "Custom",
+		period: "",
+		desc: "For large-scale operations",
+		features: [
+			"Everything in Professional",
+			"Cloud & AI Services included",
+			"White-label options",
+			"24/7 phone support",
+			"Custom ML models",
+			"On-premise deployment",
+			"Dedicated infrastructure",
+			"Strategic consulting",
+		],
+		cta: "Contact Sales",
+		popular: false,
+	},
+];
+
+const addons = [
+	{ name: "Additional Cameras", price: "₹15K/camera/month", desc: "Add more camera endpoints to your plan" },
+	{ name: "Cloud Training", price: "₹2.5L per session", desc: "Hands-on certification for your team" },
+	{ name: "Custom Integration", price: "Starting at ₹5L", desc: "Connect with legacy systems" },
+	{ name: "Professional Services", price: "₹25K/hour", desc: "Expert consulting and implementation" },
+	{ name: "Extra Storage", price: "₹8K/TB/month", desc: "Extended video retention period" },
+	{ name: "Advanced Analytics", price: "₹3L/month", desc: "Custom dashboards and ML models" },
+];
+
+const faqs = [
+	{
+		q: "Is there a free trial?",
+		a: "Yes! We offer a 30-day free pilot program with full platform access and dedicated support.",
+	},
+	{
+		q: "What payment methods do you accept?",
+		a: "We accept bank transfers, cheques, and annual contracts. Payment terms are Net-30.",
+	},
+	{
+		q: "Can I change plans later?",
+		a: "Absolutely. You can upgrade or downgrade anytime. Changes take effect in the next billing cycle.",
+	},
+	{
+		q: "What about implementation?",
+		a: "Professional and Enterprise plans include free implementation. Starter plan has guided self-setup.",
+	},
+	{
+		q: "Are there any hidden fees?",
+		a: "No hidden fees. All pricing is transparent. The only additional costs are optional add-ons.",
+	},
+];
+---
+
+<Layout title="Pricing · Variphi">
+	<div class="w-full bg-white">
+		<section class="flex justify-center bg-white" style="padding: 100px 0 50px">
+			<div style="width: 1000px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #2563EB; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					PRICING
+				</div>
+				<h1
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 44px; color: #111111"
+				>
+					Simple, Transparent Pricing
+				</h1>
+				<p
+					class="mx-auto mb-8 max-w-[640px] text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #6B7280"
+				>
+					Choose the plan that fits your operations. All plans include 24/7 support, free updates, and
+					enterprise SLA.
+				</p>
+			</div>
+		</section>
+
+		<section class="flex justify-center" style="padding: 0 0 100px">
+			<div class="flex gap-6" style="width: 1200px">
+				{
+					plans.map((plan) => (
+						<div
+							class="relative flex flex-col rounded-2xl"
+							style={`width: 380px; background-color: #FFFFFF; border: ${plan.popular ? "2px solid #2563EB" : "1px solid #E5E7EB"}; border-radius: 16px; box-shadow: ${plan.popular ? "0 8px 32px rgba(37,99,235,0.12)" : "0 2px 8px rgba(0,0,0,0.04)"}; padding: 32px`}
+						>
+							{plan.popular && (
+								<div
+									class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 rounded-full px-4 py-1"
+									style="background-color: #2563EB"
+								>
+									<span
+										style="font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; color: #FFFFFF"
+										>MOST POPULAR</span>
+								</div>
+							)}
+
+							<div
+								class="mb-2"
+								style="font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; color: #111111"
+							>
+								{plan.name}
+							</div>
+							<div
+								class="mb-4"
+								style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+							>
+								{plan.desc}
+							</div>
+
+							<div class="mb-6">
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 700; font-size: 40px; color: #111111"
+									>{plan.price}</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #6B7280"
+									>{plan.period}</span>
+							</div>
+
+							<a href="/company/contact" class="mb-6 block w-full">
+								<button
+									type="button"
+									class:list={[
+										"w-full rounded-xl transition-colors",
+										plan.popular ? "hover:bg-blue-700" : "hover:bg-gray-800",
+									]}
+									style={`height: 48px; background-color: ${plan.popular ? "#2563EB" : "#111111"}; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; border: none; cursor: pointer`}
+								>
+									{plan.cta}
+								</button>
+							</a>
+
+							<div class="flex flex-col gap-3">
+								{plan.features.map((feature) => (
+									<div class="flex items-start gap-3">
+										<svg
+											width="20"
+											height="20"
+											viewBox="0 0 20 20"
+											fill="none"
+											class="shrink-0"
+											style="margin-top: 2px"
+											aria-hidden="true"
+										>
+											<circle cx="10" cy="10" r="10" fill="#DCFCE7" />
+											<path
+												d="M6 10L9 13L14 7"
+												stroke="#16A34A"
+												stroke-width="2"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+											/>
+										</svg>
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #1F2937"
+											>{feature}</span>
+									</div>
+								))}
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</section>
+
+		<section class="flex justify-center" style="background-color: #F9FAFB; padding: 80px 0">
+			<div style="width: 1200px">
+				<h2
+					class="mb-8 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+				>
+					Add-Ons & Services
+				</h2>
+
+				<div class="grid grid-cols-3 gap-6">
+					{
+						addons.map((addon) => (
+							<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #E5E7EB">
+								<div
+									class="mb-2"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111"
+								>
+									{addon.name}
+								</div>
+								<div
+									class="mb-2"
+									style="font-family: Inter, sans-serif; font-weight: 700; font-size: 18px; color: #2563EB"
+								>
+									{addon.price}
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280"
+								>
+									{addon.desc}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex justify-center" style="padding: 80px 0">
+			<div style="width: 800px">
+				<h2
+					class="mb-8 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+				>
+					Frequently Asked Questions
+				</h2>
+
+				<div class="flex flex-col gap-4">
+					{
+						faqs.map((faq) => (
+							<div class="rounded-xl p-6" style="background-color: #F9FAFB; border: 1px solid #F0F0F0">
+								<div
+									class="mb-2"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111"
+								>
+									{faq.q}
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6"
+								>
+									{faq.a}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="flex flex-col items-center justify-center"
+			style="background-color: #111111; height: 280px"
+		>
+			<h2
+				class="mb-3 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF"
+			>
+				Ready to Get Started?
+			</h2>
+			<p
+				class="mb-8 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #A1A1AA"
+			>
+				Start your free 30-day trial today.
+			</p>
+			<div class="flex gap-4">
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="transition-colors hover:bg-blue-700"
+						style="height: 48px; padding: 0 32px; border-radius: 24px; background-color: #2563EB; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer"
+					>
+						Start Free Trial
+					</button>
+				</a>
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="transition-colors hover:bg-white/10"
+						style="height: 48px; padding: 0 32px; border-radius: 24px; background-color: transparent; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: 1.5px solid rgba(255, 255, 255, 0.3); cursor: pointer"
+					>
+						Talk to Sales
+					</button>
+				</a>
+			</div>
+		</section>
+	</div>
+</Layout>

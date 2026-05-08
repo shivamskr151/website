@@ -1,0 +1,643 @@
+---
+const heroStats = [
+	{ number: "40%", label: "TAT Reduction" },
+	{ number: "22 min", label: "Avg Incident Resolution" },
+	{ number: "99.2%", label: "ANPR Accuracy" },
+	{ number: "24/7", label: "Real-Time Monitoring" },
+];
+
+const modules = [
+	{ name: "Live Operations", desc: "Real-time monitoring dashboard with multi-camera views and instant status updates" },
+	{ name: "TAT Command", desc: "Track turnaround time from gate-in to gate-out with SLA monitoring and alerts" },
+	{ name: "Parking Management", desc: "Automated bay allocation, occupancy tracking, and optimization analytics" },
+	{ name: "Visitor Management", desc: "Digital check-in, badge printing, access control, and visitor tracking" },
+	{ name: "Social Wall", desc: "Live feed of yard activities, announcements, and critical event broadcasts" },
+	{ name: "Activities & Events", desc: "Comprehensive event logging, categorization, and historical trend analysis" },
+	{ name: "Investigations", desc: "AI-powered video search across all cameras using natural language queries" },
+	{ name: "Transporter Scorecards", desc: "Performance benchmarking, compliance tracking, and vendor ratings" },
+	{ name: "Safety & Compliance", desc: "Automated PPE detection, restricted zone monitoring, and violation alerts" },
+	{ name: "Yard & Bay Utilization", desc: "Visual heat maps, occupancy optimization, and capacity planning tools" },
+	{ name: "VMS & Cameras", desc: "Unified video management system supporting 500+ cameras and 50+ VMS brands" },
+	{ name: "Video Agent", desc: "Conversational AI for video search - ask questions in plain English" },
+];
+
+const inboundServices = [
+	{ title: "ANPR with 99.2% Accuracy", desc: "Multi-country plate recognition including damaged plates" },
+	{ title: "Predictive ETA", desc: "Historical pattern analysis for accurate arrival predictions" },
+	{ title: "Pre-Bay Allocation", desc: "Smart assignment before vehicle arrival for faster TAT" },
+	{ title: "Blacklist Management", desc: "Automated blocking of blacklisted vehicles and drivers" },
+	{ title: "Weighbridge Integration", desc: "Automatic trigger and tare weight capture" },
+	{ title: "Gate Automation", desc: "Barrier control, RFID integration, and access management" },
+];
+
+const investigationServices = [
+	{ title: "Natural Language Search", desc: 'Ask "show me red trucks yesterday" and get instant results' },
+	{ title: "Cross-Camera Tracking", desc: "Track vehicles and people across multiple camera feeds" },
+	{ title: "Instant Footage Retrieval", desc: "Search across petabytes in under 3 seconds" },
+	{ title: "Object & Attribute Search", desc: "Find by color, type, size, direction, and custom attributes" },
+	{ title: "Timeline Reconstruction", desc: "Automatic event timeline creation from multiple sources" },
+	{ title: "Export & Sharing", desc: "One-click export with timestamps for authorities" },
+];
+
+const safetyServices = [
+	{ title: "PPE Detection", desc: "Hard hat, vest, gloves, safety shoes detection with alerts" },
+	{ title: "Restricted Zone Monitoring", desc: "Unauthorized entry detection in hazardous areas" },
+	{ title: "Behavior Analytics", desc: "Detect running, fighting, smoking, and unsafe actions" },
+	{ title: "Crowd Monitoring", desc: "Occupancy limits and social distancing compliance" },
+	{ title: "Slip & Fall Detection", desc: "Instant alerts for fall incidents with location tracking" },
+	{ title: "Compliance Reporting", desc: "Automated safety audit logs and regulatory reports" },
+];
+
+const vmsServices = [
+	{ title: "Multi-Brand Support", desc: "Works with Hikvision, Dahua, Axis, Bosch, and 50+ more" },
+	{ title: "Centralized Recording", desc: "Petabyte-scale storage with intelligent retention policies" },
+	{ title: "Live Streaming", desc: "Low-latency multi-camera viewing with custom layouts" },
+	{ title: "PTZ Control", desc: "Pan-tilt-zoom control with preset positions and tours" },
+	{ title: "Health Monitoring", desc: "Camera status, uptime tracking, and auto-recovery" },
+	{ title: "Mobile Access", desc: "iOS and Android apps for remote monitoring" },
+];
+
+const integrations = [
+	{
+		title: "ERP Integration",
+		systems: ["SAP", "Oracle ERP", "Microsoft Dynamics", "Tally"],
+		description: "Bi-directional sync of gate entries, inventory, and logistics data",
+	},
+	{
+		title: "Access Control",
+		systems: ["HID", "Honeywell", "ZKTeco", "Suprema"],
+		description: "Automated barrier control, RFID integration, and access logs",
+	},
+	{
+		title: "Weighbridge Systems",
+		systems: ["All Major Brands", "Custom Protocols", "Legacy Systems", "New Installations"],
+		description: "Automatic weighment capture and tare weight management",
+	},
+];
+
+const caseStudies = [
+	{
+		industry: "LOGISTICS",
+		color: "#2563EB",
+		bg: "#EFF6FF",
+		company: "Major Port Operator",
+		challenge: "Manual gate operations causing 4-hour average TAT",
+		solution: "Vision Intelligence with ANPR and automated workflows",
+		results: ["67% TAT reduction", "22 min avg resolution", "₹8.5 Cr annual savings"],
+	},
+	{
+		industry: "OIL & GAS",
+		color: "#D97706",
+		bg: "#FEF3C7",
+		company: "Leading Refinery",
+		challenge: "Safety incidents and compliance gaps",
+		solution: "AI-powered safety monitoring across 200+ cameras",
+		results: ["85% fewer violations", "100% PPE compliance", "Zero regulatory fines"],
+	},
+	{
+		industry: "MANUFACTURING",
+		color: "#16A34A",
+		bg: "#F0FDF4",
+		company: "Steel Plant",
+		challenge: "Theft and security incidents costing millions",
+		solution: "Perimeter security with AI investigations",
+		results: ["95% incident reduction", "15 min investigation time", "₹12 Cr loss prevention"],
+	},
+];
+
+const industries = [
+	{ name: "Logistics & Ports", link: "/industries/logistics-ports" },
+	{ name: "Oil & Gas", link: "/industries/oil-gas" },
+	{ name: "Manufacturing", link: "/industries/manufacturing" },
+	{ name: "Pharma & Chemicals", link: "/industries/pharma-chemicals" },
+	{ name: "Mining & Metals", link: "/industries/mining-metals" },
+	{ name: "Commercial Real Estate", link: "/industries/commercial-real-estate" },
+	{ name: "Government", link: "/industries/government" },
+	{ name: "Smart City", link: "/industries/smart-city" },
+];
+---
+
+<div class="w-full bg-white">
+	<!-- Hero -->
+	<section class="flex justify-center bg-white" style="padding: 140px 0 120px 0">
+		<div class="flex flex-col items-center" style="width: 1200px">
+			<div
+				class="mb-6 inline-flex items-center justify-center"
+				style="background-color: #EFF6FF; padding: 8px 24px; border-radius: 28px"
+			>
+				<span
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #2563EB; text-transform: uppercase; letter-spacing: 1px"
+					>VISION INTELLIGENCE PLATFORM</span>
+			</div>
+
+			<h1
+				class="mb-8 max-w-[950px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; color: #111111; line-height: 1.1"
+			>
+				See Everything. Miss Nothing. Act Instantly.
+			</h1>
+
+			<p
+				class="mb-12 max-w-[800px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 21px; color: #6B7280; line-height: 1.7"
+			>
+				Real-time yard monitoring, AI-powered investigations, automated safety compliance, and intelligent
+				video analytics — unified in one platform built for enterprise-scale operations.
+			</p>
+
+			<div class="mb-12 flex gap-16">
+				{
+					heroStats.map((stat) => (
+						<div class="flex flex-col items-center">
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #2563EB"
+							>
+								{stat.number}
+							</div>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #6B7280"
+							>
+								{stat.label}
+							</div>
+						</div>
+					))
+				}
+			</div>
+
+			<div class="flex gap-4">
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="transition-colors hover:bg-gray-800"
+						style="height: 56px; padding: 0 36px; border-radius: 28px; background-color: #111111; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer"
+					>
+						Schedule a Demo →
+					</button>
+				</a>
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="flex items-center gap-2 transition-colors hover:bg-gray-50"
+						style="height: 56px; padding: 0 36px; border-radius: 28px; border: 2px solid #E5E7EB; background-color: transparent; color: #111111; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer"
+					>
+						<div
+							style="width: 16px; height: 16px; border-left: 8px solid currentColor; border-top: 5px solid transparent; border-bottom: 5px solid transparent"
+						>
+						</div>
+						Watch Product Tour
+					</button>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Core Modules -->
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				12 Integrated Modules. One Unified Platform.
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Complete operational visibility from gate entry to exit with purpose-built modules for every workflow.
+			</p>
+
+			<div class="grid grid-cols-4 gap-6">
+				{
+					modules.map((module) => (
+						<div
+							class="flex flex-col rounded-2xl p-6 transition-all hover:shadow-lg"
+							style="background-color: #FFFFFF; border: 1px solid #E5E7EB"
+						>
+							<div
+								class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg"
+								style="background-color: #EFF6FF"
+							>
+								<div style="width: 8px; height: 8px; border-radius: 50%; background-color: #2563EB" />
+							</div>
+							<h3
+								class="mb-2"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 17px; color: #111111"
+							>
+								{module.name}
+							</h3>
+							<p
+								style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6"
+							>
+								{module.desc}
+							</p>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- Key Capabilities -->
+	<section class="flex flex-col items-center bg-white" style="padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Enterprise-Grade Video Intelligence
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Powerful AI-driven capabilities that transform cameras into intelligent sensors.
+			</p>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #EFF6FF; border: 2px solid #BFDBFE">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #2563EB; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Inbound Intelligence & ANPR
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Know every vehicle before it arrives. Automated number plate recognition with predictive
+							arrival times and intelligent pre-allocation transforms yard operations.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								inboundServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #DBEAFE">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #F0FDF4; border: 2px solid #BBF7D0">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #16A34A; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							AI-Powered Investigations
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Find any event across thousands of cameras in seconds. Natural language search and
+							AI-powered video analytics revolutionize incident investigations.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								investigationServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #D1FAE5">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #FEF2F2; border: 2px solid #FECACA">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #DC2626; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Automated Safety Monitoring
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							24/7 AI-powered safety monitoring with instant alerts for PPE violations, restricted zone
+							breaches, and unsafe behaviors across your facility.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								safetyServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #FEE2E2">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="rounded-2xl p-10" style="background-color: #FEF3C7; border: 2px solid #FDE68A">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #D97706; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Enterprise Video Management
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Unified VMS supporting 500+ cameras from 50+ brands. Centralized recording, playback, and
+							management across multiple sites and facilities.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								vmsServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #FDE68A">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Integrations -->
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Seamless System Integration
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Connect with your existing enterprise systems for unified operations.
+			</p>
+
+			<div class="grid grid-cols-3 gap-8">
+				{
+					integrations.map((integration) => (
+						<div class="rounded-2xl p-8" style="background-color: #FFFFFF; border: 1px solid #E5E7EB">
+							<h3
+								class="mb-4"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #111111"
+							>
+								{integration.title}
+							</h3>
+							<p
+								class="mb-6"
+								style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6"
+							>
+								{integration.description}
+							</p>
+							<div class="flex flex-col gap-2">
+								{integration.systems.map((system) => (
+									<div class="flex items-center gap-2">
+										<div style="width: 4px; height: 4px; border-radius: 50%; background-color: #2563EB" />
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #374151"
+											>{system}</span>
+									</div>
+								))}
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- Case Studies -->
+	<section class="flex flex-col items-center bg-white" style="padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Success Stories
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Real results from vision intelligence deployments.
+			</p>
+
+			<div class="grid grid-cols-3 gap-8">
+				{
+					caseStudies.map((study) => (
+						<div class="rounded-2xl p-8" style="background-color: #F9FAFB; border: 1px solid #E5E7EB">
+							<div
+								class="mb-4 inline-block"
+								style={`background-color: ${study.bg}; color: ${study.color}; padding: 6px 14px; border-radius: 16px; font-family: Inter, sans-serif; font-weight: 700; font-size: 11px`}
+							>
+								{study.industry}
+							</div>
+							<h3
+								class="mb-3"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #111111"
+							>
+								{study.company}
+							</h3>
+							<div class="mb-4">
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Challenge
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #374151; line-height: 1.6"
+								>
+									{study.challenge}
+								</div>
+							</div>
+							<div class="mb-4">
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Solution
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #374151; line-height: 1.6"
+								>
+									{study.solution}
+								</div>
+							</div>
+							<div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Results
+								</div>
+								<div class="flex flex-col gap-2">
+									{study.results.map((result) => (
+										<div class="flex items-center gap-2">
+											<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+												<path
+													d="M3 8L6 11L13 4"
+													stroke={study.color}
+													stroke-width="2"
+													stroke-linecap="round"
+													stroke-linejoin="round"
+												/>
+											</svg>
+											<span
+												style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #111111"
+												>{result}</span>
+										</div>
+									))}
+								</div>
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- Industries -->
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-12 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+			>
+				Industries We Serve
+			</h2>
+
+			<div class="grid grid-cols-4 gap-6">
+				{
+					industries.map((industry) => (
+						<a href={industry.link} class="block" style="text-decoration: none; color: inherit">
+							<div
+								class="rounded-xl p-6 text-center transition-all hover:border-blue-500 hover:shadow-md"
+								style="background-color: #FFFFFF; border: 1px solid #E5E7EB; cursor: pointer"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #374151"
+									>{industry.name}</span>
+							</div>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- CTA -->
+	<section
+		class="flex flex-col items-center justify-center"
+		style="background-color: #111111; padding: 100px 0"
+	>
+		<h2
+			class="mb-4 max-w-[800px] text-center"
+			style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #FFFFFF"
+		>
+			See Vision Intelligence in Action
+		</h2>
+		<p
+			class="mb-10 max-w-[600px] text-center"
+			style="font-family: Inter, sans-serif; font-weight: 400; font-size: 19px; color: #A1A1AA"
+		>
+			Book a personalized walkthrough and see how Vision Intelligence transforms your operations.
+		</p>
+		<div class="mb-8 flex gap-4">
+			<a href="/company/contact">
+				<button
+					type="button"
+					class="transition-colors hover:bg-blue-700"
+					style="height: 56px; padding: 0 36px; border-radius: 28px; background-color: #2563EB; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; border: none; cursor: pointer"
+				>
+					Schedule Demo
+				</button>
+			</a>
+			<a href="/company/contact">
+				<button
+					type="button"
+					class="transition-colors hover:bg-gray-800"
+					style="height: 56px; padding: 0 36px; border-radius: 28px; border: 2px solid rgba(255,255,255,0.3); background-color: transparent; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; cursor: pointer"
+				>
+					Download Product Brief
+				</button>
+			</a>
+		</div>
+		<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280">
+			Free trial available · Deploy in 2-4 weeks · Enterprise SLA · 24/7 support
+		</div>
+	</section>
+</div>
+

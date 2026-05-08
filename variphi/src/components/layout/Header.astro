@@ -1,0 +1,796 @@
+---
+const pathname = Astro.url.pathname;
+
+const isProductsActive =
+	pathname.startsWith("/products") || pathname === "/pricing";
+const isIndustriesActive = pathname.startsWith("/industries");
+const isUseCasesActive = pathname.startsWith("/use-cases");
+const isResourcesActive = pathname.startsWith("/resources");
+const isAboutActive = pathname.startsWith("/company");
+
+const useCaseMega = [
+	{
+		id: "safety",
+		title: "Safety & Compliance",
+		description: "Workplace safety automation",
+		capabilitiesLine: "Safety & Compliance capabilities",
+		href: "/use-cases/safety-compliance",
+		activities: [
+			"PPE Detection",
+			"Hard Hat Compliance",
+			"Safety Vest Monitoring",
+			"Zone Monitoring",
+			"Restricted Area Alerts",
+			"Fire Detection",
+			"Smoke Detection",
+			"Emergency Exit Monitoring",
+			"Safety Audits",
+			"Compliance Reporting",
+			"Incident Documentation",
+			"Safety Training Verification",
+			"Hazard Identification",
+			"Fall Detection",
+			"Confined Space Monitoring",
+			"Equipment Safety Checks",
+		],
+	},
+	{
+		id: "security",
+		title: "Security & Surveillance",
+		description: "Intelligent security systems",
+		capabilitiesLine: "Security & Surveillance capabilities",
+		href: "/use-cases/security-surveillance",
+		activities: [
+			"Intrusion Detection",
+			"Perimeter Monitoring",
+			"ANPR / LPR",
+			"Loitering Detection",
+			"After-Hours Monitoring",
+			"Fence Line Monitoring",
+			"Crowd Formation Alerts",
+			"Left-Object Detection",
+			"PTZ Auto-Tracking",
+			"Access Gate Analytics",
+			"Visitor Journey Mapping",
+			"Tamper Alerts",
+			"Thermal Anomaly",
+			"Drone Correlation",
+			"Command Center Views",
+			"Evidence Clip Export",
+		],
+	},
+	{
+		id: "operations",
+		title: "Operations Monitoring",
+		description: "Process optimization & control",
+		capabilitiesLine: "Operations Monitoring capabilities",
+		href: "/use-cases/operations-monitoring",
+		activities: [
+			"Downtime Detection",
+			"Line Rate Monitoring",
+			"SOP Adherence",
+			"Shift Handover Logs",
+			"Energy Anomaly",
+			"Environmental Limits",
+			"Tank Level Visuals",
+			"Spill Awareness",
+			"Conveyor Jam Detection",
+			"Idle Equipment Alerts",
+			"Throughput KPI",
+			"Bottleneck Heatmaps",
+			"Quality Gate Checks",
+			"OEE Signals",
+			"Digital Checklists",
+			"Exception Escalation",
+		],
+	},
+	{
+		id: "asset",
+		title: "Asset & Inventory",
+		description: "Real-time asset visibility",
+		capabilitiesLine: "Asset & Inventory capabilities",
+		href: "/use-cases/asset-inventory",
+		activities: [
+			"Inventory Accuracy",
+			"Lot / Pallet ID",
+			"Dock Utilization",
+			"Yard Slotting",
+			"Equipment Location",
+			"Tool Tracking",
+			"Trailer Utilization",
+			"Cross-Dock Timing",
+			"RFID Correlation",
+			"Exception Audits",
+			"Cycle Count Assist",
+			"Damage Capture",
+			"Load Verification",
+			"Chain-of-Custody",
+			"Returnable Asset Tracking",
+			"Serial Aggregation",
+		],
+	},
+	{
+		id: "people",
+		title: "People Analytics",
+		description: "Workforce & visitor insights",
+		capabilitiesLine: "People Analytics capabilities",
+		href: "/use-cases/people-analytics",
+		activities: [
+			"Footfall Trends",
+			"Occupancy Zones",
+			"Dwell Analytics",
+			"Queue Length",
+			"Entrance/Exit Counts",
+			"Lobby Monitoring",
+			"Desk Utilization",
+			"Meeting Room Usage",
+			"Visitor Badging",
+			"Tailgating Alerts",
+			"Crowd Density",
+			"ER Wait Visibility",
+			"Staffing Ratios",
+			"Heatmaps Export",
+			"Privacy Masking",
+			"Capacity Limits",
+		],
+	},
+	{
+		id: "genset",
+		title: "Genset Monitoring",
+		description: "Generator health & analytics",
+		capabilitiesLine: "Genset Monitoring capabilities",
+		href: "/use-cases/genset-monitoring",
+		activities: [
+			"Runtime Hours",
+			"Fuel Level Trends",
+			"Load Bank Tests",
+			"Coolant Temperature",
+			"Oil Pressure",
+			"Vibration Anomaly",
+			"Exhaust Smoke",
+			"Starter Health",
+			"Battery Voltage",
+			"Alternator Output",
+			"ATS Events",
+			"Geo / Site Rollup",
+			"Predictive Service Windows",
+			"Fleet Benchmarks",
+			"EMI Noise Trending",
+			"Maintenance Work Orders",
+		],
+	},
+	{
+		id: "law",
+		title: "Law Enforcement",
+		description: "Investigation & crime analysis",
+		capabilitiesLine: "Law Enforcement capabilities",
+		href: "/use-cases/law-enforcement",
+		activities: [
+			"Evidence Triage",
+			"Scene Reconstruction",
+			"LPR Hotlists",
+			"Cross-Camera Tracking",
+			"Interview Room Logs",
+			"Evidence Chain Integrity",
+			"Redaction Tools",
+			"Case Brief Generation",
+			"BOLO Matching",
+			"Interview Timelines",
+			"Drone Ingest",
+			"NVR Federation",
+			"Analytics Briefs",
+			"Audit Logs",
+			"CJIS Readiness Mapping",
+			"Watchlist Correlation",
+		],
+	},
+	{
+		id: "cloud",
+		title: "Cloud & AI Services",
+		description: "Enterprise transformation",
+		capabilitiesLine: "Cloud & AI Services capabilities",
+		href: "/use-cases/cloud-ai-services",
+		activities: [
+			"Data Lake Modernization",
+			"MLOps Pipelines",
+			"GenAI Guardrails",
+			"FinOps Dashboards",
+			"Lift-and-Shift Planning",
+			"Kubernetes Baseline",
+			"IaC Templates",
+			"Observability Stack",
+			"Zero Trust Rollout",
+			"Identity Hardening",
+			"Fine-Tuning Playbooks",
+			"RAG Connectors",
+			"Eval Harnesses",
+			"Canary Releases",
+			"Cost Attribution",
+			"Training Programs",
+		],
+	},
+];
+
+const useCaseIcons: { d: string | string[] }[] = [
+	{ d: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" },
+	{
+		d: "M23 7l-7 5 7 5V7z M3 5h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z",
+	},
+	{
+		d: [
+			"M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992.006.18.01.362.01.544 0 .183-.004.364-.01.544-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.544c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z",
+			"M15 12a3 3 0 11-6 0 3 3 0 016 0z",
+		],
+	},
+	{ d: "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" },
+	{
+		d: "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm12 4v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75",
+	},
+	{ d: "M13 2L3 14h9l-1 8 10-12h-9l1-8z" },
+	{
+		d: "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z",
+	},
+	{
+		d: "M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z",
+	},
+];
+---
+
+<header id="site-header">
+	<nav
+		class="sticky top-0 z-50 flex h-[72px] items-center justify-center bg-white"
+		style="box-shadow: 0 1px 3px rgba(0,0,0,0.06)"
+	>
+		<div class="flex h-full w-[1440px] items-center justify-between px-8">
+			<a
+				href="/"
+				class="flex items-center gap-2"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 22px; color: #111111"
+			>
+				<img
+					src="/variphi-mark.svg"
+					alt=""
+					width="32"
+					height="32"
+					class="shrink-0"
+					aria-hidden="true"
+				/>
+				<span>Variphi</span>
+			</a>
+
+			<div
+				class="flex items-center gap-8"
+				style="font-family: Inter, sans-serif; font-weight: 500; font-size: 15px"
+			>
+				<!-- Products -->
+				<div class="group relative">
+					<div class="relative">
+						<button
+							type="button"
+							class="flex cursor-default items-center gap-1 transition-colors hover:text-gray-900"
+							style={`color: ${isProductsActive ? "#111111" : "#3D3D3D"}`}
+						>
+							Products
+							<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+								<path
+									d="M3 5L6 8L9 5"
+									stroke="currentColor"
+									stroke-width="1.5"
+									stroke-linecap="round"></path>
+							</svg>
+						</button>
+						{
+							isProductsActive && (
+								<div
+									class="absolute bottom-[-8px] left-0 right-0 h-[2px]"
+									style="background-color: #2563EB"
+								/>
+							)
+						}
+					</div>
+					<div
+						class="invisible absolute left-0 top-full z-50 pt-2 opacity-0 transition-opacity duration-150 group-hover:visible group-hover:opacity-100"
+					>
+						<div
+							class="w-[280px] rounded-xl border border-gray-100 bg-white py-2 shadow-lg"
+						>
+							<a
+								href="/products/vision-intelligence"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Vision Intelligence</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Real-time yard monitoring & AI</span>
+							</a>
+							<a
+								href="/products/asset-inspections"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Asset Inspections</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Predictive maintenance platform</span>
+							</a>
+							<a
+								href="/products/cloud-ai-services"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Cloud & AI Services</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>GenAI, cloud consulting & training</span>
+							</a>
+							<div style="height: 1px; background-color: #F0F0F0; margin: 8px 0"></div>
+							<a
+								href="/pricing"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Pricing</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Industries -->
+				<div class="group relative">
+					<div class="relative">
+						<button
+							type="button"
+							class="flex cursor-default items-center gap-1 transition-colors hover:text-gray-900"
+							style={`color: ${isIndustriesActive ? "#111111" : "#3D3D3D"}`}
+						>
+							Industries
+							<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+								<path
+									d="M3 5L6 8L9 5"
+									stroke="currentColor"
+									stroke-width="1.5"
+									stroke-linecap="round"></path>
+							</svg>
+						</button>
+						{
+							isIndustriesActive && (
+								<div
+									class="absolute bottom-[-8px] left-0 right-0 h-[2px]"
+									style="background-color: #2563EB"
+								/>
+							)
+						}
+					</div>
+					<div
+						class="invisible absolute left-0 top-full z-50 pt-2 opacity-0 transition-opacity duration-150 group-hover:visible group-hover:opacity-100"
+					>
+						<div
+							class="w-[280px] rounded-xl border border-gray-100 bg-white py-2 shadow-lg"
+						>
+							<a
+								href="/industries/oil-gas"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Oil & Gas</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Refinery & upstream operations</span>
+							</a>
+							<a
+								href="/industries/logistics-ports"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Logistics & Ports</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Container tracking & yard management</span>
+							</a>
+							<a
+								href="/industries/manufacturing"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Manufacturing</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Smart factory & Industry 4.0</span>
+							</a>
+							<a
+								href="/industries/pharma-chemicals"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Pharma & Chemicals</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>GMP compliance & safety</span>
+							</a>
+							<a
+								href="/industries/mining-metals"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Mining & Metals</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Mine safety & equipment monitoring</span>
+							</a>
+							<a
+								href="/industries/education"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Education</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Smart campus safety & operations</span>
+							</a>
+							<a
+								href="/industries/healthcare"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Healthcare</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Patient safety & facility monitoring</span>
+							</a>
+							<a
+								href="/industries/retail"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Retail</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Loss prevention & customer analytics</span>
+							</a>
+							<a
+								href="/industries/government"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Government</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Public safety & infrastructure</span>
+							</a>
+							<a
+								href="/industries/smart-city"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Smart City</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Urban infrastructure & IoT</span>
+							</a>
+							<a
+								href="/industries/banking-finance"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Banking & Finance</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Branch security & ATM monitoring</span>
+							</a>
+							<a
+								href="/industries/commercial-real-estate"
+								class="flex flex-col px-4 py-3 transition-colors hover:bg-gray-50"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Commercial Real Estate</span>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+									>Smart buildings & property management</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Use Cases mega menu -->
+				<div class="group relative">
+					<div class="relative">
+						<button
+							type="button"
+							class="flex cursor-default items-center gap-1 transition-colors hover:text-gray-900"
+							style={`color: ${isUseCasesActive ? "#111111" : "#3D3D3D"}`}
+						>
+							Use Cases
+							<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+								<path
+									d="M3 5L6 8L9 5"
+									stroke="currentColor"
+									stroke-width="1.5"
+									stroke-linecap="round"></path>
+							</svg>
+						</button>
+						{
+							isUseCasesActive && (
+								<div
+									class="absolute bottom-[-8px] left-0 right-0 h-[2px]"
+									style="background-color: #2563EB"
+								/>
+							)
+						}
+					</div>
+					<div
+						class="invisible absolute -left-20 top-full z-50 w-[min(920px,calc(100vw-2rem))] max-w-[920px] pt-2 opacity-0 transition-opacity duration-150 group-hover:visible group-hover:opacity-100"
+					>
+						<div
+							class="flex overflow-hidden rounded-xl border border-gray-100 bg-white shadow-xl"
+							style="box-shadow: 0 10px 40px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.06)"
+						>
+							<div
+								class="flex w-[min(360px,38%)] shrink-0 flex-col border-r border-gray-100 py-5 pl-5 pr-3"
+							>
+								<p
+									class="mb-1"
+									style="font-family: Inter, sans-serif; font-weight: 700; font-size: 15px; color: #111111; letter-spacing: -0.01em"
+								>
+									Use Cases & Solutions
+								</p>
+								<p
+									class="mb-4"
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280; line-height: 1.45"
+								>
+									AI-powered solutions for every need
+								</p>
+								<div class="flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto pr-1">
+									{
+										useCaseMega.map((cat, i) => (
+											<button
+												type="button"
+												class:list={[
+													"usecase-tab",
+													"flex w-full items-start gap-3 rounded-lg border-0 bg-transparent py-2.5 pl-2 pr-2 text-left transition-colors hover:bg-gray-50",
+													i === 0 && "usecase-tab-active",
+												]}
+												style="font-family: Inter, sans-serif"
+												data-usecase-tab={cat.id}
+											>
+												<span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center text-[#6B7280]">
+													<svg
+														width="20"
+														height="20"
+														viewBox="0 0 24 24"
+														fill="none"
+														stroke="currentColor"
+														stroke-width="1.5"
+														stroke-linecap="round"
+														stroke-linejoin="round"
+														aria-hidden="true"
+													>
+														{
+															Array.isArray(useCaseIcons[i]?.d)
+																? useCaseIcons[i]!.d.map((p) => <path d={p} />)
+																: (
+																		<path d={(useCaseIcons[i]?.d as string) ?? ""} />
+																	)
+														}
+													</svg>
+												</span>
+												<span class="min-w-0 flex-1">
+													<span
+														class="block"
+														style="font-weight: 600; font-size: 14px; color: #111111; line-height: 1.3"
+													>
+														{cat.title}
+													</span>
+													<span
+														class="mt-0.5 block"
+														style="font-weight: 400; font-size: 12px; color: #6B7280; line-height: 1.35"
+													>
+														{cat.description}
+													</span>
+												</span>
+												<span
+													class="usecase-chevron mt-1 shrink-0 text-[#111111]"
+													aria-hidden="true"
+												>
+													<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+														<path
+															d="M6 4l4 4-4 4"
+															stroke="currentColor"
+															stroke-width="1.5"
+															stroke-linecap="round"
+															stroke-linejoin="round"
+														/>
+													</svg>
+												</span>
+											</button>
+										))
+									}
+								</div>
+							</div>
+							<div class="min-w-0 flex-1 py-5 pl-6 pr-5">
+								{
+									useCaseMega.map((cat, i) => (
+										<div
+											class="usecase-panel flex h-full flex-col"
+											data-usecase-panel={cat.id}
+											hidden={i !== 0}
+										>
+											<p
+												class="mb-1"
+												style="font-family: Inter, sans-serif; font-weight: 700; font-size: 15px; color: #111111"
+											>
+												| Key Activities
+											</p>
+											<p
+												class="mb-4"
+												style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280"
+											>
+												{cat.capabilitiesLine}
+											</p>
+											<div class="mb-5 grid grid-cols-2 gap-2">
+												{cat.activities.map((label) => (
+													<div
+														class="flex items-start gap-2 rounded-lg border border-[#E5E7EB] bg-white px-3 py-2.5"
+														style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #111111; line-height: 1.35"
+													>
+														<span
+															class="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-[#9CA3AF]"
+															aria-hidden="true"
+														/>
+														<span>{label}</span>
+													</div>
+												))}
+											</div>
+											<a
+												href={cat.href}
+												class="mt-auto flex h-11 w-full items-center justify-center rounded-[10px] transition-colors hover:bg-gray-800"
+												style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; background-color: #111111; color: #FFFFFF"
+											>
+												{`Learn More >`}
+											</a>
+										</div>
+									))
+								}
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Resources -->
+				<div class="group relative">
+					<div class="relative">
+						<button
+							type="button"
+							class="flex cursor-default items-center gap-1 transition-colors hover:text-gray-900"
+							style={`color: ${isResourcesActive ? "#111111" : "#3D3D3D"}`}
+						>
+							Resources
+							<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+								<path
+									d="M3 5L6 8L9 5"
+									stroke="currentColor"
+									stroke-width="1.5"
+									stroke-linecap="round"></path>
+							</svg>
+						</button>
+						{
+							isResourcesActive && (
+								<div
+									class="absolute bottom-[-8px] left-0 right-0 h-[2px]"
+									style="background-color: #2563EB"
+								/>
+							)
+						}
+					</div>
+					<div
+						class="invisible absolute left-0 top-full z-50 pt-2 opacity-0 transition-opacity duration-150 group-hover:visible group-hover:opacity-100"
+					>
+						<div
+							class="w-[220px] rounded-xl border border-gray-100 bg-white py-2 shadow-lg"
+						>
+							<a href="/resources/docs" class="flex px-4 py-3 transition-colors hover:bg-gray-50">
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Documentation</span>
+							</a>
+							<a href="/resources/roi-calculator" class="flex px-4 py-3 transition-colors hover:bg-gray-50">
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>ROI Calculator</span>
+							</a>
+							<a href="/resources/partner-program" class="flex px-4 py-3 transition-colors hover:bg-gray-50">
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>Partner Program</span>
+							</a>
+							<a href="/resources/system-status" class="flex px-4 py-3 transition-colors hover:bg-gray-50">
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #111111"
+									>System Status</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<a
+					href="/company/about"
+					class="transition-colors hover:text-gray-900"
+					style={`font-family: Inter, sans-serif; font-weight: 500; font-size: 15px; color: ${isAboutActive ? "#111111" : "#3D3D3D"}`}
+				>
+					Company
+				</a>
+			</div>
+
+			<div class="flex items-center gap-6">
+				<a
+					href="/company/contact"
+					class="flex items-center gap-2 transition-colors hover:text-gray-900"
+					style="font-family: Inter, sans-serif; font-weight: 500; font-size: 15px; color: #6B7280"
+				>
+					<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+						<path d="M5 3L10 7L5 11V3Z" fill="currentColor"></path>
+					</svg>
+					Watch Demo
+				</a>
+			
+				<a href="/company/contact">
+					<span
+						class="inline-flex h-[40px] cursor-pointer items-center justify-center rounded-[10px] px-6 transition-colors hover:bg-gray-800"
+						style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; background-color: #111111; color: #FFFFFF"
+					>
+						Get a Demo
+					</span>
+				</a>
+			</div>
+		</div>
+	</nav>
+</header>
+
+<style is:global>
+	#site-header .usecase-chevron {
+		opacity: 0;
+		transition: opacity 0.12s ease;
+	}
+	#site-header .usecase-tab-active {
+		background-color: #f3f4f6;
+	}
+	#site-header .usecase-tab-active .usecase-chevron {
+		opacity: 1;
+	}
+</style>
+
+<script>
+	const root = document.getElementById("site-header");
+	if (root) {
+		root.querySelectorAll("[data-usecase-tab]").forEach((tab) => {
+			tab.addEventListener("mouseenter", () => {
+				const id = tab.getAttribute("data-usecase-tab");
+				if (!id) return;
+				root.querySelectorAll("[data-usecase-tab]").forEach((t) => {
+					t.classList.toggle("usecase-tab-active", t === tab);
+				});
+				root.querySelectorAll("[data-usecase-panel]").forEach((p) => {
+					const show = p.getAttribute("data-usecase-panel") === id;
+					if (show) p.removeAttribute("hidden");
+					else p.setAttribute("hidden", "");
+				});
+			});
+		});
+	}
+</script>

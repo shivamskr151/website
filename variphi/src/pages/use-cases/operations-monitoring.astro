@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/operationsMonitoring";
+---
+
+<Layout title="Operations Monitoring · Variphi">
+	<UseCaseStd
+		eyebrowBg="#D1FAE5"
+		eyebrowColor="#047857"
+		eyebrow="Operations Monitoring"
+		title="Real-Time Operations Intelligence"
+		lead="Monitor production lines, detect bottlenecks, and optimize workflows with AI-powered operational analytics and process automation."
+		stats={stats}
+		dashboardLabel="[Operations Dashboard]"
+		activitiesHeading="Operations Monitoring Activities"
+		activities={activities}
+		industriesHeading="Industries Using Operations Monitoring"
+		industries={industries}
+		ctaHeading="Ready to Optimize Operations?"
+		ctaSub="See how Variphi provides real-time operational intelligence."
+		ctaButtonClass="bg-emerald-500 hover:bg-emerald-700"
+		industryCardHoverClass="hover:border-emerald-500"
+	/>
+</Layout>

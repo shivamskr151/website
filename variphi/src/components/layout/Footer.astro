@@ -1,0 +1,299 @@
+---
+const socialPlaceholders = [1, 2, 3, 4, 5];
+---
+
+<footer
+	class="flex justify-center bg-white"
+	style="border-top: 1px solid #E5E7EB; padding-top: 64px; padding-bottom: 40px"
+>
+	<div style="width: 1200px">
+		<div class="mb-12 flex justify-between">
+			<div class="flex flex-col" style="width: 240px">
+				<div
+					class="mb-3 flex items-center gap-2"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #111111"
+				>
+					<img
+						src="/variphi-mark.svg"
+						alt=""
+						width="28"
+						height="28"
+						class="shrink-0"
+						aria-hidden="true"
+					/>
+					<span>Variphi</span>
+				</div>
+				<p
+					class="mb-6"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280"
+				>
+					Intelligent Operations Platform
+				</p>
+				<div class="flex gap-3">
+					{
+						socialPlaceholders.map(() => (
+							<div
+								class="rounded"
+								style="width: 20px; height: 20px; background-color: #F3F4F6"
+								aria-hidden="true"
+							/>
+						))
+					}
+				</div>
+			</div>
+
+			<div class="flex flex-col">
+				<h3
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #111111; text-transform: uppercase; letter-spacing: 1px"
+				>
+					Products
+				</h3>
+				<div class="flex flex-col gap-5">
+					<a
+						href="/products/vision-intelligence"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Vision Intelligence</a>
+					<a
+						href="/products/asset-inspections"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Asset Inspections</a>
+					<a
+						href="/use-cases/cloud-ai-services"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Cloud & AI Services</a>
+					<a
+						href="/integrations"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Integrations</a>
+					<a
+						href="/pricing"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Pricing</a>
+				</div>
+			</div>
+
+			<div class="flex flex-col">
+				<h3
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #111111; text-transform: uppercase; letter-spacing: 1px"
+				>
+					Industries
+				</h3>
+				<div class="flex flex-col gap-5">
+					<a
+						href="/industries/oil-gas"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Oil & Gas</a>
+					<a
+						href="/industries/logistics-ports"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Logistics & Ports</a>
+					<a
+						href="/industries/manufacturing"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Manufacturing</a>
+					<a
+						href="/industries/pharma-chemicals"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Pharma & Chemicals</a>
+					<a
+						href="/industries/mining-metals"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Mining & Metals</a>
+					<a
+						href="/industries/education"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Education</a>
+					<a
+						href="/industries/healthcare"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Healthcare</a>
+					<a
+						href="/industries/retail"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Retail</a>
+					<a
+						href="/industries/government"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Government</a>
+					<a
+						href="/industries/smart-city"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Smart City</a>
+					<a
+						href="/industries/banking-finance"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Banking & Finance</a>
+					<a
+						href="/industries/commercial-real-estate"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Commercial Real Estate</a>
+				</div>
+			</div>
+
+			<div class="flex flex-col">
+				<h3
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #111111; text-transform: uppercase; letter-spacing: 1px"
+				>
+					Use Cases
+				</h3>
+				<div class="flex flex-col gap-5">
+					<a
+						href="/use-cases/safety-compliance"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Safety & Compliance</a>
+					<a
+						href="/use-cases/security-surveillance"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Security & Surveillance</a>
+					<a
+						href="/use-cases/operations-monitoring"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Operations Monitoring</a>
+					<a
+						href="/use-cases/asset-tracking"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Asset & Inventory Tracking</a>
+					<a
+						href="/use-cases/people-analytics"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>People Analytics & Counting</a>
+					<a
+						href="/use-cases/cloud-ai-services"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Cloud & AI Services</a>
+					<a
+						href="/use-cases/law-enforcement"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Law Enforcement</a>
+					<a
+						href="/use-cases/genset-monitoring"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Genset Monitoring</a>
+				</div>
+			</div>
+
+			<div class="flex flex-col">
+				<h3
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #111111; text-transform: uppercase; letter-spacing: 1px"
+				>
+					Company
+				</h3>
+				<div class="flex flex-col gap-5">
+					<a
+						href="/company/about"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>About Us</a>
+					<a
+						href="/company/careers"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Careers</a>
+					<a
+						href="/company/blog"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Blog</a>
+					<a
+						href="/company/press"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Press</a>
+					<a
+						href="/company/contact"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Contact</a>
+				</div>
+			</div>
+
+			<div class="flex flex-col">
+				<h3
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #111111; text-transform: uppercase; letter-spacing: 1px"
+				>
+					Resources
+				</h3>
+				<div class="flex flex-col gap-5">
+					<a
+						href="/docs"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Documentation</a>
+					
+					<a
+						href="/system-status"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>System Status</a>
+					<a
+						href="/roi-calculator"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>ROI Calculator</a>
+					<a
+						href="/partners"
+						class="transition-colors hover:text-gray-900"
+						style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280"
+						>Partner Program</a>
+				</div>
+			</div>
+		</div>
+
+		<div style="height: 1px; background-color: #F0F0F0; margin: 20px 0"></div>
+
+		<div class="flex items-center justify-between">
+			<div
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #9CA3AF"
+			>
+				© 2026 Variphi Technologies. All rights reserved.
+			</div>
+			<div class="flex gap-6">
+				<a
+					href="/privacy-policy"
+					class="transition-colors hover:text-gray-900"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280"
+					>Privacy Policy</a>
+				<a
+					href="/terms-of-service"
+					class="transition-colors hover:text-gray-900"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280"
+					>Terms of Service</a>
+				<a
+					href="/cookie-policy"
+					class="transition-colors hover:text-gray-900"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280"
+					>Cookie Settings</a>
+			</div>
+		</div>
+	</div>
+</footer>

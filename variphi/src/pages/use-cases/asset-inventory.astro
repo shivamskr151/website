@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/assetTracking";
+---
+
+<Layout title="Asset & Inventory · Variphi">
+	<UseCaseStd
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#92400E"
+		eyebrow="Asset & Inventory Tracking"
+		title="Real-Time Asset & Inventory Intelligence"
+		lead="Track equipment, monitor inventory levels, and prevent asset loss with AI-powered location intelligence and automated monitoring."
+		stats={stats}
+		dashboardLabel="[Asset Tracking Dashboard]"
+		activitiesHeading="Asset & Inventory Tracking Activities"
+		activities={activities}
+		industriesHeading="Industries Using Asset & Inventory Tracking"
+		industries={industries}
+		ctaHeading="Ready to Track Your Assets?"
+		ctaSub="See how Variphi provides real-time asset intelligence."
+		ctaButtonClass="bg-amber-600 hover:bg-amber-700"
+		industryCardHoverClass="hover:border-amber-500"
+	/>
+</Layout>

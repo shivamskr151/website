@@ -1,0 +1,2413 @@
+ul.lst-kix_list_1-0 {
+    list-style-type: none;
+  }
+  ol.lst-kix_list_3-0 {
+    list-style-type: none;
+  }
+  .lst-kix_list_3-0 > li:before {
+    content: "" counter(lst-ctn-kix_list_3-0, decimal) ". ";
+  }
+  .lst-kix_list_3-1 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_3-2 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_4-0 > li {
+    counter-increment: lst-ctn-kix_list_4-0;
+  }
+  ul.lst-kix_list_1-3 {
+    list-style-type: none;
+  }
+  .lst-kix_list_3-5 > li:before {
+    content: "\002022   ";
+  }
+  ul.lst-kix_list_1-4 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_1-1 {
+    list-style-type: none;
+  }
+  .lst-kix_list_3-4 > li:before {
+    content: "\002022   ";
+  }
+  ul.lst-kix_list_1-2 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_1-7 {
+    list-style-type: none;
+  }
+  .lst-kix_list_3-3 > li:before {
+    content: "\002022   ";
+  }
+  ul.lst-kix_list_1-8 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_1-5 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_1-6 {
+    list-style-type: none;
+  }
+  li.li-bullet-44:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  li.li-bullet-35:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-37:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  .lst-kix_list_3-8 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-46:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-42:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-71:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  .lst-kix_list_2-0 > li {
+    counter-increment: lst-ctn-kix_list_2-0;
+  }
+  li.li-bullet-39:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-33:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  .lst-kix_list_3-6 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-31:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  .lst-kix_list_3-7 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-48:before {
+    margin-left: -7.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.9pt;
+  }
+  li.li-bullet-40:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  ol.lst-kix_list_2-0 {
+    list-style-type: none;
+  }
+  .lst-kix_list_4-8 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_4-7 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-6:before {
+    margin-left: -14.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.2pt;
+  }
+  li.li-bullet-7:before {
+    margin-left: -14.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.6pt;
+  }
+  ul.lst-kix_list_4-8 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-6 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-7 {
+    list-style-type: none;
+  }
+  li.li-bullet-10:before {
+    margin-left: -14.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.8pt;
+  }
+  li.li-bullet-13:before {
+    margin-left: -14.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.6pt;
+  }
+  li.li-bullet-14:before {
+    margin-left: -14.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.6pt;
+  }
+  ul.lst-kix_list_4-1 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-4 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-5 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-2 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_4-3 {
+    list-style-type: none;
+  }
+  li.li-bullet-36:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  li.li-bullet-61:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  li.li-bullet-18:before {
+    margin-left: -7.5pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.5pt;
+  }
+  li.li-bullet-43:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  li.li-bullet-72:before {
+    margin-left: -19.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.8pt;
+  }
+  .lst-kix_list_3-0 > li {
+    counter-increment: lst-ctn-kix_list_3-0;
+  }
+  li.li-bullet-32:before {
+    margin-left: -7.4pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.4pt;
+  }
+  ol.lst-kix_list_4-0.start {
+    counter-reset: lst-ctn-kix_list_4-0 0;
+  }
+  li.li-bullet-2:before {
+    margin-left: -9.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 9.7pt;
+  }
+  li.li-bullet-21:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-25:before {
+    margin-left: -13.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.2pt;
+  }
+  li.li-bullet-29:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-69:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  li.li-bullet-65:before {
+    margin-left: -19.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.8pt;
+  }
+  li.li-bullet-47:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-50:before {
+    margin-left: -7.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.9pt;
+  }
+  li.li-bullet-54:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  li.li-bullet-58:before {
+    margin-left: -20pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20pt;
+  }
+  .lst-kix_list_2-6 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-7 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-4 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-5 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-8 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-20:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  ul.lst-kix_list_3-7 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-8 {
+    list-style-type: none;
+  }
+  ol.lst-kix_list_3-0.start {
+    counter-reset: lst-ctn-kix_list_3-0 14;
+  }
+  ul.lst-kix_list_3-1 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-2 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-5 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-6 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-3 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_3-4 {
+    list-style-type: none;
+  }
+  li.li-bullet-19:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-53:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-62:before {
+    margin-left: -20pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20pt;
+  }
+  li.li-bullet-60:before {
+    margin-left: -20.1pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20.1pt;
+  }
+  li.li-bullet-17:before {
+    margin-left: -13.3pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.3pt;
+  }
+  li.li-bullet-1:before {
+    margin-left: -9.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 9.7pt;
+  }
+  li.li-bullet-24:before {
+    margin-left: -13.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.2pt;
+  }
+  .lst-kix_list_4-0 > li:before {
+    content: "" counter(lst-ctn-kix_list_4-0, decimal) ". ";
+  }
+  li.li-bullet-15:before {
+    margin-left: -14.4pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.4pt;
+  }
+  .lst-kix_list_4-1 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-3:before {
+    margin-left: -9.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 9.9pt;
+  }
+  li.li-bullet-22:before {
+    margin-left: -13.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.2pt;
+  }
+  li.li-bullet-26:before {
+    margin-left: -13.5pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.5pt;
+  }
+  li.li-bullet-28:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  .lst-kix_list_4-4 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-68:before {
+    margin-left: -19.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.8pt;
+  }
+  .lst-kix_list_4-3 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_4-5 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_4-2 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_4-6 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-64:before {
+    margin-left: -20.1pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20.1pt;
+  }
+  li.li-bullet-66:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  li.li-bullet-51:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  li.li-bullet-59:before {
+    margin-left: -20.1pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20.1pt;
+  }
+  li.li-bullet-55:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  li.li-bullet-57:before {
+    margin-left: -19.4pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.4pt;
+  }
+  ol.lst-kix_list_4-0 {
+    list-style-type: none;
+  }
+  li.li-bullet-8:before {
+    margin-left: -14.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.8pt;
+  }
+  li.li-bullet-9:before {
+    margin-left: -2.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 2.2pt;
+  }
+  li.li-bullet-5:before {
+    margin-left: -14.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.8pt;
+  }
+  li.li-bullet-12:before {
+    margin-left: -14.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.8pt;
+  }
+  ul.lst-kix_list_2-8 {
+    list-style-type: none;
+  }
+  li.li-bullet-11:before {
+    margin-left: -14.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 14.6pt;
+  }
+  ul.lst-kix_list_2-2 {
+    list-style-type: none;
+  }
+  .lst-kix_list_1-0 > li:before {
+    content: "\002022   ";
+  }
+  ul.lst-kix_list_2-3 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_2-1 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_2-6 {
+    list-style-type: none;
+  }
+  .lst-kix_list_1-1 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_1-2 > li:before {
+    content: "\002022   ";
+  }
+  ol.lst-kix_list_2-0.start {
+    counter-reset: lst-ctn-kix_list_2-0 0;
+  }
+  ul.lst-kix_list_2-7 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_2-4 {
+    list-style-type: none;
+  }
+  ul.lst-kix_list_2-5 {
+    list-style-type: none;
+  }
+  li.li-bullet-45:before {
+    margin-left: -13.2pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.2pt;
+  }
+  li.li-bullet-70:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  .lst-kix_list_1-3 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_1-4 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-34:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  li.li-bullet-38:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-63:before {
+    margin-left: -20.1pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 20.1pt;
+  }
+  li.li-bullet-16:before {
+    margin-left: -13.3pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.3pt;
+  }
+  .lst-kix_list_1-7 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_1-5 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_1-6 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-0:before {
+    margin-left: -9.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 9.8pt;
+  }
+  li.li-bullet-4:before {
+    margin-left: -10pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 10pt;
+  }
+  li.li-bullet-23:before {
+    margin-left: -13.4pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 13.4pt;
+  }
+  li.li-bullet-27:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-30:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  li.li-bullet-67:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  .lst-kix_list_2-0 > li:before {
+    content: "" counter(lst-ctn-kix_list_2-0, decimal) ". ";
+  }
+  .lst-kix_list_2-1 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-41:before {
+    margin-left: -7.7pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.7pt;
+  }
+  .lst-kix_list_1-8 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-2 > li:before {
+    content: "\002022   ";
+  }
+  .lst-kix_list_2-3 > li:before {
+    content: "\002022   ";
+  }
+  li.li-bullet-49:before {
+    margin-left: -7.6pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.6pt;
+  }
+  li.li-bullet-52:before {
+    margin-left: -7.8pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 7.8pt;
+  }
+  li.li-bullet-56:before {
+    margin-left: -19.9pt;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 19.9pt;
+  }
+  ol {
+    margin: 0;
+    padding: 0;
+  }
+  table td,
+  table th {
+    padding: 0;
+  }
+  .c204 {
+    margin-left: 5.7pt;
+    padding-top: 3.5pt;
+    list-style-position: inside;
+    text-indent: 17.6pt;
+    padding-bottom: 0pt;
+    line-height: 2.2583333333333333;
+    text-align: left;
+    margin-right: 112.8pt;
+  }
+  .c83 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c61 {
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c3 {
+    color: #000000;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c50 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c49 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c36 {
+    color: #8e8e8e;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c18 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c19 {
+    color: #898989;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c22 {
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 3.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c11 {
+    color: #919191;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c102 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c43 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 83.8pt;
+  }
+  .c166 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 67.1pt;
+  }
+  .c7 {
+    color: #010101;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 16pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c63 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c203 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 84.2pt;
+  }
+  .c220 {
+    margin-left: 41.2pt;
+    padding-top: 0.1pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 87.4pt;
+  }
+  .c38 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c64 {
+    margin-left: 5.5pt;
+    padding-top: 8.9pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c215 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 78.1pt;
+  }
+  .c14 {
+    color: #8c8c8c;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c129 {
+    margin-left: 41.3pt;
+    padding-top: 0.3pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 95.2pt;
+  }
+  .c94 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c23 {
+    color: #626262;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 6.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c112 {
+    margin-left: 5.5pt;
+    padding-top: 0.3pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c39 {
+    color: #777777;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c75 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 78.9pt;
+  }
+  .c208 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 68.2pt;
+  }
+  .c48 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c186 {
+    margin-left: 5.7pt;
+    padding-top: 6.9pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c157 {
+    margin-left: 41.2pt;
+    padding-top: 0.1pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 63.4pt;
+  }
+  .c70 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c190 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 66.7pt;
+  }
+  .c6 {
+    color: #606060;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c99 {
+    margin-left: 5.6pt;
+    padding-top: 0.1pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c4 {
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 11.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c152 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c195 {
+    margin-left: 41.3pt;
+    padding-top: 0.2pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 65pt;
+  }
+  .c148 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c133 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    text-indent: -0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c142 {
+    margin-left: 5.7pt;
+    padding-top: 0.3pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 377.8pt;
+  }
+  .c27 {
+    color: #626262;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c41 {
+    margin-left: 41.3pt;
+    padding-top: 3.4pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 79.5pt;
+  }
+  .c97 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c65 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 65.6pt;
+  }
+  .c147 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c161 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 68.5pt;
+  }
+  .c2 {
+    color: #3636f0;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c5 {
+    color: #626262;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c28 {
+    margin-left: 5.7pt;
+    padding-top: 9pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 60.1pt;
+  }
+  .c134 {
+    margin-left: 41.3pt;
+    padding-top: 8.9pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: justify;
+    margin-right: 72.2pt;
+  }
+  .c13 {
+    margin-left: 41.3pt;
+    padding-top: 0.1pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 75.9pt;
+  }
+  .c12 {
+    margin-left: 5.5pt;
+    padding-top: 5pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c113 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: justify;
+    margin-right: 63.6pt;
+  }
+  .c15 {
+    color: #8e8e8e;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c40 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 68.8pt;
+  }
+  .c125 {
+    margin-left: 5.6pt;
+    padding-top: 3.4pt;
+    text-indent: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c21 {
+    color: #7c7c7c;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c100 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 70.6pt;
+  }
+  .c138 {
+    margin-left: 41.3pt;
+    padding-top: 0.3pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 66.8pt;
+  }
+  .c191 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.5pt;
+  }
+  .c182 {
+    margin-left: 41.3pt;
+    padding-top: 3.4pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 70.3pt;
+  }
+  .c81 {
+    color: #000000;
+    font-weight: 400;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 8.5pt;
+    font-family: "Times New Roman";
+    font-style: normal;
+  }
+  .c9 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c80 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.4pt;
+  }
+  .c140 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c124 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 69.3pt;
+  }
+  .c33 {
+    margin-left: 5.5pt;
+    padding-top: 3.6pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c135 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c130 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 82.2pt;
+  }
+  .c126 {
+    margin-left: 41.3pt;
+    padding-top: 3.4pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 71pt;
+  }
+  .c77 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 72.5pt;
+  }
+  .c76 {
+    margin-left: 5.7pt;
+    padding-top: 1.1pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c167 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    text-indent: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c26 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c57 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    text-indent: -0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c187 {
+    margin-left: 41.3pt;
+    padding-top: 0.2pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 75.3pt;
+  }
+  .c55 {
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+    vertical-align: baseline;
+    font-size: 10.5pt;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c68 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.1083333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c111 {
+    margin-left: 5.7pt;
+    padding-top: 8.9pt;
+    text-indent: -0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c150 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: 1.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c205 {
+    margin-left: 23.5pt;
+    padding-top: 0pt;
+    padding-left: -4.6pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c131 {
+    margin-left: 23.7pt;
+    padding-top: 0pt;
+    padding-left: 1.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c192 {
+    margin-left: 23.6pt;
+    padding-top: 0.1pt;
+    padding-left: 2.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c46 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: 2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c169 {
+    margin-left: 23.5pt;
+    padding-top: 0pt;
+    padding-left: -8.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c202 {
+    margin-left: 5.5pt;
+    padding-top: 4.5pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c211 {
+    margin-left: 41.3pt;
+    padding-top: 3.6pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c114 {
+    margin-left: 5.5pt;
+    padding-top: 8.9pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c181 {
+    margin-left: 23.6pt;
+    padding-top: 3.7pt;
+    padding-left: -8.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c141 {
+    margin-left: 41.3pt;
+    padding-top: 0.3pt;
+    padding-left: -10.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c165 {
+    margin-left: 23.8pt;
+    padding-top: 3.7pt;
+    padding-left: -8.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c119 {
+    margin-left: 41.3pt;
+    padding-top: 0.3pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c96 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c137 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 67.1pt;
+  }
+  .c101 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: justify;
+    margin-right: 68.3pt;
+  }
+  .c217 {
+    margin-left: 23.7pt;
+    padding-top: 0.1pt;
+    padding-left: 2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c74 {
+    margin-left: 23.8pt;
+    padding-top: 3.5pt;
+    padding-left: -3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c127 {
+    margin-left: 5.6pt;
+    padding-top: 8.8pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c210 {
+    margin-left: 5.7pt;
+    padding-top: 3pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c153 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c175 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c87 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c107 {
+    margin-left: 23.6pt;
+    padding-top: 4.4pt;
+    padding-left: -8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c163 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c209 {
+    margin-left: 5.5pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c199 {
+    margin-left: 23.6pt;
+    padding-top: 3.7pt;
+    padding-left: -3.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c103 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c85 {
+    margin-left: 41.3pt;
+    padding-top: 0.1pt;
+    padding-left: -10.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c201 {
+    margin-left: 23.6pt;
+    padding-top: 4.4pt;
+    padding-left: -8.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c149 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: 2.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c67 {
+    margin-left: 23.6pt;
+    padding-top: 3.4pt;
+    padding-left: -3.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c10 {
+    margin-left: 23.8pt;
+    padding-top: 3.7pt;
+    padding-left: -3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c159 {
+    padding-top: 7.7pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+    height: 11pt;
+  }
+  .c197 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3499999999999999;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c176 {
+    margin-left: 23.7pt;
+    padding-top: 0.1pt;
+    padding-left: 1.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c174 {
+    margin-left: 5.7pt;
+    padding-top: 8.9pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 60.1pt;
+  }
+  .c145 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.4pt;
+  }
+  .c45 {
+    margin-left: 23.8pt;
+    padding-top: 0pt;
+    padding-left: -4.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c151 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: -3.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c20 {
+    margin-left: 23.8pt;
+    padding-top: 3.6pt;
+    padding-left: -3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c144 {
+    margin-left: 23.5pt;
+    padding-top: 0.1pt;
+    padding-left: -4.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c82 {
+    margin-left: 23.8pt;
+    padding-top: 4.4pt;
+    padding-left: -3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c56 {
+    margin-left: 23.7pt;
+    padding-top: 0pt;
+    padding-left: -4.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c128 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c198 {
+    margin-left: 41.3pt;
+    padding-top: 3.7pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c115 {
+    margin-left: 23.5pt;
+    padding-top: 3.5pt;
+    padding-left: -3.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c154 {
+    margin-left: 23.6pt;
+    padding-top: 3.5pt;
+    padding-left: -3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c214 {
+    margin-left: 41.3pt;
+    padding-top: 8.6pt;
+    padding-left: -10.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c88 {
+    margin-left: 41.3pt;
+    padding-top: 0.3pt;
+    padding-left: -10.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c25 {
+    margin-left: 23.5pt;
+    padding-top: 3.7pt;
+    padding-left: -3.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c54 {
+    margin-left: 41.3pt;
+    padding-top: 3.5pt;
+    padding-left: -10.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c164 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3791666666666667;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c212 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: -4.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c121 {
+    margin-left: 23.8pt;
+    padding-top: 0.1pt;
+    padding-left: -4.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c216 {
+    margin-left: 41.3pt;
+    padding-top: 0pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c162 {
+    margin-left: 23.6pt;
+    padding-top: 3.5pt;
+    padding-left: -8.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c109 {
+    margin-left: 23.6pt;
+    padding-top: 3.6pt;
+    padding-left: -8.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c173 {
+    margin-left: 23.5pt;
+    padding-top: 0.1pt;
+    padding-left: 1.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c213 {
+    margin-left: 25.9pt;
+    padding-top: 0.8pt;
+    padding-left: -15.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c58 {
+    margin-left: 23.7pt;
+    padding-top: 0pt;
+    padding-left: 1.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c143 {
+    margin-left: 23.5pt;
+    padding-top: 3.5pt;
+    padding-left: -3.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c168 {
+    margin-left: 5.6pt;
+    padding-top: 4.6pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c120 {
+    margin-left: 23.6pt;
+    padding-top: 3.5pt;
+    padding-left: -8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c132 {
+    margin-left: 41.3pt;
+    padding-top: 0.2pt;
+    padding-left: -10.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c37 {
+    margin-left: 23.8pt;
+    padding-top: 3.4pt;
+    padding-left: -3.6pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c178 {
+    margin-left: 23.7pt;
+    padding-top: 0.1pt;
+    padding-left: -4.7pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c84 {
+    margin-left: 23.5pt;
+    padding-top: 0pt;
+    padding-left: 2.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c207 {
+    margin-left: 23.6pt;
+    padding-top: 0pt;
+    padding-left: -4.7pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c180 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 65pt;
+  }
+  .c32 {
+    margin-left: 5.6pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1.3583333333333334;
+    text-align: left;
+    margin-right: 63.8pt;
+  }
+  .c91 {
+    padding-top: 6.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c17 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c98 {
+    padding-top: 9.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c62 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c172 {
+    margin-left: 5.6pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c156 {
+    margin-left: 5.7pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 0.9791666666666666;
+    text-align: left;
+  }
+  .c44 {
+    padding-top: 1.6pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c79 {
+    margin-left: 5.8pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c104 {
+    padding-top: 3.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c0 {
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    margin-right: 401.4pt;
+  }
+  .c92 {
+    padding-top: 3.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c106 {
+    padding-top: 7.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c31 {
+    padding-top: 4.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c117 {
+    padding-top: 4.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c42 {
+    padding-top: 4.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c86 {
+    padding-top: 3.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c66 {
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c158 {
+    padding-top: 2.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c146 {
+    padding-top: 1.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c47 {
+    padding-top: 5.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c24 {
+    padding-top: 2.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c53 {
+    margin-left: 5.8pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c179 {
+    margin-left: 5.8pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: center;
+  }
+  .c30 {
+    padding-top: 3.6pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c60 {
+    padding-top: 4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c72 {
+    margin-left: 5.7pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c69 {
+    padding-top: 0.2pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c136 {
+    padding-top: 4.5pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c221 {
+    margin-left: 5.7pt;
+    padding-top: 8.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c29 {
+    padding-top: 7.7pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c52 {
+    padding-top: 3.7pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c171 {
+    padding-top: 3.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c93 {
+    padding-top: 6.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c35 {
+    margin-left: 5.5pt;
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 0.8125;
+    text-align: left;
+  }
+  .c184 {
+    margin-left: 5.6pt;
+    padding-top: 0.1pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c59 {
+    margin-left: 5.6pt;
+    padding-top: 3.7pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c78 {
+    padding-top: 3.4pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+    height: 11pt;
+  }
+  .c177 {
+    padding-top: 0pt;
+    padding-bottom: 0pt;
+    line-height: 0.06;
+    text-align: left;
+  }
+  .c71 {
+    text-decoration: none;
+    vertical-align: baseline;
+    font-family: "Arial";
+    font-style: normal;
+  }
+  .c219 {
+    padding-top: 3.3pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c193 {
+    padding-top: 1.9pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c218 {
+    padding-top: 5.8pt;
+    padding-bottom: 0pt;
+    line-height: 1;
+    text-align: left;
+  }
+  .c16 {
+    font-size: 8.5pt;
+    color: #626262;
+    font-weight: 700;
+  }
+  .c160 {
+    color: #6767f4;
+    font-weight: 400;
+    font-size: 8.5pt;
+  }
+  .c89 {
+    font-size: 8pt;
+    color: #626262;
+    font-weight: 700;
+  }
+  .c108 {
+    color: #000000;
+    font-weight: 400;
+    font-size: 10pt;
+  }
+  .c189 {
+    background-color: #ffffff;
+    max-width: 451pt;
+    padding: 72pt 72pt 72pt 72pt;
+  }
+  .c110 {
+    color: #999999;
+    font-weight: 400;
+    font-size: 8.5pt;
+  }
+  .c188 {
+    color: #000000;
+    font-weight: 400;
+    font-size: 9pt;
+  }
+  .c196 {
+    color: #3434ef;
+    font-weight: 400;
+    font-size: 8.5pt;
+  }
+  .c116 {
+    color: #000000;
+    font-weight: 400;
+    font-size: 11.5pt;
+  }
+  .c183 {
+    color: #000000;
+    font-weight: 400;
+    font-size: 11pt;
+  }
+  .c95 {
+    color: #797979;
+    font-weight: 400;
+    font-size: 8.5pt;
+  }
+  .c155 {
+    color: #3636f0;
+    font-weight: 400;
+    font-size: 3.5pt;
+  }
+  .c73 {
+    color: #5b5bf2;
+    font-weight: 400;
+    font-size: 8.5pt;
+  }
+  .c51 {
+    color: #606060;
+    font-size: 8.5pt;
+  }
+  .c105 {
+    color: inherit;
+    text-decoration: inherit;
+  }
+  .c118 {
+    color: #000000;
+    font-size: 8.5pt;
+  }
+  .c1 {
+    padding: 0;
+    margin: 0;
+  }
+  .c139 {
+    color: #7c7c7c;
+    font-size: 8pt;
+  }
+  .c34 {
+    color: #626262;
+    font-size: 8.5pt;
+  }
+  .c123 {
+    color: #3333f0;
+    font-size: 8.5pt;
+  }
+  .c200 {
+    font-size: 8.5pt;
+  }
+  .c90 {
+    font-weight: 700;
+  }
+  .c185 {
+    height: 11pt;
+  }
+  .c170 {
+    text-indent: -0pt;
+  }
+  .c206 {
+    text-indent: 0.1pt;
+  }
+  .c194 {
+    text-indent: -0.2pt;
+  }
+  .c122 {
+    text-indent: -0.1pt;
+  }
+  .c8 {
+    color: #010101;
+  }
+  .title {
+    padding-top: 24pt;
+    color: #000000;
+    font-weight: 700;
+    font-size: 36pt;
+    padding-bottom: 6pt;
+    font-family: "Arial";
+    line-height: 1;
+    page-break-after: avoid;
+    text-align: left;
+  }
+  .subtitle {
+    padding-top: 18pt;
+    color: #666666;
+    font-size: 24pt;
+    padding-bottom: 4pt;
+    font-family: "Georgia";
+    line-height: 1;
+    page-break-after: avoid;
+    font-style: italic;
+    text-align: left;
+  }
+  li {
+    color: #000000;
+    font-size: 11pt;
+    font-family: "Arial";
+  }
+
+  

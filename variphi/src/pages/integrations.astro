@@ -1,0 +1,377 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const enterpriseSystems = [
+	{ name: "SAP S/4HANA", desc: "Real-time data sync with SAP modules" },
+	{ name: "SAP ERP", desc: "Bi-directional integration for operations" },
+	{ name: "Oracle ERP Cloud", desc: "Native connector for Oracle Fusion" },
+	{ name: "Oracle JD Edwards", desc: "Support for EnterpriseOne & World" },
+	{ name: "Microsoft Dynamics 365", desc: "Seamless integration with D365 modules" },
+	{ name: "Infor CloudSuite", desc: "Industrial and distribution editions" },
+	{ name: "Salesforce", desc: "CRM and Service Cloud integration" },
+	{ name: "Workday", desc: "HCM and financial management sync" },
+];
+
+const industrialCategories = [
+	{
+		category: "Manufacturing Execution (MES)",
+		systems: [
+			"Siemens Opcenter",
+			"Rockwell FactoryTalk",
+			"Dassault DELMIA",
+			"GE Digital Proficy",
+			"Aveva MES",
+		],
+	},
+	{
+		category: "SCADA & Historian",
+		systems: ["Wonderware System Platform", "Ignition SCADA", "OSIsoft PI System", "GE iFIX", "Rockwell RSView"],
+	},
+	{
+		category: "Quality Management",
+		systems: ["SAP QM", "Sparta TrackWise", "MasterControl", "ETQ Reliance", "Pilgrim Quality"],
+	},
+];
+
+const vmsPlatforms = [
+	"Milestone XProtect",
+	"Genetec Security Center",
+	"Avigilon Control Center",
+	"Hanwha WAVE",
+	"Hikvision iVMS",
+	"Axis Camera Station",
+	"Dahua Smart PSS",
+	"Bosch Video Management",
+];
+
+const cloudCategories = [
+	{
+		category: "Cloud Infrastructure",
+		items: [
+			"Amazon Web Services (AWS)",
+			"Microsoft Azure",
+			"Google Cloud Platform",
+			"IBM Cloud",
+			"Oracle Cloud Infrastructure",
+		],
+	},
+	{
+		category: "Data & Analytics",
+		items: ["Snowflake", "Databricks", "Apache Kafka", "Amazon Redshift", "Google BigQuery"],
+	},
+	{
+		category: "Business Intelligence",
+		items: ["Microsoft Power BI", "Tableau", "Looker", "Qlik Sense", "SAP Analytics Cloud"],
+	},
+];
+
+const developerOptions = [
+	{
+		title: "RESTful APIs",
+		desc: "Modern REST APIs with JSON payloads, OAuth 2.0 authentication, and comprehensive documentation.",
+	},
+	{
+		title: "Webhooks",
+		desc: "Real-time event notifications for alerts, incidents, and system state changes delivered to your endpoints.",
+	},
+	{
+		title: "SDKs & Libraries",
+		desc: "Python, JavaScript, Java, and .NET SDKs for rapid integration development with code examples.",
+	},
+	{
+		title: "Custom Connectors",
+		desc: "Our engineering team can build custom connectors for proprietary or legacy systems specific to your needs.",
+	},
+];
+---
+
+<Layout title="Integrations · Variphi">
+	<div class="w-full bg-white">
+		<section class="flex justify-center bg-white" style="padding: 100px 0 80px">
+			<div class="flex flex-col items-center" style="width: 1000px">
+				<div
+					class="mb-5 inline-flex items-center justify-center"
+					style="background-color: #EFF6FF; padding: 4px 12px; border-radius: 20px"
+				>
+					<span
+						style="font-family: Inter, sans-serif; font-weight: 700; font-size: 11px; color: #2563EB; text-transform: uppercase"
+						>INTEGRATIONS</span>
+				</div>
+
+				<h1
+					class="mb-5 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #111111; line-height: 1.12"
+				>
+					Seamlessly Integrate with Your Tech Stack
+				</h1>
+
+				<p
+					class="mb-10 max-w-[720px] text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; line-height: 1.65"
+				>
+					Variphi connects with your existing enterprise systems, VMS platforms, and cloud infrastructure.
+					Pre-built connectors and flexible APIs for rapid deployment.
+				</p>
+
+				<div class="flex gap-4">
+					<a href="/company/contact">
+						<button
+							type="button"
+							class="transition-colors hover:bg-gray-800"
+							style="height: 48px; padding: 0 28px; border-radius: 20px; background-color: #111111; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; border: none; cursor: pointer"
+						>
+							Request Integration
+						</button>
+					</a>
+					<a href="/docs/api">
+						<button
+							type="button"
+							class="transition-colors hover:bg-gray-50"
+							style="height: 48px; padding: 0 28px; border-radius: 20px; background-color: #FFFFFF; color: #111111; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; border: 1.5px solid #D1D5DB; cursor: pointer"
+						>
+							View API Docs
+						</button>
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+			<div style="width: 1200px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #2563EB; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					ENTERPRISE SYSTEMS
+				</div>
+				<h2
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					ERP & Business Systems
+				</h2>
+
+				<div class="grid grid-cols-4 gap-6">
+					{
+						enterpriseSystems.map((integration) => (
+							<div
+								class="flex min-h-[140px] flex-col rounded-xl p-6"
+								style="background-color: #FFFFFF; border: 1px solid #E5E7EB"
+							>
+								<div
+									class="mb-2"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111"
+								>
+									{integration.name}
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+								>
+									{integration.desc}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center bg-white" style="padding: 100px 0">
+			<div style="width: 1200px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #10B981; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					INDUSTRIAL SYSTEMS
+				</div>
+				<h2
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					MES, SCADA & Operations
+				</h2>
+
+				<div class="grid grid-cols-3 gap-6">
+					{
+						industrialCategories.map((cat) => (
+							<div class="rounded-xl p-6" style="background-color: #F9FAFB; border: 1px solid #E5E7EB">
+								<div
+									class="mb-4"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #111111"
+								>
+									{cat.category}
+								</div>
+								<ul class="flex flex-col gap-2">
+									{cat.systems.map((system) => (
+										<li class="flex items-center gap-2">
+											<span style="color: #10B981; font-size: 14px">✓</span>
+											<span
+												style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #4B5563"
+												>{system}</span>
+										</li>
+									))}
+								</ul>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+			<div style="width: 1200px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #7C3AED; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					VIDEO & SECURITY
+				</div>
+				<h2
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					VMS Platforms & Camera Systems
+				</h2>
+
+				<div class="grid grid-cols-4 gap-6">
+					{
+						vmsPlatforms.map((vms) => (
+							<div
+								class="flex min-h-[90px] items-center justify-center rounded-xl p-5 text-center"
+								style="background-color: #FFFFFF; border: 1px solid #E5E7EB"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #374151"
+									>{vms}</span>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center bg-white" style="padding: 100px 0">
+			<div style="width: 1200px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #EC4899; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					CLOUD & DATA
+				</div>
+				<h2
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Cloud Providers & Analytics
+				</h2>
+
+				<div class="grid grid-cols-3 gap-8">
+					{
+						cloudCategories.map((cat) => (
+							<div class="rounded-xl p-6" style="background-color: #F9FAFB; border: 1px solid #E5E7EB">
+								<div
+									class="mb-4"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #111111"
+								>
+									{cat.category}
+								</div>
+								<ul class="flex flex-col gap-2">
+									{cat.items.map((item) => (
+										<li class="flex items-center gap-2">
+											<span style="color: #EC4899; font-size: 14px">✓</span>
+											<span
+												style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #4B5563"
+												>{item}</span>
+										</li>
+									))}
+								</ul>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+			<div style="width: 1000px">
+				<div
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #2563EB; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					DEVELOPER TOOLS
+				</div>
+				<h2
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Custom Integration Options
+				</h2>
+				<p
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #6B7280"
+				>
+					Build your own integrations with our comprehensive APIs and SDKs.
+				</p>
+
+				<div class="grid grid-cols-2 gap-6">
+					{
+						developerOptions.map((option) => (
+							<div class="rounded-xl p-6" style="background-color: #FFFFFF; border: 1px solid #E5E7EB">
+								<div
+									class="mb-3"
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #111111"
+								>
+									{option.title}
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6"
+								>
+									{option.desc}
+								</div>
+							</div>
+						))
+					}
+				</div>
+
+				<div class="mt-10 flex justify-center">
+					<a href="/docs/api">
+						<button
+							type="button"
+							class="transition-colors hover:bg-blue-700"
+							style="height: 48px; padding: 0 32px; border-radius: 24px; background-color: #2563EB; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer"
+						>
+							Explore API Documentation →
+						</button>
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="flex flex-col items-center justify-center"
+			style="background-color: #111111; height: 280px"
+		>
+			<h2
+				class="mb-3 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF"
+			>
+				Need a Custom Integration?
+			</h2>
+			<p
+				class="mb-8 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #A1A1AA"
+			>
+				Our integration team can connect Variphi to any system.
+			</p>
+			<a href="/company/contact">
+				<button
+					type="button"
+					class="transition-colors hover:bg-blue-700"
+					style="height: 48px; padding: 0 32px; border-radius: 24px; background-color: #2563EB; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer"
+				>
+					Contact Integration Team
+				</button>
+			</a>
+		</section>
+	</div>
+</Layout>

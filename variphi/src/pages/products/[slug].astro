@@ -1,0 +1,21 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getProduct, products, type ProductSlug } from "../../data/products";
+import VisionIntelligenceContent from "../../components/products/sections/VisionIntelligenceContent.astro";
+import AssetInspectionsContent from "../../components/products/sections/AssetInspectionsContent.astro";
+import CloudAiServicesContent from "../../components/products/sections/CloudAiServicesContent.astro";
+
+export function getStaticPaths() {
+	return products.map((p) => ({ params: { slug: p.slug } }));
+}
+
+const slug = Astro.params.slug as ProductSlug;
+const product = getProduct(slug)!;
+const pageTitle = `${product.title} · Variphi`;
+---
+
+<Layout title={pageTitle}>
+	{slug === "vision-intelligence" && <VisionIntelligenceContent />}
+	{slug === "asset-inspections" && <AssetInspectionsContent />}
+	{slug === "cloud-ai-services" && <CloudAiServicesContent />}
+</Layout>

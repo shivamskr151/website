@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/retail";
+---
+
+<Layout title="Retail · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Retail"
+		eyebrowBg="#FCE7F3"
+		eyebrowColor="#BE185D"
+		title="Smart Retail Operations & Loss Prevention"
+		lead="Reduce shrinkage, optimize store operations, and enhance customer experience with AI-powered analytics for retail chains, malls, and shopping centers."
+		bullets={bullets}
+		bulletColor="#EC4899"
+		stats={stats}
+		heroButtonLabel="See Retail Solutions →"
+		heroGraphicLabel="[Retail Operations Dashboard]"
+		useCasesHeading="Retail Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#EC4899"
+		caseTitle="National Retail Chain Success Story"
+		caseChallenge="3.2% shrinkage rate costing ₹18 crores annually. Long checkout queues during peak hours. No visibility into customer shopping patterns across 85 stores."
+		caseSolution="Deployed Variphi Vision Intelligence for loss prevention, queue management, and customer analytics across all locations."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Transform Your Retail Operations?"
+		ctaSub="See how Variphi reduces loss and optimizes customer experience."
+		ctaButtonClass="bg-pink-500 hover:bg-pink-700"
+	/>
+</Layout>

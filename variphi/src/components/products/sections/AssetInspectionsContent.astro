@@ -1,0 +1,623 @@
+---
+const heroStats = [
+	{ number: "85%", label: "Fewer Breakdowns" },
+	{ number: "72%", label: "Cost Reduction" },
+	{ number: "4 weeks", label: "Early Fault Detection" },
+	{ number: "100%", label: "Compliance Rate" },
+];
+
+const assetTypes = [
+	{ category: "Rotating Equipment", items: ["Pumps & Motors", "Compressors", "Turbines", "Gearboxes"] },
+	{ category: "Pressure Vessels", items: ["Boilers", "Heat Exchangers", "Storage Tanks", "Reactors"] },
+	{ category: "Power Generation", items: ["Generators (DG/Gensets)", "Transformers", "Switchgear", "UPS Systems"] },
+	{ category: "Static Equipment", items: ["Piping Systems", "Valves", "Flanges", "Structural Steel"] },
+	{ category: "Material Handling", items: ["Conveyors", "Cranes & Hoists", "Forklifts", "Elevators"] },
+	{ category: "HVAC Systems", items: ["Chillers", "Cooling Towers", "AHUs", "Ductwork"] },
+	{ category: "Fire & Safety", items: ["Fire Pumps", "Sprinkler Systems", "Emergency Lighting", "Gas Detection"] },
+	{ category: "Electrical Assets", items: ["Circuit Breakers", "Cables", "Junction Boxes", "Grounding Systems"] },
+];
+
+const healthServices = [
+	{ title: "Vibration Analysis", desc: "Detect bearing failures, misalignment, and imbalance" },
+	{ title: "Thermal Imaging", desc: "Identify hot spots, electrical faults, and insulation issues" },
+	{ title: "Oil Analysis", desc: "Monitor lubricant condition and contamination levels" },
+	{ title: "Ultrasonic Testing", desc: "Detect leaks, corona discharge, and mechanical issues" },
+	{ title: "Motor Current Analysis", desc: "Assess motor health and electrical anomalies" },
+	{ title: "Performance Trending", desc: "Track KPIs and identify degradation patterns" },
+];
+
+const predictiveServices = [
+	{ title: "Failure Prediction", desc: "AI models forecast equipment failures with 92% accuracy" },
+	{ title: "Remaining Useful Life", desc: "Calculate RUL for critical components and plan replacements" },
+	{ title: "Root Cause Analysis", desc: "Identify failure patterns and underlying causes" },
+	{ title: "Maintenance Planning", desc: "Optimize maintenance schedules based on predictions" },
+	{ title: "Spare Parts Forecasting", desc: "Predict spare parts requirements and optimize inventory" },
+	{ title: "Downtime Minimization", desc: "Schedule maintenance during planned shutdowns" },
+];
+
+const inspectionServices = [
+	{ title: "Automated Scheduling", desc: "Rule-based scheduling for statutory and preventive inspections" },
+	{ title: "Mobile Inspections", desc: "Offline-capable mobile apps with photo capture and GPS" },
+	{ title: "Digital Checklists", desc: "Customizable inspection forms with conditional logic" },
+	{ title: "Route Optimization", desc: "Smart routing to minimize travel time for field teams" },
+	{ title: "Instant Reporting", desc: "Auto-generated reports with findings and recommendations" },
+	{ title: "Defect Tracking", desc: "Track issues from identification to closure with workflows" },
+];
+
+const complianceServices = [
+	{ title: "Digital Audit Trails", desc: "Complete history of all inspections, findings, and actions" },
+	{ title: "Regulatory Reporting", desc: "Auto-generated reports for PESO, boiler, factory acts" },
+	{ title: "Certification Tracking", desc: "Track validity of certificates and alert before expiry" },
+	{ title: "Document Management", desc: "Centralized repository for manuals, drawings, and records" },
+	{ title: "Compliance Dashboard", desc: "Real-time view of compliance status across all assets" },
+	{ title: "Audit Readiness", desc: "One-click access to all documents for external audits" },
+];
+
+const integrations = [
+	{
+		title: "ERP Integration",
+		systems: ["SAP PM/MM", "Oracle EAM", "Microsoft Dynamics", "Infor EAM"],
+		description: "Bi-directional sync of asset master, work orders, and inventory",
+	},
+	{
+		title: "CMMS Integration",
+		systems: ["IBM Maximo", "Maintenance Connection", "eMaint", "Fiix"],
+		description: "Work order creation, completion updates, and asset history sync",
+	},
+	{
+		title: "IoT & SCADA",
+		systems: ["Siemens SCADA", "Wonderware", "Ignition", "ThingWorx"],
+		description: "Real-time sensor data ingestion and control system integration",
+	},
+];
+
+const caseStudies = [
+	{
+		industry: "OIL & GAS",
+		color: "#D97706",
+		bg: "#FEF3C7",
+		company: "Major Refinery",
+		challenge: "Critical pump failures causing unplanned shutdowns",
+		solution: "Predictive analytics on 450+ rotating equipment",
+		results: ["85% fewer breakdowns", "4 weeks early detection", "₹8 Cr saved annually"],
+	},
+	{
+		industry: "POWER",
+		color: "#16A34A",
+		bg: "#F0FDF4",
+		company: "Thermal Power Plant",
+		challenge: "Boiler tube failures and regulatory compliance gaps",
+		solution: "Automated inspection workflows and NDT integration",
+		results: ["100% compliance", "60% faster inspections", "Zero statutory violations"],
+	},
+	{
+		industry: "MANUFACTURING",
+		color: "#2563EB",
+		bg: "#DBEAFE",
+		company: "Steel Plant",
+		challenge: "Manual maintenance planning leading to high costs",
+		solution: "RUL-based predictive maintenance for 2000+ assets",
+		results: ["72% cost reduction", "40% higher uptime", "₹12 Cr annual savings"],
+	},
+];
+
+const industries = [
+	{ name: "Oil & Gas", link: "/industries/oil-gas" },
+	{ name: "Manufacturing", link: "/industries/manufacturing" },
+	{ name: "Pharma & Chemicals", link: "/industries/pharma-chemicals" },
+	{ name: "Mining & Metals", link: "/industries/mining-metals" },
+	{ name: "Logistics & Ports", link: "/industries/logistics-ports" },
+	{ name: "Healthcare", link: "/industries/healthcare" },
+	{ name: "Commercial Real Estate", link: "/industries/commercial-real-estate" },
+	{ name: "Government", link: "/industries/government" },
+];
+---
+
+<div class="w-full bg-white">
+	<section class="flex justify-center bg-white" style="padding: 140px 0 120px 0">
+		<div class="flex flex-col items-center" style="width: 1200px">
+			<div
+				class="mb-6 inline-flex items-center justify-center"
+				style="background-color: #F0FDF4; padding: 8px 24px; border-radius: 28px"
+			>
+				<span
+					style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #16A34A; text-transform: uppercase; letter-spacing: 1px"
+					>ASSET INTEGRITY & INSPECTIONS</span>
+			</div>
+
+			<h1
+				class="mb-8 max-w-[950px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; color: #111111; line-height: 1.1"
+			>
+				Proactive Maintenance. Zero Unplanned Downtime.
+			</h1>
+
+			<p
+				class="mb-12 max-w-[800px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 21px; color: #6B7280; line-height: 1.7"
+			>
+				Monitor equipment health in real-time, automate inspection workflows, predict failures weeks in advance,
+				and maintain full regulatory compliance across your industrial asset portfolio.
+			</p>
+
+			<div class="mb-12 flex gap-16">
+				{
+					heroStats.map((stat) => (
+						<div class="flex flex-col items-center">
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #16A34A"
+							>
+								{stat.number}
+							</div>
+							<div
+								style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #6B7280"
+							>
+								{stat.label}
+							</div>
+						</div>
+					))
+				}
+			</div>
+
+			<div class="flex gap-4">
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="transition-colors hover:bg-gray-800"
+						style="height: 56px; padding: 0 36px; border-radius: 28px; background-color: #111111; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; border: none; cursor: pointer"
+					>
+						Schedule a Demo →
+					</button>
+				</a>
+				<a href="/company/contact">
+					<button
+						type="button"
+						class="transition-colors hover:bg-gray-50"
+						style="height: 56px; padding: 0 36px; border-radius: 28px; border: 2px solid #E5E7EB; background-color: transparent; color: #111111; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer"
+					>
+						Download Brochure
+					</button>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Monitor Critical Industrial Assets
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Comprehensive monitoring and inspection solutions for all types of industrial equipment.
+			</p>
+
+			<div class="grid grid-cols-4 gap-6">
+				{
+					assetTypes.map((assetType) => (
+						<div class="rounded-2xl p-6" style="background-color: #FFFFFF; border: 1px solid #E5E7EB">
+							<div
+								class="mb-5"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 16px; color: #111111"
+							>
+								{assetType.category}
+							</div>
+							<div class="flex flex-col gap-2">
+								{assetType.items.map((item) => (
+									<div class="flex items-center gap-2">
+										<div style="width: 5px; height: 5px; border-radius: 50%; background-color: #16A34A" />
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #374151"
+											>{item}</span>
+									</div>
+								))}
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center bg-white" style="padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Comprehensive Asset Integrity Management
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				End-to-end asset lifecycle management from procurement to decommissioning.
+			</p>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #F0FDF4; border: 2px solid #BBF7D0">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #16A34A; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Equipment Health Monitoring
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Real-time condition monitoring using IoT sensors, thermal imaging, vibration analysis, and
+							AI-powered anomaly detection to track equipment health 24/7.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								healthServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #D1FAE5">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #FEF3C7; border: 2px solid #FDE68A">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #D97706; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Predictive Failure Analytics
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Machine learning models trained on historical failure data predict equipment failures 2-6
+							weeks in advance, allowing proactive maintenance scheduling.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								predictiveServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #FDE68A">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl p-10" style="background-color: #DBEAFE; border: 2px solid #BAE6FD">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #2563EB; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Automated Inspection Workflows
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Digital inspection management with automated scheduling, smart routing, mobile checklists,
+							and instant reporting for field technicians.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								inspectionServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #DBEAFE">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="rounded-2xl p-10" style="background-color: #F3E8FF; border: 2px solid #E9D5FF">
+				<div class="flex gap-12">
+					<div style="width: 40%">
+						<div
+							style="width: 48px; height: 4px; background-color: #7C3AED; border-radius: 2px; margin-bottom: 24px"
+						>
+						</div>
+						<h3
+							class="mb-4"
+							style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111"
+						>
+							Compliance & Audit Management
+						</h3>
+						<p
+							style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #374151; line-height: 1.7"
+						>
+							Maintain complete digital audit trails, automated regulatory reporting, and documentation for
+							compliance with industry standards and statutory requirements.
+						</p>
+					</div>
+					<div style="width: 60%">
+						<div class="grid grid-cols-2 gap-4">
+							{
+								complianceServices.map((service) => (
+									<div class="rounded-xl p-5" style="background-color: #FFFFFF; border: 1px solid #F3E8FF">
+										<div
+											class="mb-2"
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #111111"
+										>
+											{service.title}
+										</div>
+										<div
+											style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280; line-height: 1.5"
+										>
+											{service.desc}
+										</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Seamless Integration with Your Systems
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Connect with ERP, CMMS, SCADA, and IoT platforms for unified asset management.
+			</p>
+
+			<div class="grid grid-cols-3 gap-8">
+				{
+					integrations.map((integration) => (
+						<div class="rounded-2xl p-8" style="background-color: #FFFFFF; border: 1px solid #E5E7EB">
+							<h3
+								class="mb-4"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #111111"
+							>
+								{integration.title}
+							</h3>
+							<p
+								class="mb-6"
+								style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6"
+							>
+								{integration.description}
+							</p>
+							<div class="flex flex-col gap-2">
+								{integration.systems.map((system) => (
+									<div class="flex items-center gap-2">
+										<div style="width: 4px; height: 4px; border-radius: 50%; background-color: #16A34A" />
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #374151"
+											>{system}</span>
+									</div>
+								))}
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center bg-white" style="padding: 120px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-6 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 42px; color: #111111"
+			>
+				Success Stories
+			</h2>
+			<p
+				class="mb-16 mx-auto max-w-[700px] text-center"
+				style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; margin-bottom: 64px"
+			>
+				Real results from industrial asset integrity transformations.
+			</p>
+
+			<div class="grid grid-cols-3 gap-8">
+				{
+					caseStudies.map((study) => (
+						<div class="rounded-2xl p-8" style="background-color: #F9FAFB; border: 1px solid #E5E7EB">
+							<div
+								class="mb-4 inline-block"
+								style={`background-color: ${study.bg}; color: ${study.color}; padding: 6px 14px; border-radius: 16px; font-family: Inter, sans-serif; font-weight: 700; font-size: 11px`}
+							>
+								{study.industry}
+							</div>
+							<h3
+								class="mb-3"
+								style="font-family: Inter, sans-serif; font-weight: 700; font-size: 20px; color: #111111"
+							>
+								{study.company}
+							</h3>
+							<div class="mb-4">
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Challenge
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #374151; line-height: 1.6"
+								>
+									{study.challenge}
+								</div>
+							</div>
+							<div class="mb-4">
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Solution
+								</div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #374151; line-height: 1.6"
+								>
+									{study.solution}
+								</div>
+							</div>
+							<div>
+								<div
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #6B7280; margin-bottom: 8px"
+								>
+									Results
+								</div>
+								<div class="flex flex-col gap-2">
+									{study.results.map((result) => (
+										<div class="flex items-center gap-2">
+											<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+												<path
+													d="M3 8L6 11L13 4"
+													stroke={study.color}
+													stroke-width="2"
+													stroke-linecap="round"
+													stroke-linejoin="round"
+												/>
+											</svg>
+											<span
+												style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #111111"
+												>{result}</span>
+										</div>
+									))}
+								</div>
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center" style="background-color: #F9FAFB; padding: 100px 0">
+		<div style="width: 1200px">
+			<h2
+				class="mb-12 text-center"
+				style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+			>
+				Industries We Serve
+			</h2>
+
+			<div class="grid grid-cols-4 gap-6">
+				{
+					industries.map((industry) => (
+						<a href={industry.link} class="block" style="text-decoration: none; color: inherit">
+							<div
+								class="rounded-xl p-6 text-center transition-all hover:border-green-500 hover:shadow-md"
+								style="background-color: #FFFFFF; border: 1px solid #E5E7EB; cursor: pointer"
+							>
+								<span
+									style="font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #374151"
+									>{industry.name}</span>
+							</div>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section
+		class="flex flex-col items-center justify-center"
+		style="background-color: #111111; padding: 100px 0"
+	>
+		<h2
+			class="mb-4 max-w-[800px] text-center"
+			style="font-family: Inter, sans-serif; font-weight: 700; font-size: 48px; color: #FFFFFF"
+		>
+			Ready to Eliminate Unplanned Downtime?
+		</h2>
+		<p
+			class="mb-10 max-w-[600px] text-center"
+			style="font-family: Inter, sans-serif; font-weight: 400; font-size: 19px; color: #A1A1AA"
+		>
+			See how Variphi Asset Inspections can transform your maintenance operations. Get a personalized demo today.
+		</p>
+		<div class="mb-8 flex gap-4">
+			<a href="/company/contact">
+				<button
+					type="button"
+					class="transition-colors hover:bg-green-700"
+					style="height: 56px; padding: 0 36px; border-radius: 28px; background-color: #16A34A; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; border: none; cursor: pointer"
+				>
+					Schedule Consultation
+				</button>
+			</a>
+			<a href="/company/contact">
+				<button
+					type="button"
+					class="transition-colors hover:bg-gray-800"
+					style="height: 56px; padding: 0 36px; border-radius: 28px; border: 2px solid rgba(255,255,255,0.3); background-color: transparent; color: #FFFFFF; font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; cursor: pointer"
+				>
+					Download Case Studies
+				</button>
+			</a>
+		</div>
+		<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280">
+			Free assessment · Custom deployment · 4-8 week implementation · 24/7 support
+		</div>
+	</section>
+</div>

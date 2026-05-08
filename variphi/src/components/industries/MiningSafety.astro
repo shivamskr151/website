@@ -1,0 +1,43 @@
+---
+interface SafetySection {
+	title: string;
+	features: string[];
+}
+
+interface Props {
+	sections: SafetySection[];
+}
+
+const { sections } = Astro.props;
+---
+
+<section class="bg-white px-4 py-20 md:py-[100px]">
+	<div class="mx-auto w-full max-w-[1200px]">
+		<div class="mb-4 text-center text-xs font-bold uppercase tracking-[0.12em] text-amber-600" style="font-family: Inter, sans-serif">
+			Safety First
+		</div>
+		<h2 class="mb-4 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900" style="font-family: Inter, sans-serif">
+			Comprehensive Mine Safety Solutions
+		</h2>
+		<p class="mb-12 text-center text-[17px] text-gray-500" style="font-family: Inter, sans-serif; font-weight: 400">
+			Prevent accidents before they happen with AI-powered safety intelligence.
+		</p>
+		<div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+			{
+				sections.map((section) => (
+					<div class="rounded-xl border border-amber-200 bg-amber-50 p-6">
+						<div class="mb-4 text-xl font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{section.title}</div>
+						<ul class="flex flex-col gap-2">
+							{section.features.map((item) => (
+								<li class="flex items-start gap-2">
+									<span class="mt-1 text-amber-600">✓</span>
+									<span class="text-sm text-gray-600" style="font-family: Inter, sans-serif; font-weight: 400">{item}</span>
+								</li>
+							))}
+						</ul>
+					</div>
+				))
+			}
+		</div>
+	</div>
+</section>

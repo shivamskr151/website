@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/peopleAnalytics";
+---
+
+<Layout title="People Analytics & Counting · Variphi">
+	<UseCaseStd
+		eyebrowBg="#FCE7F3"
+		eyebrowColor="#BE185D"
+		eyebrow="People Analytics & Counting"
+		title="People Analytics & Crowd Intelligence"
+		lead="Understand visitor behavior, optimize staffing, and improve customer experience with AI-powered people counting and analytics."
+		stats={stats}
+		dashboardLabel="[People Analytics Dashboard]"
+		activitiesHeading="People Analytics Activities"
+		activities={activities}
+		industriesHeading="Industries Using People Analytics"
+		industries={industries}
+		ctaHeading="Ready to Understand Your Visitors?"
+		ctaSub="See how Variphi provides people analytics intelligence."
+		ctaButtonClass="bg-pink-500 hover:bg-pink-700"
+		industryCardHoverClass="hover:border-pink-500"
+	/>
+</Layout>

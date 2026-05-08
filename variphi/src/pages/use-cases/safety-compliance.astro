@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/safetyCompliance";
+---
+
+<Layout title="Safety & Compliance · Variphi">
+	<UseCaseStd
+		eyebrowBg="#FEE2E2"
+		eyebrowColor="#DC2626"
+		eyebrow="Safety & Compliance"
+		title="AI-Powered Safety & Compliance Monitoring"
+		lead="Automate safety compliance monitoring, detect violations in real-time, and ensure regulatory adherence with intelligent video analytics."
+		stats={stats}
+		dashboardLabel="[Safety Monitoring Dashboard]"
+		activitiesHeading="Safety & Compliance Activities"
+		activities={activities}
+		industriesHeading="Industries Using Safety & Compliance"
+		industries={industries}
+		ctaHeading="Ready to Enhance Safety Compliance?"
+		ctaSub="See how Variphi automates safety monitoring."
+		ctaButtonClass="bg-red-600 hover:bg-red-700"
+		industryCardHoverClass="hover:border-red-500"
+	/>
+</Layout>

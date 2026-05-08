@@ -1,0 +1,48 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { companyBlogPosts } from "../../../data/companyBlog";
+
+export function getStaticPaths() {
+	return companyBlogPosts.map((post) => ({
+		params: { id: post.id },
+		props: { post },
+	}));
+}
+
+const { post } = Astro.props;
+---
+
+<Layout title={`${post.title} | Variphi Blog`}>
+	<main class="bg-white px-4 py-16 md:py-24">
+		<div class="mx-auto max-w-[720px]">
+			<a
+				href="/company/blog"
+				class="mb-8 inline-block text-sm font-medium text-blue-600 hover:text-blue-800"
+				style="font-family: Inter, sans-serif"
+			>
+				← Back to blog
+			</a>
+			<div class="mb-4 inline-flex rounded-xl px-2.5 py-1" style="background-color: #EFF6FF">
+				<span style="font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; color: #2563EB; text-transform: uppercase">
+					{post.category}
+				</span>
+			</div>
+			<h1 class="mb-6 text-3xl font-bold text-neutral-900 md:text-4xl" style="font-family: Inter, sans-serif; line-height: 1.2">
+				{post.title}
+			</h1>
+			<p class="mb-8 text-lg text-gray-600" style="font-family: Inter, sans-serif; line-height: 1.65">
+				{post.excerpt}
+			</p>
+			<div class="mb-10 flex flex-wrap items-center gap-4 text-sm text-gray-500" style="font-family: Inter, sans-serif">
+				<span class="font-medium text-neutral-900">{post.author}</span>
+				<span>·</span>
+				<span>{post.date}</span>
+				<span>·</span>
+				<span>{post.readTime}</span>
+			</div>
+			<div class="flex min-h-[280px] items-center justify-center rounded-xl border border-gray-200 bg-gray-50">
+				<span class="text-sm text-gray-400" style="font-family: Inter, sans-serif">[{post.image}] — Full article coming soon</span>
+			</div>
+		</div>
+	</main>
+</Layout>

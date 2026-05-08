@@ -1,0 +1,172 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { companyBlogPosts } from "../../../data/companyBlog";
+
+const categories = [
+	{ label: "All Posts", slug: "all" },
+	{ label: "Logistics", slug: "logistics" },
+	{ label: "Manufacturing", slug: "manufacturing" },
+	{ label: "Oil & Gas", slug: "oil-gas" },
+	{ label: "Pharma", slug: "pharma" },
+	{ label: "Mining", slug: "mining" },
+	{ label: "Technology", slug: "technology" },
+];
+---
+
+<Layout title="Blog | Variphi">
+	<main class="w-full bg-white">
+		<section class="flex justify-center bg-white px-4 pb-16 pt-24 md:pb-[60px] md:pt-[100px]">
+			<div class="flex w-full max-w-[900px] flex-col items-center">
+				<div class="mb-5 inline-flex items-center justify-center rounded-full px-3 py-1" style="background-color: #EFF6FF">
+					<span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 11px; color: #2563EB; text-transform: uppercase">
+						BLOG
+					</span>
+				</div>
+				<h1
+					class="mb-5 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 48px); color: #111111; line-height: 1.12"
+				>
+					Industrial AI Insights
+				</h1>
+				<p
+					class="mb-8 max-w-[680px] text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; line-height: 1.65"
+				>
+					Expert insights on industrial AI, computer vision, predictive maintenance, and operational intelligence.
+				</p>
+				<div class="flex flex-wrap justify-center gap-3" id="blog-category-filters" role="tablist" aria-label="Blog categories">
+					{
+						categories.map((cat, i) => (
+							<button
+								type="button"
+								data-blog-cat={cat.slug}
+								class:list={[
+									"blog-cat-btn rounded-full px-4 py-2 text-sm font-medium transition-colors",
+									i === 0 ? "bg-neutral-900 text-white" : "border border-gray-200 bg-gray-50 text-gray-500 hover:bg-gray-100",
+								]}
+								style="font-family: Inter, sans-serif; cursor: pointer"
+							>
+								{cat.label}
+							</button>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center px-4 pb-24 pt-20 md:pb-[100px]" style="background-color: #F9FAFB">
+			<div class="w-full max-w-[1200px]">
+				<div class="grid grid-cols-1 gap-8 lg:grid-cols-2" id="blog-post-grid">
+					{
+						companyBlogPosts.map((post) => (
+							<a
+								href={`/company/blog/${post.id}`}
+								class="blog-post-card block rounded-xl border border-gray-200 bg-white transition-shadow hover:shadow-lg"
+								data-category={post.categorySlug}
+							>
+								<div class="flex h-[240px] items-center justify-center border-b border-gray-200 bg-gray-100">
+									<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #9CA3AF">
+										[{post.image}]
+									</span>
+								</div>
+								<div class="p-6">
+									<div class="mb-3 inline-flex rounded-xl px-2.5 py-1" style="background-color: #EFF6FF">
+										<span
+											style="font-family: Inter, sans-serif; font-weight: 600; font-size: 11px; color: #2563EB; text-transform: uppercase"
+										>
+											{post.category}
+										</span>
+									</div>
+									<h3 class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; color: #111111; line-height: 1.3">
+										{post.title}
+									</h3>
+									<p class="mb-4" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280; line-height: 1.6">
+										{post.excerpt}
+									</p>
+									<div class="flex items-center justify-between border-t border-neutral-100 pt-4">
+										<div class="flex items-center gap-2">
+											<div class="h-8 w-8 shrink-0 rounded-full bg-gray-100" />
+											<div class="flex flex-col">
+												<span style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #111111">{post.author}</span>
+												<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #9CA3AF">{post.date}</span>
+											</div>
+										</div>
+										<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280">{post.readTime}</span>
+									</div>
+								</div>
+							</a>
+						))
+					}
+				</div>
+				<div class="mt-12 flex justify-center">
+					<button
+						type="button"
+						class="h-12 rounded-xl bg-neutral-900 px-8 font-semibold text-white transition-colors hover:bg-gray-800"
+						style="font-family: Inter, sans-serif; font-size: 15px; cursor: pointer; border: none"
+					>
+						Load More Articles
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center justify-center px-4 py-20" style="background-color: #111111">
+			<div class="w-full max-w-[600px]">
+				<h2 class="mb-3 text-center" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #FFFFFF">
+					Get Industrial AI Insights Delivered
+				</h2>
+				<p class="mb-8 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #A1A1AA">
+					Subscribe to our newsletter for the latest trends, case studies, and best practices.
+				</p>
+				<form class="flex flex-col gap-3 sm:flex-row" onsubmit="event.preventDefault();">
+					<input
+						type="email"
+						name="email"
+						placeholder="Enter your email"
+						class="min-h-12 flex-1 rounded-xl border-0 px-5 text-[15px] text-neutral-900 outline-none"
+						style="font-family: Inter, sans-serif"
+					/>
+					<button
+						type="submit"
+						class="h-12 shrink-0 rounded-xl bg-blue-600 px-7 font-semibold text-white transition-colors hover:bg-blue-700"
+						style="font-family: Inter, sans-serif; font-size: 15px; border: none; cursor: pointer; white-space: nowrap"
+					>
+						Subscribe
+					</button>
+				</form>
+			</div>
+		</section>
+	</main>
+</Layout>
+
+<script>
+	const root = document.getElementById("blog-category-filters");
+	const grid = document.getElementById("blog-post-grid");
+	if (root && grid) {
+		const buttons = root.querySelectorAll(".blog-cat-btn");
+		const cards = grid.querySelectorAll(".blog-post-card");
+		const base = "blog-cat-btn rounded-full px-4 py-2 text-sm font-medium transition-colors font-[Inter,sans-serif] cursor-pointer";
+		const on = `${base} bg-neutral-900 text-white`;
+		const off = `${base} border border-gray-200 bg-gray-50 text-gray-500 hover:bg-gray-100`;
+
+		function setActive(slug: string) {
+			buttons.forEach((btn) => {
+				const el = btn as HTMLButtonElement;
+				el.className = el.dataset.blogCat === slug ? on : off;
+			});
+			cards.forEach((card) => {
+				const el = card as HTMLElement;
+				const cat = el.dataset.category;
+				const show = slug === "all" || cat === slug;
+				el.classList.toggle("hidden", !show);
+			});
+		}
+
+		buttons.forEach((btn) => {
+			btn.addEventListener("click", () => {
+				const slug = (btn as HTMLButtonElement).dataset.blogCat ?? "all";
+				setActive(slug);
+			});
+		});
+	}
+</script>

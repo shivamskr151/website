@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/education";
+---
+
+<Layout title="Education · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Education"
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#92400E"
+		title="Smart Campus Safety & Operations Intelligence"
+		lead="Enhance campus security, automate attendance tracking, and ensure student safety with AI-powered monitoring for schools, colleges, and universities."
+		bullets={bullets}
+		bulletColor="#F59E0B"
+		stats={stats}
+		heroButtonLabel="See Education Solutions →"
+		heroGraphicLabel="[Education Operations Dashboard]"
+		useCasesHeading="Education Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#F59E0B"
+		caseTitle="Leading University Success Story"
+		caseChallenge="Manual attendance taking 45 minutes per class. Limited security coverage across 120-acre campus. Multiple unauthorized entry incidents per month."
+		caseSolution="Deployed Variphi Vision Intelligence for automated attendance, campus-wide security monitoring, and visitor management across all facilities."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Build a Smarter Campus?"
+		ctaSub="See how Variphi enhances education safety and operations."
+		ctaButtonClass="bg-amber-500 hover:bg-amber-700"
+	/>
+</Layout>

@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/securitySurveillance";
+---
+
+<Layout title="Security & Surveillance · Variphi">
+	<UseCaseStd
+		eyebrowBg="#E0E7FF"
+		eyebrowColor="#4338CA"
+		eyebrow="Security & Surveillance"
+		title="Intelligent Security & Surveillance Systems"
+		lead="Advanced threat detection, perimeter security, and 24/7 monitoring with AI-powered video analytics for comprehensive protection."
+		stats={stats}
+		dashboardLabel="[Security Operations Center]"
+		activitiesHeading="Security & Surveillance Activities"
+		activities={activities}
+		industriesHeading="Industries Using Security & Surveillance"
+		industries={industries}
+		ctaHeading="Ready to Enhance Security Operations?"
+		ctaSub="See how Variphi provides intelligent surveillance."
+		ctaButtonClass="bg-indigo-500 hover:bg-indigo-700"
+		industryCardHoverClass="hover:border-indigo-500"
+	/>
+</Layout>

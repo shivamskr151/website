@@ -1,0 +1,38 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import MiningSafety from "../../components/industries/MiningSafety.astro";
+import { bullets, caseMetrics, safetySections, stats, useCases } from "../../data/industries/miningMetals";
+---
+
+<Layout title="Mining & Metals · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Mining & Metals"
+		eyebrowBg="#FEF3C7"
+		eyebrowColor="#B45309"
+		title="Mining Operations & Safety Intelligence"
+		lead="Enhance mine site safety, maximize equipment uptime, and ensure environmental compliance with AI-powered operations intelligence for mining and metals production."
+		bullets={bullets}
+		bulletColor="#D97706"
+		stats={stats}
+		heroButtonLabel="See Mining Solutions →"
+		heroGraphicLabel="[Mining Operations Dashboard]"
+		useCasesHeading="Mining & Metals Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#D97706"
+		caseTitle="Large-Scale Mining Operation Success Story"
+		caseChallenge="18 lost-time injuries per year. 35% equipment downtime due to reactive maintenance. No visibility into haul truck performance across 2,400-hectare open-pit mine."
+		caseSolution="Deployed Variphi Vision Intelligence for worker safety monitoring, Asset Inspections for equipment predictive maintenance, and haul road optimization across 85 vehicles."
+		caseMetrics={caseMetrics}
+		caseQuote="Safety incidents dropped by nearly 90%. Our teams now get alerts before equipment failures happen. Variphi transformed our entire operation in less than a quarter."
+		caseQuoteName="Michael Santos"
+		caseQuoteRole="General Manager, Mining Operations"
+		ctaHeading="Ready to Transform Mine Safety & Efficiency?"
+		ctaSub="See how Variphi works for mining operations."
+		ctaButtonClass="bg-amber-600 hover:bg-amber-700"
+	>
+		<div slot="between">
+			<MiningSafety sections={safetySections} />
+		</div>
+	</IndustryPageTemplate>
+</Layout>

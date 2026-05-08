@@ -1,0 +1,38 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import ManufacturingFeatures from "../../components/industries/ManufacturingFeatures.astro";
+import { bullets, caseMetrics, industry4Sections, stats, useCases } from "../../data/industries/manufacturing";
+---
+
+<Layout title="Manufacturing · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Manufacturing"
+		eyebrowBg="#F0FDF4"
+		eyebrowColor="#15803D"
+		title="AI-Powered Smart Manufacturing Platform"
+		lead="Increase OEE, reduce unplanned downtime, and achieve Industry 4.0 transformation with AI-driven production monitoring, predictive maintenance, and automated quality control."
+		bullets={bullets}
+		bulletColor="#10B981"
+		stats={stats}
+		heroButtonLabel="See Manufacturing Solutions →"
+		heroGraphicLabel="[Manufacturing Operations Dashboard]"
+		useCasesHeading="Manufacturing Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#10B981"
+		caseTitle="Automotive Manufacturer Success Story"
+		caseChallenge="62% OEE with frequent unplanned downtime. Manual quality inspection missing 18% of defects. No real-time visibility into production across 4 assembly lines."
+		caseSolution="Deployed Variphi's Asset Inspections for predictive maintenance, Vision Intelligence for automated quality control, and real-time production monitoring integrated with SAP MES."
+		caseMetrics={caseMetrics}
+		caseQuote="Variphi's predictive maintenance alone saved us ₹8 crore in the first year. We now catch equipment issues 3 weeks before failure."
+		caseQuoteName="Priya Sharma"
+		caseQuoteRole="Head of Manufacturing Excellence"
+		ctaHeading="Ready to Transform Your Factory?"
+		ctaSub="See how Variphi enables smart manufacturing."
+		ctaButtonClass="bg-emerald-500 hover:bg-emerald-700"
+	>
+		<div slot="between">
+			<ManufacturingFeatures sections={industry4Sections} />
+		</div>
+	</IndustryPageTemplate>
+</Layout>

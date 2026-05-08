@@ -1,0 +1,38 @@
+{
+  "name": "varphi",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.17.0",
+    "dotenv-cli": "^7.4.2",
+    "formidable": "^3.5.1",
+    "framer-motion": "^10.16.4",
+    "next": "14.0.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-icons": "^4.11.0",
+    "react-tsparticles": "^2.12.2",
+    "sharp": "^0.33.4",
+    "swiper": "^11.0.3",
+    "tsparticles": "^2.12.0"
+  },
+  "devDependencies": {
+    "@types/formidable": "^3.4.5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.1",
+    "postcss": "^8",
+    "prisma": "^5.17.0",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5"
+  }
+}

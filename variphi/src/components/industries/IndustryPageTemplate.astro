@@ -1,0 +1,176 @@
+---
+import type { UseCaseActivity, UseCaseStat } from "../../types/useCase";
+
+interface CaseMetric {
+	metric: string;
+	label: string;
+}
+
+interface Props {
+	eyebrow: string;
+	eyebrowBg: string;
+	eyebrowColor: string;
+	title: string;
+	lead: string;
+	bullets: string[];
+	bulletColor: string;
+	stats: UseCaseStat[];
+	heroButtonLabel: string;
+	heroGraphicLabel: string;
+	useCasesHeading: string;
+	useCases: UseCaseActivity[];
+	caseEyebrowColor: string;
+	caseTitle: string;
+	caseChallenge: string;
+	caseSolution: string;
+	caseMetrics: CaseMetric[];
+	caseQuote?: string;
+	caseQuoteName?: string;
+	caseQuoteRole?: string;
+	ctaHeading: string;
+	ctaSub: string;
+	ctaButtonClass: string;
+}
+
+const {
+	eyebrow,
+	eyebrowBg,
+	eyebrowColor,
+	title,
+	lead,
+	bullets,
+	bulletColor,
+	stats,
+	heroButtonLabel,
+	heroGraphicLabel,
+	useCasesHeading,
+	useCases,
+	caseEyebrowColor,
+	caseTitle,
+	caseChallenge,
+	caseSolution,
+	caseMetrics,
+	caseQuote,
+	caseQuoteName,
+	caseQuoteRole,
+	ctaHeading,
+	ctaSub,
+	ctaButtonClass,
+} = Astro.props;
+---
+
+<main class="w-full bg-white">
+	<section class="bg-white px-4 py-20 md:py-[100px]">
+		<div class="mx-auto flex w-full max-w-[1200px] flex-col gap-12 lg:flex-row">
+			<div class="w-full lg:w-[55%]">
+				<div class="mb-5 inline-flex w-fit items-center justify-center rounded-full px-2.5 py-1" style={`background-color: ${eyebrowBg}`}>
+					<span class="text-[11px] font-bold uppercase" style={`font-family: Inter, sans-serif; color: ${eyebrowColor}`}>{eyebrow}</span>
+				</div>
+				<h1 class="mb-5 text-[clamp(2rem,4vw,3rem)] font-bold leading-[1.12] text-neutral-900" style="font-family: Inter, sans-serif">{title}</h1>
+				<p class="mb-8 max-w-[540px] text-[17px] leading-[1.7] text-gray-500" style="font-family: Inter, sans-serif">{lead}</p>
+
+				<div class="mb-8 flex flex-col gap-3">
+					{
+						bullets.map((item) => (
+							<div class="flex items-start gap-3">
+								<div class="mt-1.5 h-2 w-2 shrink-0 rounded-full" style={`background-color: ${bulletColor}`} />
+								<span class="text-[15px] font-medium text-gray-800" style="font-family: Inter, sans-serif">{item}</span>
+							</div>
+						))
+					}
+				</div>
+
+				<div class="mb-6 flex flex-wrap gap-6">
+					{
+						stats.map((stat) => (
+							<div>
+								<div class="text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">{stat.number}</div>
+								<div class="text-xs text-gray-500" style="font-family: Inter, sans-serif">{stat.label}</div>
+							</div>
+						))
+					}
+				</div>
+
+				<a href="/company/contact" class="inline-flex h-[46px] w-fit items-center justify-center rounded-[20px] bg-neutral-900 px-7 text-[15px] font-semibold text-white transition-colors hover:bg-gray-800" style="font-family: Inter, sans-serif">
+					{heroButtonLabel}
+				</a>
+			</div>
+
+			<div class="flex w-full items-center justify-center lg:w-[45%]">
+				<div class="flex h-[360px] w-full max-w-[460px] flex-col overflow-hidden rounded-xl border border-dashed border-gray-300 bg-white">
+					<div class="h-8 border-b border-gray-200 bg-gray-50"></div>
+					<div class="flex flex-1 items-center justify-center bg-gray-50 p-8">
+						<span class="text-sm text-gray-400" style="font-family: Inter, sans-serif">{heroGraphicLabel}</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="px-4 py-20 md:py-[100px]" style="background-color: #F9FAFB">
+		<div class="mx-auto w-full max-w-[1200px]">
+			<h2 class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900" style="font-family: Inter, sans-serif">{useCasesHeading}</h2>
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+				{
+					useCases.map((item) => (
+						<div class="rounded-xl border border-gray-200 bg-white p-6">
+							<div class="mb-3 text-lg font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{item.title}</div>
+							<div class="text-sm leading-relaxed text-gray-500" style="font-family: Inter, sans-serif">{item.desc}</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="px-4 py-20 md:py-[100px]">
+		<div class="mx-auto w-full max-w-[1000px]">
+			<div class="mb-4 text-center text-xs font-bold uppercase tracking-[0.12em]" style={`font-family: Inter, sans-serif; color: ${caseEyebrowColor}`}>Case Study</div>
+			<h2 class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900" style="font-family: Inter, sans-serif">{caseTitle}</h2>
+			<div class="rounded-2xl border border-gray-200 bg-gray-50 p-8">
+				<div class="mb-8 grid grid-cols-1 gap-8 md:grid-cols-2">
+					<div>
+						<div class="mb-4 text-base font-semibold text-gray-500" style="font-family: Inter, sans-serif">Challenge</div>
+						<div class="text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">{caseChallenge}</div>
+					</div>
+					<div>
+						<div class="mb-4 text-base font-semibold text-gray-500" style="font-family: Inter, sans-serif">Solution</div>
+						<div class="text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">{caseSolution}</div>
+					</div>
+				</div>
+				<div class="grid grid-cols-2 gap-6 border-t border-gray-200 pt-8 md:grid-cols-4">
+					{
+						caseMetrics.map((m) => (
+							<div class="text-center">
+								<div class="text-3xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">{m.metric}</div>
+								<div class="text-[13px] text-gray-500" style="font-family: Inter, sans-serif">{m.label}</div>
+							</div>
+						))
+					}
+				</div>
+				{
+					caseQuote && (
+						<div class="mt-8 rounded-xl bg-white p-5">
+							<div class="mb-2 text-base italic leading-relaxed text-gray-700" style="font-family: Inter, sans-serif">{caseQuote}</div>
+							<div class="flex items-center gap-3">
+								<div class="h-10 w-10 rounded-full bg-slate-200" />
+								<div>
+									<div class="text-sm font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{caseQuoteName}</div>
+									<div class="text-xs text-gray-500" style="font-family: Inter, sans-serif">{caseQuoteRole}</div>
+								</div>
+							</div>
+						</div>
+					)
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex min-h-[280px] flex-col items-center justify-center bg-neutral-900 px-4 py-16">
+		<h2 class="mb-3 max-w-[760px] text-center text-4xl font-bold text-white" style="font-family: Inter, sans-serif">{ctaHeading}</h2>
+		<p class="mb-8 max-w-[620px] text-center text-base text-zinc-400" style="font-family: Inter, sans-serif">{ctaSub}</p>
+		<a href="/company/contact" class:list={["inline-flex h-12 items-center justify-center rounded-full px-8 text-base font-semibold text-white", ctaButtonClass]} style="font-family: Inter, sans-serif">
+			Schedule Demo
+		</a>
+	</section>
+</main>

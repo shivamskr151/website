@@ -1,0 +1,7 @@
+/website/out
+/website/.env
+/backend/.env
+/backend/dist
+/website/node_modules
+/backend/node_modules
+/website/.next

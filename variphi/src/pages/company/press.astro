@@ -1,0 +1,177 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const releases = [
+	{
+		title: "Variphi Raises $25M Series B to Expand Industrial AI Platform",
+		date: "March 20, 2026",
+		excerpt:
+			"Funding led by Sequoia Capital India will accelerate product development and global expansion into Middle East and Southeast Asia markets.",
+	},
+	{
+		title: "Variphi Announces Partnership with SAP for Industrial Operations",
+		date: "February 15, 2026",
+		excerpt:
+			"Strategic partnership brings AI-powered vision intelligence to SAP customers in manufacturing, oil & gas, and logistics sectors.",
+	},
+	{
+		title: "Major Indian Port Achieves 58% TAT Reduction with Variphi",
+		date: "January 10, 2026",
+		excerpt: "Case study demonstrates significant operational improvements and cost savings within 6 weeks of deployment.",
+	},
+	{
+		title: 'Variphi Named "Emerging Tech Company of the Year" by NASSCOM',
+		date: "December 5, 2025",
+		excerpt: "Recognition highlights innovation in applying AI and computer vision to industrial operations and safety.",
+	},
+];
+
+const coverage = [
+	{ publication: "TechCrunch", title: "How Variphi is Bringing AI to Indian Industrial Giants", date: "March 2026" },
+	{ publication: "Economic Times", title: "Indian AI Startup Variphi Expanding to Middle East", date: "February 2026" },
+	{ publication: "VentureBeat", title: "Computer Vision Transforms Port Operations in India", date: "January 2026" },
+	{ publication: "Forbes India", title: "The AI Revolution in Oil & Gas Safety Compliance", date: "December 2025" },
+];
+
+const kit = [
+	{ title: "Company Logos", desc: "High-resolution logos in various formats" },
+	{ title: "Brand Guidelines", desc: "Colors, typography, and usage guidelines" },
+	{ title: "Product Screenshots", desc: "Platform screenshots and demo videos" },
+	{ title: "Executive Bios", desc: "Leadership team photos and biographies" },
+];
+---
+
+<Layout title="Press & Media | Variphi">
+	<main class="w-full bg-white">
+		<section class="flex justify-center bg-white px-4 pb-20 pt-24 md:pb-20 md:pt-[100px]">
+			<div class="flex w-full max-w-[900px] flex-col items-center">
+				<div class="mb-5 inline-flex items-center justify-center rounded-full px-3 py-1" style="background-color: #FDF4FF">
+					<span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 11px; color: #A21CAF; text-transform: uppercase">
+						PRESS & MEDIA
+					</span>
+				</div>
+				<h1
+					class="mb-5 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 48px); color: #111111; line-height: 1.12"
+				>
+					Variphi in the News
+				</h1>
+				<p
+					class="mb-10 max-w-[680px] text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; line-height: 1.65"
+				>
+					Latest press releases, media coverage, and company announcements.
+				</p>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center px-4 py-24 md:py-[100px]" style="background-color: #F9FAFB">
+			<div class="w-full max-w-[1000px]">
+				<h2 class="mb-12" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111">
+					Press Releases
+				</h2>
+				<div class="flex flex-col gap-6">
+					{
+						releases.map((release) => (
+							<div class="cursor-pointer rounded-xl border border-gray-200 bg-white p-6 transition-colors hover:border-purple-600">
+								<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #A21CAF">
+									{release.date}
+								</div>
+								<h3 class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; color: #111111">
+									{release.title}
+								</h3>
+								<p style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #6B7280; line-height: 1.6">
+									{release.excerpt}
+								</p>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center px-4 py-24 md:py-[100px]">
+			<div class="w-full max-w-[1000px]">
+				<h2 class="mb-12" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111">
+					Media Coverage
+				</h2>
+				<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+					{
+						coverage.map((item) => (
+							<div class="cursor-pointer rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:bg-gray-50">
+								<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #A21CAF">
+									{item.publication}
+								</div>
+								<div class="mb-1" style="font-family: Inter, sans-serif; font-weight: 500; font-size: 16px; color: #111111">
+									{item.title}
+								</div>
+								<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #9CA3AF">{item.date}</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center px-4 py-24 md:py-[100px]" style="background-color: #F9FAFB">
+			<div class="w-full max-w-[800px]">
+				<h2 class="mb-4 text-center" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111">
+					Media Kit
+				</h2>
+				<p class="mb-10 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #6B7280">
+					Logos, brand assets, and company information for media use.
+				</p>
+				<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+					{
+						kit.map((item) => (
+							<div class="rounded-xl border border-gray-200 bg-white p-6 text-center">
+								<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111">
+									{item.title}
+								</div>
+								<div class="mb-4" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280">
+									{item.desc}
+								</div>
+								<button
+									type="button"
+									class="h-10 rounded-[10px] bg-purple-700 px-5 font-semibold text-white transition-colors hover:bg-purple-800"
+									style="font-family: Inter, sans-serif; font-size: 14px; border: none; cursor: pointer"
+								>
+									Download
+								</button>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="flex min-h-[280px] flex-col items-center justify-center px-4 py-16"
+			style="background-color: #111111"
+		>
+			<h2 class="mb-3 text-center" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF">
+				Media Inquiries
+			</h2>
+			<p class="mb-8 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #A1A1AA">
+				For press inquiries, interviews, and partnership opportunities.
+			</p>
+			<div class="flex flex-col flex-wrap justify-center gap-4 sm:flex-row">
+				<a href="/company/contact">
+					<span
+						class="inline-flex h-12 cursor-pointer items-center justify-center rounded-full bg-purple-700 px-8 font-semibold text-white transition-colors hover:bg-purple-800"
+						style="font-family: Inter, sans-serif; font-size: 16px"
+					>
+						Contact Press Team
+					</span>
+				</a>
+				<a
+					href="mailto:press@variphi.com"
+					class="inline-flex h-12 cursor-pointer items-center justify-center rounded-full border-[1.5px] border-white bg-transparent px-8 font-semibold text-white transition-colors hover:bg-white/10"
+					style="font-family: Inter, sans-serif; font-size: 16px"
+				>
+					press@variphi.com
+				</a>
+			</div>
+		</section>
+	</main>
+</Layout>

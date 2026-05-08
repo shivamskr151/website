@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/healthcare";
+---
+
+<Layout title="Healthcare · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Healthcare"
+		eyebrowBg="#EFF6FF"
+		eyebrowColor="#1E40AF"
+		title="Healthcare Facility Safety & Patient Monitoring"
+		lead="Enhance patient safety, optimize hospital operations, and ensure regulatory compliance with AI-powered monitoring for hospitals, clinics, and medical facilities."
+		bullets={bullets}
+		bulletColor="#3B82F6"
+		stats={stats}
+		heroButtonLabel="See Healthcare Solutions →"
+		heroGraphicLabel="[Healthcare Operations Dashboard]"
+		useCasesHeading="Healthcare Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#3B82F6"
+		caseTitle="Multi-Specialty Hospital Success Story"
+		caseChallenge="45+ patient falls per year. Inconsistent hygiene compliance. Lost medical equipment costing ₹80 lakhs annually. Limited visibility across 500-bed facility."
+		caseSolution="Deployed Variphi Vision Intelligence for fall detection, hygiene monitoring, equipment tracking, and restricted area access control."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Transform Healthcare Operations?"
+		ctaSub="See how Variphi enhances patient safety and hospital efficiency."
+		ctaButtonClass="bg-blue-500 hover:bg-blue-700"
+	/>
+</Layout>

@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import UseCaseStd from "../../components/use-cases/UseCaseStd.astro";
+import { activities, industries, stats } from "../../data/use-cases/lawEnforcement";
+---
+
+<Layout title="Law Enforcement & Investigation · Variphi">
+	<UseCaseStd
+		eyebrowBg="#EDE9FE"
+		eyebrowColor="#7C3AED"
+		eyebrow="Law Enforcement & Investigation"
+		title="AI-Powered Law Enforcement & Investigation"
+		lead="Advanced video analytics for crime investigation, suspect identification, vehicle tracking, and evidence collection with AI-powered intelligence."
+		stats={stats}
+		dashboardLabel="[Law Enforcement Command Center]"
+		activitiesHeading="Law Enforcement & Investigation Capabilities"
+		activities={activities}
+		industriesHeading="Organizations Using Law Enforcement Solutions"
+		industries={industries}
+		ctaHeading="Ready to Modernize Law Enforcement?"
+		ctaSub="See how Variphi empowers investigations with AI-powered video intelligence."
+		ctaButtonClass="bg-violet-600 hover:bg-violet-700"
+		industryCardHoverClass="hover:border-violet-500"
+	/>
+</Layout>

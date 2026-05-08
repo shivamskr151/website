@@ -1,0 +1,38 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import LogisticsIntegrations from "../../components/industries/LogisticsIntegrations.astro";
+import { bullets, caseMetrics, integrations, stats, useCases } from "../../data/industries/logisticsPorts";
+---
+
+<Layout title="Logistics & Ports · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Logistics & Ports"
+		eyebrowBg="#DBEAFE"
+		eyebrowColor="#1E40AF"
+		title="Smart Port & Logistics Operations Intelligence"
+		lead="Transform port yards and logistics hubs with AI-powered container tracking, automated gate operations, and predictive TAT optimization. Reduce demurrage costs and maximize throughput."
+		bullets={bullets}
+		bulletColor="#2563EB"
+		stats={stats}
+		heroButtonLabel="See Logistics Solutions →"
+		heroGraphicLabel="[Logistics Operations Dashboard]"
+		useCasesHeading="Logistics & Port Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#2563EB"
+		caseTitle="Major Indian Port Success Story"
+		caseChallenge="12-hour average container TAT causing demurrage penalties. Manual gate operations creating bottlenecks. No real-time visibility into 15,000+ containers across 85-acre yard."
+		caseSolution="Deployed Variphi Vision Intelligence for real-time container tracking, automated gate operations with OCR, and predictive loading bay management integrated with Navis N4 TOS."
+		caseMetrics={caseMetrics}
+		caseQuote="Variphi transformed our operations. We went from manual tracking to complete yard visibility in under two months. Demurrage costs dropped by 70%."
+		caseQuoteName="Arun Mehta"
+		caseQuoteRole="VP Operations, Major Indian Port"
+		ctaHeading="Ready to Optimize Your Logistics Operations?"
+		ctaSub="See how Variphi works for ports and logistics hubs."
+		ctaButtonClass="bg-blue-600 hover:bg-blue-700"
+	>
+		<div slot="between">
+			<LogisticsIntegrations integrations={integrations} />
+		</div>
+	</IndustryPageTemplate>
+</Layout>

@@ -1,0 +1,259 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const stats = [
+	{ number: "500+", label: "Enterprise Sites" },
+	{ number: "50M+", label: "Events Processed" },
+	{ number: "2019", label: "Founded" },
+];
+
+const pillars = [
+	{ title: "Vision Intelligence", desc: "AI-powered video analytics and operational monitoring" },
+	{ title: "Asset Inspections", desc: "Predictive maintenance and equipment health monitoring" },
+	{ title: "Cloud & AI Services", desc: "Enterprise cloud consulting and GenAI applications" },
+];
+
+const values = [
+	{ icon: "🎯", title: "Customer First", desc: "Every decision starts with customer impact" },
+	{ icon: "⚡", title: "Move Fast", desc: "Speed is a competitive advantage" },
+	{ icon: "🔬", title: "Innovation", desc: "Push boundaries of what is possible" },
+	{ icon: "🤝", title: "Integrity", desc: "Transparent and ethical in everything" },
+];
+
+const events = [
+	{ title: "Tech Summit 2025", desc: "Product launch at India Tech Summit, Mumbai", color: "#EFF6FF" },
+	{ title: "Team Offsite", desc: "Annual team retreat in Goa", color: "#F0FDF4" },
+	{ title: "Customer Awards", desc: "Excellence in AI Innovation Award", color: "#FEF3C7" },
+	{ title: "Industry Conference", desc: "Speaking at Industrial AI Forum, Bangalore", color: "#FEF2F2" },
+	{ title: "Office Culture", desc: "Friday team celebration at HQ", color: "#F5F3FF" },
+	{ title: "Product Demo Day", desc: "Live demo for Fortune 500 clients", color: "#DBEAFE" },
+	{ title: "Partnership Signing", desc: "Strategic partnership with AWS India", color: "#FEE2E2" },
+	{ title: "Hackathon 2025", desc: "Internal innovation hackathon", color: "#E0F2FE" },
+	{ title: "Customer Visit", desc: "Site visit at Oil & Gas facility", color: "#ECFDF5" },
+];
+
+const team = [
+	{ name: "Rajesh Kumar", role: "CEO & Co-Founder", prev: "Ex-AWS, IIT Bombay" },
+	{ name: "Priya Sharma", role: "CTO & Co-Founder", prev: "Ex-Google, IIT Delhi" },
+	{ name: "Amit Desai", role: "VP Engineering", prev: "Ex-Microsoft, BITS Pilani" },
+	{ name: "Kavita Reddy", role: "VP Sales", prev: "Ex-Salesforce, IIM Ahmedabad" },
+];
+
+const investors = ["[Sequoia Capital]", "[Accel Partners]", "[Matrix Partners]", "[Tiger Global]"];
+---
+
+<Layout title="About Us | Variphi">
+	<main class="w-full bg-white">
+		<section class="flex justify-center bg-white px-4 py-24 md:py-[100px]">
+			<div class="flex w-full max-w-[900px] flex-col items-center">
+				<div
+					class="mb-4"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; color: #2563EB; text-transform: uppercase; letter-spacing: 1.5px"
+				>
+					ABOUT VARIPHI
+				</div>
+				<h1
+					class="mb-5 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 48px); color: #111111; line-height: 1.12"
+				>
+					Building the Future of Industrial Operations
+				</h1>
+				<p
+					class="mb-8 max-w-[680px] text-center"
+					style="font-family: Inter, sans-serif; font-weight: 400; font-size: 18px; color: #6B7280; line-height: 1.7"
+				>
+					We're on a mission to transform how enterprises monitor, inspect, and optimize their operations through
+					intelligent AI-powered platforms.
+				</p>
+				<div class="mb-8 flex flex-wrap justify-center gap-8 md:gap-12">
+					{
+						stats.map((stat) => (
+							<div class="text-center">
+								<div style="font-family: Inter, sans-serif; font-weight: 700; font-size: 32px; color: #111111">
+									{stat.number}
+								</div>
+								<div style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #6B7280">
+									{stat.label}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex justify-center px-4 py-24 md:py-[100px]" style="background-color: #F9FAFB">
+			<div class="flex w-full max-w-[1200px] flex-col gap-12 lg:flex-row">
+				<div class="w-full lg:w-1/2">
+					<h2 class="mb-5" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #111111">
+						Our Mission
+					</h2>
+					<p class="mb-6" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #6B7280; line-height: 1.7">
+						Every day, enterprises lose millions to inefficient operations, unplanned downtime, and safety incidents that
+						could have been prevented.
+					</p>
+					<p style="font-family: Inter, sans-serif; font-weight: 400; font-size: 17px; color: #6B7280; line-height: 1.7">
+						We believe intelligence should be embedded into every operational process — from yard gates to equipment
+						maintenance to cloud infrastructure. That's why we built Variphi: a unified platform that brings AI-powered
+						visibility, prediction, and automation to industrial operations.
+					</p>
+				</div>
+				<div class="w-full lg:w-1/2">
+					<div class="flex flex-col gap-4">
+						{
+							pillars.map((pillar) => (
+								<div class="rounded-xl border border-gray-200 bg-white p-6">
+									<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #111111">
+										{pillar.title}
+									</div>
+									<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280">
+										{pillar.desc}
+									</div>
+								</div>
+							))
+						}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="flex justify-center px-4 py-24 md:py-[100px]">
+			<div class="w-full max-w-[1200px]">
+				<h2
+					class="mb-12 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Our Values
+				</h2>
+				<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+					{
+						values.map((value) => (
+							<div class="flex flex-col items-center p-6 text-center">
+								<div class="mb-4 text-5xl">{value.icon}</div>
+								<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 18px; color: #111111">
+									{value.title}
+								</div>
+								<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #6B7280">{value.desc}</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center px-4 py-24 md:py-[100px]" style="background-color: #F9FAFB">
+			<div class="w-full max-w-[1200px]">
+				<h2
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Our Journey in Pictures
+				</h2>
+				<p class="mb-12 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #6B7280">
+					Moments from conferences, product launches, team celebrations, and customer success stories
+				</p>
+				<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+					{
+						events.map((event) => (
+							<div
+								class="flex cursor-pointer flex-col overflow-hidden rounded-xl border border-gray-200 bg-white transition-shadow hover:shadow-lg"
+							>
+								<div class="flex h-[200px] items-center justify-center" style={`background-color: ${event.color}`}>
+									<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 14px; color: #9CA3AF">
+										[Event Photo]
+									</span>
+								</div>
+								<div class="p-5">
+									<div class="mb-2" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111">
+										{event.title}
+									</div>
+									<div style="font-family: Inter, sans-serif; font-weight: 400; font-size: 13px; color: #6B7280">{event.desc}</div>
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex flex-col items-center bg-white px-4 py-24 md:py-[100px]">
+			<div class="w-full max-w-[1200px]">
+				<h2
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Leadership Team
+				</h2>
+				<p class="mb-12 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #6B7280">
+					Industry veterans from Google, AWS, Microsoft, and top Indian enterprises
+				</p>
+				<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+					{
+						team.map((member) => (
+							<div class="flex flex-col items-center rounded-xl border border-gray-200 bg-white p-6">
+								<div class="mb-4 h-20 w-20 shrink-0 rounded-full bg-slate-100" />
+								<div class="mb-1 text-center" style="font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: #111111">
+									{member.name}
+								</div>
+								<div class="mb-2 text-center" style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #2563EB">
+									{member.role}
+								</div>
+								<div class="text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 12px; color: #6B7280">
+									{member.prev}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="flex justify-center px-4 py-24 md:py-[100px]" style="background-color: #F9FAFB">
+			<div class="w-full max-w-[1000px]">
+				<h2
+					class="mb-4 text-center"
+					style="font-family: Inter, sans-serif; font-weight: 700; font-size: 38px; color: #111111"
+				>
+					Backed by Leading Investors
+				</h2>
+				<p class="mb-12 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #6B7280">
+					Series A: ₹150 Cr raised from top-tier venture capital firms
+				</p>
+				<div class="flex flex-wrap justify-center gap-6 md:gap-12">
+					{
+						investors.map((investor) => (
+							<div
+								class="flex h-[100px] w-full max-w-[200px] items-center justify-center rounded-xl border border-gray-200 p-6"
+								style="background-color: #F9FAFB"
+							>
+								<span style="font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #9CA3AF">
+									{investor}
+								</span>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="flex min-h-[280px] flex-col items-center justify-center px-4 py-16"
+			style="background-color: #111111"
+		>
+			<h2 class="mb-3 text-center" style="font-family: Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF">
+				Join Our Team
+			</h2>
+			<p class="mb-8 text-center" style="font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; color: #A1A1AA">
+				We're hiring engineers, sales, and operations talent.
+			</p>
+			<a href="/company/careers">
+				<span
+					class="inline-flex h-12 cursor-pointer items-center justify-center rounded-full bg-blue-600 px-8 font-semibold text-white transition-colors hover:bg-blue-700"
+					style="font-family: Inter, sans-serif; font-size: 16px"
+				>
+					View Open Positions
+				</span>
+			</a>
+		</section>
+	</main>
+</Layout>

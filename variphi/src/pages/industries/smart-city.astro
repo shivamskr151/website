@@ -1,0 +1,30 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import IndustryPageTemplate from "../../components/industries/IndustryPageTemplate.astro";
+import { bullets, caseMetrics, stats, useCases } from "../../data/industries/smartCity";
+---
+
+<Layout title="Smart City · Variphi">
+	<IndustryPageTemplate
+		eyebrow="Smart City"
+		eyebrowBg="#D1FAE5"
+		eyebrowColor="#047857"
+		title="Smart City Infrastructure & IoT Intelligence"
+		lead="Build intelligent urban infrastructure with AI-powered monitoring, predictive analytics, and integrated IoT platforms for sustainable smart cities."
+		bullets={bullets}
+		bulletColor="#10B981"
+		stats={stats}
+		heroButtonLabel="See Smart City Solutions →"
+		heroGraphicLabel="[Smart City Operations Dashboard]"
+		useCasesHeading="Smart City Use Cases"
+		useCases={useCases}
+		caseEyebrowColor="#10B981"
+		caseTitle="Smart City Pilot Project Success"
+		caseChallenge="Rising energy costs for street lighting. Traffic congestion increasing by 12% annually. Inefficient waste collection routes. Poor air quality monitoring."
+		caseSolution="Deployed integrated Variphi IoT platform with smart lighting, traffic management, waste monitoring, and environmental sensors."
+		caseMetrics={caseMetrics}
+		ctaHeading="Ready to Build Your Smart City?"
+		ctaSub="See how Variphi enables intelligent urban infrastructure."
+		ctaButtonClass="bg-emerald-500 hover:bg-emerald-700"
+	/>
+</Layout>

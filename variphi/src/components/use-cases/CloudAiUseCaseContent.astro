@@ -1,0 +1,438 @@
+---
+const heroStats = [
+	{ number: "60%", label: "Faster Cloud Migration" },
+	{ number: "45%", label: "Cost Reduction" },
+	{ number: "10x", label: "AI Development Speed" },
+	{ number: "99.9%", label: "Uptime SLA" },
+];
+
+const stacks = [
+	{ category: "Cloud Platforms", items: ["AWS", "Microsoft Azure", "Google Cloud", "Oracle Cloud"] },
+	{ category: "AI/ML Frameworks", items: ["TensorFlow", "PyTorch", "Scikit-learn", "Hugging Face"] },
+	{ category: "DevOps & CI/CD", items: ["Kubernetes", "Docker", "Jenkins", "GitHub Actions"] },
+	{ category: "Data & Analytics", items: ["Apache Spark", "Databricks", "Snowflake", "BigQuery"] },
+];
+
+const migrationServices = [
+	{ title: "Migration Assessment", desc: "Complete infrastructure audit and cloud readiness evaluation" },
+	{ title: "Migration Strategy", desc: "Tailored migration roadmap with risk mitigation plan" },
+	{ title: "Data Migration", desc: "Secure transfer of databases, files, and applications" },
+	{ title: "Testing & Validation", desc: "Comprehensive testing to ensure functionality post-migration" },
+	{ title: "Performance Tuning", desc: "Optimize cloud resources for cost and performance" },
+	{ title: "Training & Support", desc: "24/7 support and team training on new cloud environment" },
+];
+
+const aiMlServices = [
+	{ title: "Computer Vision", desc: "Object detection, image classification, and video analytics" },
+	{ title: "Natural Language Processing", desc: "Text analysis, sentiment detection, and language models" },
+	{ title: "Predictive Analytics", desc: "Forecasting, anomaly detection, and trend analysis" },
+	{ title: "Recommendation Systems", desc: "Personalized recommendations and content filtering" },
+	{ title: "Model Training & Tuning", desc: "Hyperparameter optimization and model performance tuning" },
+	{ title: "MLOps & Deployment", desc: "Automated ML pipelines and production deployment" },
+];
+
+const genAiServices = [
+	{ title: "Enterprise Chatbots", desc: "AI-powered conversational agents for customer support" },
+	{ title: "Document Intelligence", desc: "Automated document processing and data extraction" },
+	{ title: "Content Generation", desc: "AI-driven content creation for marketing and operations" },
+	{ title: "Code Assistants", desc: "AI coding companions for developer productivity" },
+	{ title: "RAG Systems", desc: "Retrieval-augmented generation for knowledge bases" },
+	{ title: "Prompt Engineering", desc: "Optimized prompts for LLM performance and accuracy" },
+];
+
+const devopsServices = [
+	{ title: "CI/CD Pipelines", desc: "Automated build, test, and deployment workflows" },
+	{ title: "Infrastructure as Code", desc: "Terraform, CloudFormation, and Ansible automation" },
+	{ title: "Container Orchestration", desc: "Kubernetes cluster setup and management" },
+	{ title: "Monitoring & Logging", desc: "Centralized logging, metrics, and alerting systems" },
+	{ title: "Security & Compliance", desc: "DevSecOps, vulnerability scanning, and compliance automation" },
+	{ title: "Disaster Recovery", desc: "Backup strategies and business continuity planning" },
+];
+
+const phases = [
+	{
+		phase: "01",
+		title: "Discovery & Assessment",
+		duration: "1-2 weeks",
+		items: ["Infrastructure audit", "Requirements gathering", "Feasibility analysis", "ROI calculation"],
+	},
+	{
+		phase: "02",
+		title: "Architecture & Planning",
+		duration: "1-2 weeks",
+		items: ["Solution design", "Technology selection", "Resource planning", "Risk assessment"],
+	},
+	{
+		phase: "03",
+		title: "Development & Migration",
+		duration: "2-6 weeks",
+		items: ["Implementation", "Testing & QA", "Data migration", "Performance tuning"],
+	},
+	{
+		phase: "04",
+		title: "Deployment & Optimization",
+		duration: "1-2 weeks",
+		items: ["Production deployment", "Monitoring setup", "Team training", "Handover & support"],
+	},
+];
+
+const caseStudies = [
+	{
+		industry: "MANUFACTURING",
+		color: "#2563EB",
+		bg: "#EFF6FF",
+		company: "Leading Auto Manufacturer",
+		challenge: "Legacy infrastructure limiting production scale",
+		solution: "Migrated to AWS with Kubernetes orchestration",
+		results: ["60% cost reduction", "10x faster deployments", "99.9% uptime achieved"],
+	},
+	{
+		industry: "HEALTHCARE",
+		color: "#16A34A",
+		bg: "#F0FDF4",
+		company: "Multi-Specialty Hospital Chain",
+		challenge: "Manual patient data processing",
+		solution: "AI-powered document processing with GenAI",
+		results: ["85% faster processing", "95% accuracy rate", "₹2 Cr annual savings"],
+	},
+	{
+		industry: "BANKING",
+		color: "#7C3AED",
+		bg: "#FDF4FF",
+		company: "Regional Bank",
+		challenge: "Fraud detection taking 48+ hours",
+		solution: "Real-time ML fraud detection system",
+		results: ["Real-time alerts", "92% fraud detection", "₹15 Cr saved annually"],
+	},
+];
+
+const industries = [
+	{ name: "Manufacturing", link: "/industries/manufacturing" },
+	{ name: "Healthcare", link: "/industries/healthcare" },
+	{ name: "Banking & Finance", link: "/industries/banking-finance" },
+	{ name: "Retail", link: "/industries/retail" },
+	{ name: "Oil & Gas", link: "/industries/oil-gas" },
+	{ name: "Logistics & Ports", link: "/industries/logistics-ports" },
+	{ name: "Government", link: "/industries/government" },
+	{ name: "Education", link: "/industries/education" },
+	{ name: "Smart City", link: "/industries/smart-city" },
+	{ name: "Commercial Real Estate", link: "/industries/commercial-real-estate" },
+	{ name: "Pharma & Chemicals", link: "/industries/pharma-chemicals" },
+	{ name: "Mining & Metals", link: "/industries/mining-metals" },
+];
+---
+
+<div class="w-full bg-white">
+	<section class="flex justify-center bg-white px-4 pb-24 pt-28 md:pb-[120px] md:pt-[140px]">
+		<div class="flex w-full max-w-[1200px] flex-col items-center">
+			<div class="mb-6 inline-flex items-center justify-center rounded-full bg-blue-100 px-6 py-2">
+				<span
+					class="text-[13px] font-semibold uppercase tracking-wide text-blue-800"
+					style="font-family: Inter, sans-serif">Cloud & AI Services</span>
+			</div>
+			<h1
+				class="mb-8 max-w-[900px] text-center text-[clamp(2.25rem,5vw,4rem)] font-bold leading-tight text-neutral-900"
+				style="font-family: Inter, sans-serif"
+			>
+				Enterprise Cloud & AI Transformation at Scale
+			</h1>
+			<p
+				class="mb-12 max-w-[780px] text-center text-lg leading-relaxed text-gray-500 md:text-[21px]"
+				style="font-family: Inter, sans-serif; font-weight: 400"
+			>
+				Accelerate digital transformation with cloud migration, AI/ML implementation, and GenAI solutions. From strategy to execution, we build
+				cloud-native, AI-powered systems that scale with your business.
+			</p>
+			<div class="mb-12 flex flex-wrap justify-center gap-10 md:gap-16">
+				{
+					heroStats.map((s) => (
+						<div class="flex flex-col items-center">
+							<div class="text-[clamp(1.75rem,4vw,2.625rem)] font-bold text-blue-600" style="font-family: Inter, sans-serif">{s.number}</div>
+							<div class="text-sm font-medium text-gray-500" style="font-family: Inter, sans-serif">{s.label}</div>
+						</div>
+					))
+				}
+			</div>
+			<div class="flex flex-col flex-wrap justify-center gap-4 sm:flex-row">
+				<a
+					href="/company/contact"
+					class="inline-flex h-14 items-center justify-center rounded-full bg-neutral-900 px-9 text-base font-semibold text-white transition-colors hover:bg-gray-800"
+					style="font-family: Inter, sans-serif"
+				>
+					Talk to Our Experts →
+				</a>
+				<a
+					href="/company/contact"
+					class="inline-flex h-14 items-center justify-center rounded-full border-2 border-gray-200 bg-transparent px-9 text-base font-semibold text-neutral-900 transition-colors hover:bg-gray-50"
+					style="font-family: Inter, sans-serif"
+				>
+					View Case Studies
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-20 md:py-[100px]" style="background-color: #F9FAFB">
+		<div class="w-full max-w-[1200px]">
+			<h2 class="mb-6 text-center text-4xl font-bold text-neutral-900 md:text-[42px]" style="font-family: Inter, sans-serif">
+				Technology Stack We Master
+			</h2>
+			<p class="mx-auto mb-16 max-w-[700px] text-center text-lg text-gray-500" style="font-family: Inter, sans-serif">
+				We work with industry-leading cloud platforms and AI frameworks to deliver best-in-class solutions.
+			</p>
+			<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+				{
+					stacks.map((stack) => (
+						<div class="rounded-2xl border border-gray-200 bg-white p-8">
+							<div class="mb-6 text-base font-bold text-neutral-900" style="font-family: Inter, sans-serif">{stack.category}</div>
+							<ul class="flex flex-col gap-3">
+								{stack.items.map((item) => (
+									<li class="flex items-center gap-2">
+										<span class="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" aria-hidden="true" />
+										<span class="text-sm font-medium text-gray-700" style="font-family: Inter, sans-serif">{item}</span>
+									</li>
+								))}
+							</ul>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-24 md:py-[120px]">
+		<div class="w-full max-w-[1200px]">
+			<h2 class="mb-6 text-center text-4xl font-bold text-neutral-900 md:text-[42px]" style="font-family: Inter, sans-serif">
+				Comprehensive Cloud & AI Services
+			</h2>
+			<p class="mx-auto mb-16 max-w-[700px] text-center text-lg text-gray-500" style="font-family: Inter, sans-serif">
+				End-to-end services covering every aspect of cloud infrastructure and AI implementation.
+			</p>
+
+			<div class="mb-16 rounded-2xl border-2 border-sky-200 bg-sky-50 p-8 md:p-10">
+				<div class="flex flex-col gap-10 lg:flex-row lg:gap-12">
+					<div class="w-full shrink-0 lg:w-[40%]">
+						<div class="mb-6 h-1 w-12 rounded bg-blue-600" aria-hidden="true" />
+						<h3 class="mb-4 text-3xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">Cloud Migration</h3>
+						<p class="text-[17px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">
+							Seamlessly migrate your on-premise infrastructure to cloud with zero downtime. We handle assessment, planning, execution, and
+							post-migration optimization.
+						</p>
+					</div>
+					<div class="w-full lg:w-[60%]">
+						<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+							{
+								migrationServices.map((s) => (
+									<div class="rounded-xl border border-sky-200 bg-white p-5">
+										<div class="mb-2 text-[15px] font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{s.title}</div>
+										<div class="text-[13px] leading-snug text-gray-500" style="font-family: Inter, sans-serif">{s.desc}</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl border-2 border-emerald-200 bg-emerald-50 p-8 md:p-10">
+				<div class="flex flex-col gap-10 lg:flex-row lg:gap-12">
+					<div class="w-full shrink-0 lg:w-[40%]">
+						<div class="mb-6 h-1 w-12 rounded bg-emerald-600" aria-hidden="true" />
+						<h3 class="mb-4 text-3xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">AI/ML Development</h3>
+						<p class="text-[17px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">
+							Build intelligent systems with custom machine learning models. From computer vision to predictive analytics, we create AI solutions
+							that drive business value.
+						</p>
+					</div>
+					<div class="w-full lg:w-[60%]">
+						<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+							{
+								aiMlServices.map((s) => (
+									<div class="rounded-xl border border-emerald-200 bg-white p-5">
+										<div class="mb-2 text-[15px] font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{s.title}</div>
+										<div class="text-[13px] leading-snug text-gray-500" style="font-family: Inter, sans-serif">{s.desc}</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="mb-16 rounded-2xl border-2 border-violet-200 bg-violet-50 p-8 md:p-10">
+				<div class="flex flex-col gap-10 lg:flex-row lg:gap-12">
+					<div class="w-full shrink-0 lg:w-[40%]">
+						<div class="mb-6 h-1 w-12 rounded bg-violet-600" aria-hidden="true" />
+						<h3 class="mb-4 text-3xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">GenAI Solutions</h3>
+						<p class="text-[17px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">
+							Harness the power of generative AI for enterprise applications. Build intelligent chatbots, automate content creation, and transform
+							document processing.
+						</p>
+					</div>
+					<div class="w-full lg:w-[60%]">
+						<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+							{
+								genAiServices.map((s) => (
+									<div class="rounded-xl border border-violet-200 bg-white p-5">
+										<div class="mb-2 text-[15px] font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{s.title}</div>
+										<div class="text-[13px] leading-snug text-gray-500" style="font-family: Inter, sans-serif">{s.desc}</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="rounded-2xl border-2 border-orange-200 bg-orange-50 p-8 md:p-10">
+				<div class="flex flex-col gap-10 lg:flex-row lg:gap-12">
+					<div class="w-full shrink-0 lg:w-[40%]">
+						<div class="mb-6 h-1 w-12 rounded bg-orange-600" aria-hidden="true" />
+						<h3 class="mb-4 text-3xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">DevOps & Infrastructure</h3>
+						<p class="text-[17px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">
+							Implement modern DevOps practices with automated CI/CD pipelines, infrastructure as code, and containerized deployments for faster releases.
+						</p>
+					</div>
+					<div class="w-full lg:w-[60%]">
+						<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+							{
+								devopsServices.map((s) => (
+									<div class="rounded-xl border border-orange-200 bg-white p-5">
+										<div class="mb-2 text-[15px] font-semibold text-neutral-900" style="font-family: Inter, sans-serif">{s.title}</div>
+										<div class="text-[13px] leading-snug text-gray-500" style="font-family: Inter, sans-serif">{s.desc}</div>
+									</div>
+								))
+							}
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-24 md:py-[120px]" style="background-color: #F9FAFB">
+		<div class="w-full max-w-[1200px]">
+			<h2 class="mb-6 text-center text-4xl font-bold text-neutral-900 md:text-[42px]" style="font-family: Inter, sans-serif">Our Implementation Process</h2>
+			<p class="mx-auto mb-16 max-w-[700px] text-center text-lg text-gray-500" style="font-family: Inter, sans-serif">
+				A proven methodology that delivers results in 4-12 weeks, depending on project scope.
+			</p>
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
+				{
+					phases.map((step) => (
+						<div class="relative flex-1 rounded-2xl border-2 border-gray-200 bg-white p-8 pt-10">
+							<div
+								class="absolute -top-4 left-8 rounded-full bg-blue-600 px-5 py-2 text-sm font-bold text-white"
+								style="font-family: Inter, sans-serif"
+							>
+								{step.phase}
+							</div>
+							<div class="mb-2 text-xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">{step.title}</div>
+							<div class="mb-5 text-[13px] font-medium text-gray-500" style="font-family: Inter, sans-serif">{step.duration}</div>
+							<ul class="flex flex-col gap-2">
+								{step.items.map((item) => (
+									<li class="flex items-center gap-2">
+										<span class="h-1 w-1 shrink-0 rounded-full bg-blue-600" aria-hidden="true" />
+										<span class="text-sm text-gray-700" style="font-family: Inter, sans-serif">{item}</span>
+									</li>
+								))}
+							</ul>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-24 md:py-[120px]">
+		<div class="w-full max-w-[1200px]">
+			<h2 class="mb-6 text-center text-4xl font-bold text-neutral-900 md:text-[42px]" style="font-family: Inter, sans-serif">Success Stories</h2>
+			<p class="mx-auto mb-16 max-w-[700px] text-center text-lg text-gray-500" style="font-family: Inter, sans-serif">
+				Real results from enterprise cloud and AI transformations.
+			</p>
+			<div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+				{
+					caseStudies.map((study) => (
+						<div class="rounded-2xl border border-gray-200 bg-gray-50 p-8">
+							<div
+								class="mb-4 inline-block rounded-2xl px-3.5 py-1.5 text-[11px] font-bold"
+								style={`font-family: Inter, sans-serif; background-color: ${study.bg}; color: ${study.color}`}
+							>
+								{study.industry}
+							</div>
+							<h3 class="mb-3 text-xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">{study.company}</h3>
+							<div class="mb-4">
+								<div class="mb-2 text-[13px] font-semibold text-gray-500" style="font-family: Inter, sans-serif">Challenge</div>
+								<p class="text-sm leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">{study.challenge}</p>
+							</div>
+							<div class="mb-4">
+								<div class="mb-2 text-[13px] font-semibold text-gray-500" style="font-family: Inter, sans-serif">Solution</div>
+								<p class="text-sm leading-relaxed text-gray-800" style="font-family: Inter, sans-serif">{study.solution}</p>
+							</div>
+							<div>
+								<div class="mb-2 text-[13px] font-semibold text-gray-500" style="font-family: Inter, sans-serif">Results</div>
+								<ul class="flex flex-col gap-2">
+									{study.results.map((r) => (
+										<li class="flex items-center gap-2">
+											<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+												<path d="M3 8L6 11L13 4" stroke={study.color} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+											<span class="text-sm font-medium text-neutral-900" style="font-family: Inter, sans-serif">{r}</span>
+										</li>
+									))}
+								</ul>
+							</div>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center px-4 py-20 md:py-[100px]" style="background-color: #F9FAFB">
+		<div class="w-full max-w-[1200px]">
+			<h2 class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900" style="font-family: Inter, sans-serif">
+				Industries We Serve
+			</h2>
+			<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+				{
+					industries.map((ind) => (
+						<a
+							href={ind.link}
+							class="rounded-xl border border-gray-200 bg-white p-6 text-center transition-all hover:border-blue-500 hover:shadow-md"
+						>
+							<span class="text-[15px] font-semibold text-gray-700" style="font-family: Inter, sans-serif">{ind.name}</span>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="flex flex-col items-center justify-center bg-neutral-900 px-4 py-24 md:py-[100px]">
+		<h2 class="mb-4 max-w-[800px] text-center text-4xl font-bold text-white md:text-5xl" style="font-family: Inter, sans-serif">
+			Ready to Transform with Cloud & AI?
+		</h2>
+		<p class="mb-10 max-w-[600px] text-center text-lg text-zinc-400" style="font-family: Inter, sans-serif">
+			Talk to our cloud and AI experts. Get a customized roadmap and ROI estimate for your transformation journey.
+		</p>
+		<div class="mb-8 flex flex-col flex-wrap justify-center gap-4 sm:flex-row">
+			<a
+				href="/company/contact"
+				class="inline-flex h-14 items-center justify-center rounded-full bg-blue-600 px-9 text-[17px] font-semibold text-white transition-colors hover:bg-blue-700"
+				style="font-family: Inter, sans-serif"
+			>
+				Schedule Consultation
+			</a>
+			<a
+				href="/company/contact"
+				class="inline-flex h-14 items-center justify-center rounded-full border-2 border-white/30 bg-transparent px-9 text-[17px] font-semibold text-white transition-colors hover:bg-white/10"
+				style="font-family: Inter, sans-serif"
+			>
+				Download Services Brochure
+			</a>
+		</div>
+		<p class="text-center text-sm text-gray-500" style="font-family: Inter, sans-serif">
+			Free assessment · Custom roadmap · 4-12 week implementation · 24/7 support
+		</p>
+	</section>
+</div>

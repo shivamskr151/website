@@ -1,0 +1,104 @@
+<section class="flex flex-col items-center bg-white px-4 py-20 md:py-[100px]">
+	<div class="w-full max-w-[1200px]">
+		<h2
+			class="mb-12 text-center text-[clamp(1.5rem,3vw,2.375rem)] font-bold text-neutral-900"
+			style="font-family: Inter, sans-serif"
+		>
+			Advanced Genset Intelligence
+		</h2>
+
+		<div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+			<div class="rounded-2xl border-2 border-amber-200 bg-amber-50 p-8">
+				<h3 class="mb-4 text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">Multi-Site Fleet Management</h3>
+				<p class="mb-6 text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif; font-weight: 400">
+					Centralized dashboard for monitoring multiple gensets across different facilities, locations, and operational zones.
+				</p>
+				<ul class="flex flex-col gap-3">
+					{
+						[
+							"Real-time fleet status overview",
+							"Site-wise performance comparison",
+							"Centralized alert management",
+							"Consolidated reporting for all sites",
+							"Fleet-wide analytics and insights",
+						].map((t) => (
+							<li class="flex items-center gap-2">
+								<span class="h-1.5 w-1.5 shrink-0 rounded-full bg-amber-600" aria-hidden="true" />
+								<span class="text-sm font-medium text-gray-800" style="font-family: Inter, sans-serif">{t}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+
+			<div class="rounded-2xl border-2 border-sky-200 bg-sky-50 p-8">
+				<h3 class="mb-4 text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">Automated Compliance Reporting</h3>
+				<p class="mb-6 text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif; font-weight: 400">
+					Generate statutory reports for pollution control boards, factory inspections, and environmental compliance automatically.
+				</p>
+				<ul class="flex flex-col gap-3">
+					{
+						[
+							"CPCB emission reports",
+							"Factory Act compliance logs",
+							"Maintenance record documentation",
+							"Load test certificates",
+							"Environmental audit trails",
+						].map((t) => (
+							<li class="flex items-center gap-2">
+								<span class="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" aria-hidden="true" />
+								<span class="text-sm font-medium text-gray-800" style="font-family: Inter, sans-serif">{t}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+
+			<div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50 p-8">
+				<h3 class="mb-4 text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">Smart Alert System</h3>
+				<p class="mb-6 text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif; font-weight: 400">
+					Intelligent alerting with priority-based notifications, escalation workflows, and customizable thresholds for critical parameters.
+				</p>
+				<ul class="flex flex-col gap-3">
+					{
+						[
+							"Critical: SMS + Email + Push notifications",
+							"Warning: Email alerts with trending data",
+							"Info: Dashboard notifications only",
+							"Escalation to senior management",
+							"Alert acknowledgment tracking",
+						].map((t) => (
+							<li class="flex items-center gap-2">
+								<span class="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-600" aria-hidden="true" />
+								<span class="text-sm font-medium text-gray-800" style="font-family: Inter, sans-serif">{t}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+
+			<div class="rounded-2xl border-2 border-red-200 bg-red-50 p-8">
+				<h3 class="mb-4 text-2xl font-bold text-neutral-900" style="font-family: Inter, sans-serif">Remote Diagnostics</h3>
+				<p class="mb-6 text-[15px] leading-relaxed text-gray-800" style="font-family: Inter, sans-serif; font-weight: 400">
+					Expert engineers can remotely diagnose issues, access historical data, and provide troubleshooting support in real-time.
+				</p>
+				<ul class="flex flex-col gap-3">
+					{
+						[
+							"Remote parameter viewing",
+							"Historical trend analysis",
+							"Fault code interpretation",
+							"Root cause analysis",
+							"Expert technical support 24/7",
+						].map((t) => (
+							<li class="flex items-center gap-2">
+								<span class="h-1.5 w-1.5 shrink-0 rounded-full bg-red-600" aria-hidden="true" />
+								<span class="text-sm font-medium text-gray-800" style="font-family: Inter, sans-serif">{t}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+		</div>
+	</div>
+</section>
